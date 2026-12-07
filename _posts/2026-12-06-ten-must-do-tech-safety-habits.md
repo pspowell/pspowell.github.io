@@ -88,7 +88,11 @@ Those update reminders aren't just nagging. Most updates fix security holes that
 
 A **credit freeze** stops anyone from opening a new loan or credit card in your name. It's free, it doesn't hurt your credit score, and you can lift it any time you need to apply for credit yourself.
 
-- **Do this:** Freeze your credit at all three bureaus: **Equifax, Experian and TransUnion**. Each takes a few minutes online.
+- **Do this:** Freeze your credit at **all three** bureaus. Each one is separate, and each takes a few minutes online:
+  - **Equifax:** [equifax.com/personal/credit-report-services](https://www.equifax.com/personal/credit-report-services/) or 800-685-1111
+  - **Experian:** [experian.com/freeze/center.html](https://www.experian.com/freeze/center.html) or 888-397-3742
+  - **TransUnion:** [transunion.com/credit-freeze](https://www.transunion.com/credit-freeze) or 888-909-8872
+- Each bureau will have you set up an account or PIN. **Write it down and keep it somewhere safe.** You'll need it to lift the freeze later.
 - Also turn on **text or app alerts** at your bank and card companies for every purchase. You'll catch a bad charge the same day instead of at the end of the month.
 
 ## If something already went wrong
