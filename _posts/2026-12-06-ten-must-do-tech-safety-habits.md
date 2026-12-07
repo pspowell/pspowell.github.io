@@ -1,6 +1,6 @@
 ---
 title: "Ten Must-Do Habits to Stay Safe with Your Money and Accounts Online"
-date: 2026-12-06 20:30:00 -0500
+date: 2026-12-06 20:00:00 -0500
 categories: ["Health & Safety"]
 tags: [scams, fraud-prevention, two-factor-authentication, phishing, passwords, credit-freeze, older-adults, eli5]
 excerpt: "Ten plain-English habits for anyone over 50 who didn't grow up with smartphones: how to pay safely, lock down your accounts, and spot fake emails, texts, calls and pop-ups before they cost you."
