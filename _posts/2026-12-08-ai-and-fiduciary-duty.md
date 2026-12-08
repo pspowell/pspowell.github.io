@@ -1,6 +1,6 @@
 ---
 title: "AI and Fiduciary Duty"
-date: 2026-12-08 09:00:00 -0500
+date: 2026-12-08 08:30:00 -0500
 categories: ["AI & Chat Tools"]
 tags: [ai-agents, fiduciary-duty, trust, agency-law, agentic-ai]
 excerpt: "Could an AI ever be trusted to act for you the way a trustee or financial adviser must? Where the law stands today, the roadblocks, and what has to happen first."

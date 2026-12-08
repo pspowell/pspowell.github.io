@@ -1,6 +1,6 @@
 ---
 title: "Managing the Agency Gap"
-date: 2026-12-08 09:05:00 -0500
+date: 2026-12-08 08:35:00 -0500
 categories: ["AI & Chat Tools"]
 tags: [ai-agents, fiduciary-duty, safeguards, bookkeeping, agentic-ai]
 excerpt: "No AI owes you a fiduciary duty yet, but AI agents are useful now. How I sort tasks by risk, which safeguards actually work, and what would make me trust AI with more."
