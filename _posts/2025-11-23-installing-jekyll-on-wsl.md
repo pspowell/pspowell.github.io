@@ -9,8 +9,6 @@ redirect_from:
 excerpt: "This guide sets up Jekyll on Windows 11 using WSL2 + Ubuntu 24.04, configured to match what GitHub Pages actually builds with, so a site that works on your PC works when you push it."
 ---
 
-# Installing Jekyll on WSL (Windows Subsystem for Linux)
-
 This guide sets up **Jekyll** on Windows 11 using **WSL2 + Ubuntu 24.04**, configured to match what **GitHub Pages** actually builds with, so a site that works on your PC works when you push it.
 
 > **Updated November 2026:** Ruby is now pinned to GitHub Pages' version, Jekyll is installed per-site with Bundler instead of globally, the package list is fixed for Ubuntu 24.04, and there are new sections on working with an existing GitHub Pages repo and on troubleshooting.
