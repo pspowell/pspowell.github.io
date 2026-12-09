@@ -1,71 +1,49 @@
 ---
 title: "Japanese Roasted Sesame Dressing (Kewpie Copycat)"
 date: 2026-09-27 13:20:56 -0400
-tags: [recipes, sauces, dressing, japanese, sesame, kewpie]
 categories: ["Kitchen & Recipes"]
-excerpt: "A creamy, nutty Japanese roasted sesame dressing inspired by the classic Kewpie version. Easy to make at home in minutes with simple ingredients."
+tags: [recipes, sauces, dressing, japanese, sesame, kewpie]
+excerpt: "A creamy, nutty copycat of Kewpie's bottled roasted sesame dressing, made in five minutes from Kewpie mayo and a jar of roasted sesame paste."
 ---
 
-A creamy, nutty Japanese roasted sesame dressing inspired by the classic Kewpie version. Easy to make at home in minutes with simple ingredients.
+This is a creamy, nutty, sweet-and-savory sesame dressing that tastes like the bottled Kewpie version. A jar of roasted sesame paste means you don't have to toast or grind any seeds, so it comes together in about five minutes.
 
-| Total Time | Course | Cuisine | Servings | Calories |
-|------------|--------|---------|----------|----------|
-| 5 min | Sauces | Japanese | 32 (1 serving = 2 Tbsp) | 135 kcal |
-
-## Equipment
-
-- Mixing bowl
-- Whisk
+| Total Time | Course | Cuisine | Makes | Serving |
+|------------|--------|---------|-------|---------|
+| 5 min + 30 min rest | Sauces | Japanese | About 1 cup | 2 Tbsp |
 
 ## Ingredients
 
-- 2 cups Kewpie mayonnaise
-- 1/2 cup toasted sesame seeds
-- 1/2 cup soy sauce
-- 1/2 cup maple syrup
-- 1/4 cup apple cider vinegar
-- 4 tsp sesame oil
-- 3 Tbsp tahini *(optional)*
+- 1/2 cup Kewpie mayonnaise
+- 1 1/2 Tbsp roasted white sesame paste (I use PoetrySeptember, linked below)
+- 2 Tbsp unseasoned rice vinegar
+- 1 Tbsp soy sauce
+- 1 1/2 Tbsp sugar
+- 1 tsp toasted sesame oil
+- 1/4 tsp MSG (Ajinomoto) or dashi powder
+- 1 Tbsp water, plus more as needed
+- 1 tsp toasted sesame seeds *(optional, for the speckled look)*
 
 ## Instructions
 
-1. In a medium mixing bowl, add the Kewpie mayonnaise, toasted sesame seeds, soy sauce, maple syrup, apple cider vinegar, sesame oil, and tahini (if using).
-2. Whisk (or use a fork) until all ingredients are combined and the sauce is smooth.
-3. Let sit 10–15 minutes before serving so the flavors develop.
+1. **Stir the paste.** The oil in sesame paste separates and rises to the top. Stir the jar well until it's smooth before you measure it.
+2. **Dissolve the seasonings.** In a bowl, whisk the rice vinegar, soy sauce, sugar, and MSG until the sugar dissolves.
+3. **Whisk it together.** Add the Kewpie mayo, sesame paste, and sesame oil. Whisk until smooth.
+4. **Thin it out.** Add the water a little at a time until it pours like the bottled version. Stir in the whole sesame seeds if you're using them.
+5. **Let it rest.** Cover and refrigerate for at least 30 minutes so the flavors come together. Taste, then adjust the sugar, vinegar, or soy to your liking.
+
+## Where to Buy the Key Ingredients
+
+- **Sesame paste:** [PoetrySeptember White Sesame Tahini Paste, 12.35 oz (Amazon)](https://www.amazon.com/PoetrySeptember-White-Sesame-Tahini-12-35oz/dp/B0GWQQHCR8). It's a Chinese-style paste made from roasted white sesame seeds, with nothing else added.
+- **Kewpie mayonnaise:** [Kewpie Mayonnaise (Amazon)](https://www.amazon.com/s?k=kewpie+mayonnaise). You can also find it at Walmart, Kroger, and most Asian grocery stores. Want to make your own? See my [Copycat Kewpie Mayo Recipe]({% post_url 2026-07-22-copycat-kewpie-mayo-recipe %}).
+- **MSG:** [Ajinomoto Umami Seasoning (Amazon)](https://www.amazon.com/s?k=ajinomoto+umami+seasoning). It's also sold in the spice aisle as Accent.
 
 ## Notes
 
-- **Kewpie mayonnaise:** Regular mayo works, but some flavor is lost.
-- **Tahini:** Optional, but recommended for a stronger sesame flavor.
-- **Maple syrup:** Sugar or honey can be substituted.
-- **Apple cider vinegar:** Rice vinegar or white wine vinegar can be substituted.
-- **Toasted sesame seeds:** Available at most grocery stores, or toast your own in a dry skillet in a few minutes.
-- **Use as a marinade:** Works well with chicken, pork, or salmon. Coat the meat and refrigerate 30 minutes to 1 hour, then grill or bake until fully cooked. Discard any sauce that touched raw meat.
-- **Other uses:** Dipping sauce, or drizzle on salads, noodles, and rice bowls.
-- **Storage:** Airtight container in the refrigerator for up to 1 week. Shake or stir before serving.
-
-## Nutrition (per 2 Tbsp serving)
-
-| Nutrient | Amount |
-|----------|--------|
-| Calories | 135 kcal |
-| Carbohydrates | 4 g |
-| Protein | 1 g |
-| Fat | 13 g |
-| Saturated fat | 2 g |
-| Polyunsaturated fat | 7 g |
-| Monounsaturated fat | 3 g |
-| Trans fat | 0.03 g |
-| Cholesterol | 6 mg |
-| Sodium | 341 mg |
-| Potassium | 40 mg |
-| Fiber | 0.3 g |
-| Sugar | 3 g |
-| Vitamin A | 10 IU |
-| Vitamin C | 0.1 mg |
-| Calcium | 29 mg |
-| Iron | 0.5 mg |
-
----
-
-*Source: [Whipped It Up – Japanese Roasted Sesame Dressing](https://whippeditup.com/roasted-sesame-dressing/)*
+- **Why roasted sesame paste and not tahini?** Most tahini is made from raw or lightly toasted seeds. Roasted Asian sesame paste is what gives this dressing its deep, nutty flavor.
+- **About the amount of paste:** Chinese-style paste is roasted darker than Japanese *neri goma*, so this recipe uses a little less of it. If you use Japanese paste, increase it to 2 Tbsp.
+- **About the MSG:** Kewpie's bottled dressing contains MSG, and it's the main reason the copycat tastes like the real thing. You can leave it out, but the dressing will taste flatter. A pinch of salt helps if you skip it.
+- **Kewpie mayo:** Regular mayo works, but Kewpie is made with egg yolks only and rice vinegar, so it gives a richer flavor.
+- **Too sharp?** Add a little more sugar. **Too thick?** Add more water.
+- **Uses:** Cabbage slaw, green salads, cold soba noodles, shabu-shabu, or as a dip for chicken and vegetables.
+- **Storage:** Keep it in an airtight container in the refrigerator for up to 1 week. Shake or stir before serving.
