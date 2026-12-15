@@ -6,7 +6,7 @@ tags: [humor, recovery, gag-gifts, mobility, neck-surgery]
 excerpt: "A tongue-in-cheek catalog of gear for anyone recovering from neck fusion surgery: periscope shades, a human turntable, a 36-inch crazy straw and more."
 ---
 
-Recovering from cervical fusion surgery means zero neck mobility, a rigid collar and strict lifting restrictions. Below is the official catalog of essential recovery gear, engineered for anyone currently turning their entire torso like 1989 Michael Keaton Batman.
+Recovering from cervical fusion surgery means zero neck mobility, a rigid collar and strict lifting restrictions. Below is the official catalog of essential recovery gear, engineered for anyone currently turning their entire torso like 1989 Michael Keaton Batman; such as my dear friend Jeff who is about to endure this bullshit.
 
 **Just for laughs:** this is a gag catalog. None of these products exist, the prices are made up, and the "customers" are imaginary. Don't try to order anything.
 {: .notice--info}
