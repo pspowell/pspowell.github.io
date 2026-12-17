@@ -54,6 +54,7 @@ The [Oct. 29 article][udc1029] names Thor Equities and Highland Real Estate as t
 | Sept. 30, 2026 | The county tells both defendants in writing that Urbana0624C LLC is in default, that the county will not close or transfer the land, and that its obligations under the agreement are terminated. ([UDC][udc1029]) |
 | Oct. 28, 2026 | The county files its civil complaint in Champaign County Common Pleas Court against Urbana0624C LLC and Talon Title Agency LLC. ([UDC][udc1029]) |
 | Oct. 29, 2026 | The Urbana Daily Citizen reports the filing. Talebi says the county's position is that Urbana0624C breached the contract and that the earnest money held by the title agency should be forfeited to the county. ([UDC][udc1029]) |
+| Nov. 30, 2026 | In Thor's separate zoning appeal, a Thor representative testifies that the company owns roughly 225 to 235 acres of the project land, with about 90 more acres "under contract currently." He does not name the seller in the portion quoted by the court, but the figure is close to the county's 94 acres, which the county says it is no longer obligated to sell. ([Ruling][ruling], p. 24) |
 | Dec. 9, 2026 | The Urbana Daily Citizen reports that the county's case is still working its way through Common Pleas Court. The same day, a judge in that court rules against Thor in its separate appeal over the city's rejection of its data center application. ([UDC][udc1209]) |
 
 ## What the County Is Asking For
@@ -67,7 +68,7 @@ The complaint asks the court to:
 
 ## Why It Matters
 
-- **Acreage.** Thor told the federal court it had assembled about 230 acres. County auditor records show 144.7 acres in Thor-named LLCs (see the parcel table in the [main timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %})). The county's 94 acres are not part of either figure. If the county wins, the parcel stays out of the project.
+- **Acreage.** Thor told the federal court it had assembled about 230 acres. County auditor records show 144.7 acres in Thor-named LLCs (see the parcel table in the [main timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %})). The county's 94 acres are not part of either figure. Thor's February site plan application, however, covered about 325 acres, including land it did not yet own. If the county wins, the parcel stays out of the project.
 - **The third deposit.** The buyer paid it in September 2026, five months after the default notice. That suggests it still considers the agreement alive. The county says the agreement ended with the default.
 - **Timing.** The complaint was filed six days before the Nov. 3 election, when Urbana voters banned data centers and recalled Mayor Bill Bean. Thor withdrew its proposed settlement with the city on Nov. 17.
 
@@ -92,7 +93,9 @@ The complaint asks the court to:
 - Springfield News-Sun, "Urbana neighbors, Cedar Bog advocates push back against data center" — <https://www.springfieldnewssun.com/news/urbana-neighbors-cedar-bog-advocates-push-back-against-data-center/article_ef8b79ef-69ee-52f1-a625-70058877177e.html>
 - Urbana Daily Citizen, "Thor loses administrative appeal; federal lawsuit still in process" (Dec. 9, 2026) — <https://www.urbanacitizen.com/2026/12/09/thor-loses-administrative-appeal-federal-lawsuit-still-in-process/>
 - City of Urbana, "Response to Allegations of Lack of Transparency to Council: Overview and Timeline of Events" (Feb. 2026, per the file name) — <https://www.urbanaohio.com/uploads/1/2/4/6/124631710/data_center_timeline_public_notice_2.26.26.docx.pdf>
+- *Thor Equities LLC v. City of Urbana*, No. 2026 CV 112 (Champaign C.P. Dec. 9, 2026), ruling — <https://storage.courtlistener.com/recap/gov.uscourts.ohsd.313292/gov.uscourts.ohsd.313292.40.1.pdf>
 
+[ruling]: https://storage.courtlistener.com/recap/gov.uscourts.ohsd.313292/gov.uscourts.ohsd.313292.40.1.pdf
 [udc1209]: https://www.urbanacitizen.com/2026/12/09/thor-loses-administrative-appeal-federal-lawsuit-still-in-process/
 [city]: https://www.urbanaohio.com/uploads/1/2/4/6/124631710/data_center_timeline_public_notice_2.26.26.docx.pdf
 [udc1029]: https://www.urbanacitizen.com/2026/10/29/land-in-proposed-data-center-area-part-of-civil-case/
