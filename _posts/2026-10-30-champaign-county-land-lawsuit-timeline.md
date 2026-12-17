@@ -81,6 +81,7 @@ The complaint asks the court to:
 
 ## Related Posts
 
+- [What the Judge Actually Said: Inside the Thor Data Center Ruling]({% post_url 2026-12-17-inside-the-thor-data-center-ruling %}), on the Dec. 9 ruling against Thor
 - [The Thor Equities Data Center in Urbana, Ohio: Background and Timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %}), the full story, with the parcel map and both Thor lawsuits
 - [Holes in the Proposed Thor Equities Settlement]({% post_url 2026-10-07-thor-settlement-holes %}), on the settlement Thor withdrew Nov. 17
 
