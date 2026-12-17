@@ -1,17 +1,21 @@
 ---
 title: "Holes in the Proposed Thor Equities Settlement"
 date: 2026-10-30 20:22:29 -0400
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-17
+redirect_from:
+  - /2026/10/07/thor-settlement-holes.html
 tags: [urbana, champaign-county, data-centers, thor-equities, settlement, cedar-bog, local-government]
 categories: ["Local Interest"]
-excerpt: "In late September 2026, court-ordered mediation produced a proposed settlement of Thor Equities' federal lawsuit against the City of Urbana over its data center moratorium and zoning repeal. The terms are in a…"
+excerpt: "Thor Equities withdrew its proposed settlement with Urbana on Nov. 17, 2026. These 23 gaps in that deal remain a checklist for any new one. Updated Dec. 17 with the court ruling against Thor."
 ---
 
-In late September 2026, court-ordered mediation produced a proposed settlement of Thor Equities' federal lawsuit against the City of Urbana over its data center moratorium and zoning repeal. The terms are in a Memorandum of Understanding (MOU). Mayor Bill Bean summarized it in an Oct. 4 open letter and called it "a good deal." After council received the MOU in executive session on Oct. 6 and declined to vote, opponents obtained the text, and the Urbana Daily Citizen reported its key terms, including one the Mayor's letter left out: the project could grow to **2 million square feet**, more than four times the original proposal. On Oct. 20, council voted 4–3 to table the settlement. It can return at council's Nov. 3 meeting, which falls on Election Day.
+In late September 2026, court-ordered mediation produced a proposed settlement of Thor Equities' federal lawsuit against the City of Urbana over its data center moratorium and zoning repeal. The terms are in a Memorandum of Understanding (MOU). Mayor Bill Bean summarized it in an Oct. 4 open letter and called it "a good deal." After council received the MOU in executive session on Oct. 6 and declined to vote, opponents obtained the text, and the Urbana Daily Citizen reported its key terms, including one the Mayor's letter left out: the project could grow to **2 million square feet**, more than four times the original proposal. On Oct. 20, council voted 4–3 to table the settlement. Thor withdrew the deal on Nov. 17 before council ever approved it.
 
-*Updated Nov. 17, 2026: **Thor Equities has formally withdrawn the MOU**, hours before council was expected to take it up again, saying it mediated in good faith, got no response to repeated requests to meet with city leaders, and was told its presence at the Nov. 3 meeting was not needed. It says it will keep pursuing its lawsuits while staying open to a negotiated resolution. The signed MOU, filed in the federal case as [Doc. 34-1](https://storage.courtlistener.com/recap/gov.uscourts.ohsd.313292/gov.uscourts.ohsd.313292.34.1.pdf), set Oct. 7 as the target for council approval and has no withdrawal clause. No withdrawal notice had appeared on the federal docket as of Nov. 17. This post is kept as a record of the withdrawn deal and as a checklist for any new settlement. Earlier, on Nov. 3, voters approved a charter amendment banning data centers and council found its Oct. 20 tabling vote invalid. See the [timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %}) for details. Earlier update Oct. 22, 2026, after the Oct. 20 vote to table.*
+*Updated Dec. 17, 2026: **A county judge has upheld the city's rejection of Thor's application** (Dec. 9), a ruling Thor can appeal. A December federal court filing says settlement talks are at an impasse. The analysis below was written while the deal was pending; notes marked "Update" show where events have overtaken it.*
 
-*Related: [The Thor Equities Data Center in Urbana: Background and Timeline](/2026/10/02/urbana-thor-data-center-timeline.html) · [Champaign County Sues Over the 94-Acre Land Deal](/2026/10/30/champaign-county-land-lawsuit-timeline.html)*
+*Update of Nov. 17, 2026: **Thor Equities has formally withdrawn the MOU**, hours before council was expected to take it up again, saying it mediated in good faith, got no response to repeated requests to meet with city leaders, and was told its presence at the Nov. 3 meeting was not needed. It says it will keep pursuing its lawsuits while staying open to a negotiated resolution. The signed MOU, filed in the federal case as [Doc. 34-1](https://storage.courtlistener.com/recap/gov.uscourts.ohsd.313292/gov.uscourts.ohsd.313292.34.1.pdf), set Oct. 7 as the target for council approval and has no withdrawal clause. No withdrawal notice had appeared on the federal docket as of Nov. 17. This post is kept as a record of the withdrawn deal and as a checklist for any new settlement. Earlier, on Nov. 3, voters approved a charter amendment banning data centers and council found its Oct. 20 tabling vote invalid. See the [timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %}) for details. Earlier update Oct. 22, 2026, after the Oct. 20 vote to table.*
+
+*Related: [The Thor Equities Data Center in Urbana: Background and Timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %}) · [Champaign County Sues Over the 94-Acre Land Deal]({% post_url 2026-10-30-champaign-county-land-lawsuit-timeline %})*
 
 This post looks at what the deal leaves out or leaves open: 23 gaps, each with the question residents should put to council before any vote. For background, see the [timeline of the Thor data center dispute]({% post_url 2026-10-02-urbana-thor-data-center-timeline %}).
 
@@ -52,6 +56,8 @@ This post looks at what the deal leaves out or leaves open: 23 gaps, each with t
 **The hole:** That is the plaintiff’s number, not an independent assessment of what the city would likely owe. The city had real defenses: the BZA rejected the site plan, council repealed the zoning, a citizen group has reportedly intervened in the state case, and residents argue Thor never had a vested site plan. On Oct. 20, the Ohio Supreme Court ruled unanimously in a Lordstown case that a data center developer's rights did not vest when it submitted a site plan before a moratorium, because it had not yet completed site-plan review (*State ex rel. Bristolville 25 Developer LLC v. Lordstown*, 2026-Ohio-4073). The city found Thor's February application incomplete, so the ruling strengthens the city's hand on the state-law claim. Trading land-use control for the release of an inflated claim may be a poor bargain.
 
 **Ask:** Who estimated $115 million? What is the city’s own counsel’s assessment of the realistic exposure and the chance of winning, especially after the Lordstown ruling? Is the city’s insurance carrier involved, and does it cover any of the exposure?
+
+**Update (Dec. 17):** On Dec. 9, Judge Nick Selvaggio upheld the city's finding that Thor's application was incomplete. That further strengthens the city's hand, though he did not decide Thor's vested-rights claim, and the federal suit for damages continues.
 
 ### 5. School revenue is unquantified
 
@@ -145,6 +151,8 @@ This post looks at what the deal leaves out or leaves open: 23 gaps, each with t
 
 **Ask:** If voters approve the charter amendment, does the consent decree override it? Why not wait until after Nov. 3?
 
+**Update (Dec. 17):** Voters approved the ban on Nov. 3 with 77 percent of the vote. Any new settlement would have to deal with it directly.
+
 ### 16. The state court case and citizen intervenors
 
 **What we’ve been told:** The letter discusses only the federal case.
@@ -152,6 +160,8 @@ This post looks at what the deal leaves out or leaves open: 23 gaps, each with t
 **The hole:** Thor also appealed in Champaign County Common Pleas Court, and a citizen group has reportedly been allowed to intervene there. It’s not clear whether the settlement resolves that case, or how the intervenors’ rights are protected.
 
 **Ask:** Does the settlement dismiss the Common Pleas appeal? Were the intervenors consulted, and can the settlement bind them?
+
+**Update (Dec. 17):** Thor lost the Common Pleas appeal on Dec. 9 and can take it to a higher court. In the federal case, the citizen group's motion to intervene is still waiting for a decision.
 
 ## D. Enforcement and Accountability
 
@@ -227,3 +237,5 @@ This post looks at what the deal leaves out or leaves open: 23 gaps, each with t
 - Court News Ohio, "Village Can Reject Data Center Construction Application After Moratorium Imposed" (Oct. 20, 2026), summarizing *State ex rel. Bristolville 25 Developer LLC v. Lordstown*, Slip Opinion No. 2026-Ohio-4073 — <https://www.courtnewsohio.gov/cases/2026/SCO/1020/251497.asp>
 - Peak of Ohio, "Thor Equities withdraws agreement with City of Urbana over proposed technology hub" (Nov. 17, 2026) — <https://www.peakofohio.com/local-news/thor-equities-withdraws-agreement-with-city-of-urbana-over-proposed-technology-hub/>
 - Signed MOU, "Terms of Proposed Settlement" (Sept. 25, 2026), filed as Doc. 34-1 in No. 3:26-cv-00196 (S.D. Ohio) — <https://storage.courtlistener.com/recap/gov.uscourts.ohsd.313292/gov.uscourts.ohsd.313292.34.1.pdf>
+- Peak of Ohio, "Judge upholds Urbana’s rejection of Thor data center application" (Dec. 9, 2026) — <https://www.peakofohio.com/featured-news/judge-upholds-urbanas-rejection-of-thor-data-center-application/>
+- Citizen intervenors' notice, Doc. 40 in No. 3:26-cv-00196 (S.D. Ohio) (Dec. 11, 2026) — <https://storage.courtlistener.com/recap/gov.uscourts.ohsd.313292/gov.uscourts.ohsd.313292.40.0.pdf>

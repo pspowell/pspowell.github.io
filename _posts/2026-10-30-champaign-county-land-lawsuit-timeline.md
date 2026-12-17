@@ -1,6 +1,9 @@
 ---
 title: "Champaign County Sues Over the 94-Acre Land Deal in the Thor Data Center Area: Timeline"
 date: 2026-10-30 20:22:29 -0400
+last_modified_at: 2026-12-17
+redirect_from:
+  - /2026/10/30/champaign-county-land-lawsuit-timeline.html
 tags: [urbana, champaign-county, data-centers, thor-equities, lawsuits, land-sales, local-government]
 categories: ["Local Interest"]
 excerpt: "On Wednesday, Oct. 28, 2026, Champaign County Prosecutor Kevin Talebi filed a civil complaint in Champaign County Common Pleas Court for the Champaign County Commissioners. The defendants are Urbana0624C LLC, the buyer…"
@@ -10,7 +13,9 @@ On Wednesday, Oct. 28, 2026, Champaign County Prosecutor Kevin Talebi filed a ci
 
 The county says the buyer defaulted by failing to close in early 2026. It wants the court to confirm that the county no longer has to sell, and to order the title agency to turn over the earnest money.
 
-This is a separate case from Thor's two lawsuits against the city of Urbana. For the full data center story, see [The Thor Equities Data Center in Urbana, Ohio: Background and Timeline](/2026/10/02/urbana-thor-data-center-timeline.html).
+*Updated December 17, 2026: the county's case is still pending, with no ruling reported. Added the buyer's link to Highland Real Estate from city records, and the outcome of the election, the settlement, and Thor's state appeal.*
+
+This is a separate case from Thor's two lawsuits against the city of Urbana. For the full data center story, see [The Thor Equities Data Center in Urbana, Ohio: Background and Timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %}).
 
 ## Where the Land Is
 
@@ -37,6 +42,7 @@ The [Oct. 29 article][udc1029] names Thor Equities and Highland Real Estate as t
 | June 25, 2024 (on or about) | The county designates the Champaign Economic Partnership as its agent for the sale of 94.11 acres. ([UDC][udc1029]) |
 | Sept. 17, 2024 | The CEP signs a real estate purchase agreement to sell the 94.11 acres to Urbana0624C LLC. The contract price at closing is **$3,293,850**, about $35,000 an acre. ([UDC][udc1029]) |
 | Sept. 18, 2024 | Urbana0624C LLC signs the agreement. A **$10,000** first deposit goes to Talon Title Agency when the agreement is signed. ([UDC][udc1029]) |
+| Nov. 19, 2024 | Urbana City Council gives first reading to Ordinance 4612-24, a pre-annexation agreement with Urbana0624C LLC covering land that includes the county's. A [city timeline][city] released in February 2026 identifies the LLC as Highland. |
 | Sept. 5, 2025 | Urbana0624C LLC pays a second deposit of **$20,000** to Talon. ([UDC][udc1029]) |
 | Feb. 2026 | Thor's data center plans become public. County officials have said they did not know the land was part of a data center campus when they agreed to sell it. The commissioners write that they had not been told of any data center plan for the proposed industrial park, and that zoning on the land belongs to the city, not the county. They say they are looking for a way out of the purchase agreement. ([News-Sun][sns-feb]) |
 | Jan.–March 2026 (first quarter) | According to the complaint, Urbana0624C LLC fails to close on the purchase, though the county and the CEP were ready to transfer title. ([UDC][udc1029]) |
@@ -48,6 +54,7 @@ The [Oct. 29 article][udc1029] names Thor Equities and Highland Real Estate as t
 | Sept. 30, 2026 | The county tells both defendants in writing that Urbana0624C LLC is in default, that the county will not close or transfer the land, and that its obligations under the agreement are terminated. ([UDC][udc1029]) |
 | Oct. 28, 2026 | The county files its civil complaint in Champaign County Common Pleas Court against Urbana0624C LLC and Talon Title Agency LLC. ([UDC][udc1029]) |
 | Oct. 29, 2026 | The Urbana Daily Citizen reports the filing. Talebi says the county's position is that Urbana0624C breached the contract and that the earnest money held by the title agency should be forfeited to the county. ([UDC][udc1029]) |
+| Dec. 9, 2026 | The Urbana Daily Citizen reports that the county's case is still working its way through Common Pleas Court. The same day, a judge in that court rules against Thor in its separate appeal over the city's rejection of its data center application. ([UDC][udc1209]) |
 
 ## What the County Is Asking For
 
@@ -60,21 +67,21 @@ The complaint asks the court to:
 
 ## Why It Matters
 
-- **Acreage.** Thor told the federal court it had assembled about 230 acres. County auditor records show 144.7 acres in Thor-named LLCs (see the parcel table in the [main timeline](/2026/10/02/urbana-thor-data-center-timeline.html)). The county's 94 acres are not part of either figure. If the county wins, the parcel stays out of the project.
+- **Acreage.** Thor told the federal court it had assembled about 230 acres. County auditor records show 144.7 acres in Thor-named LLCs (see the parcel table in the [main timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %})). The county's 94 acres are not part of either figure. If the county wins, the parcel stays out of the project.
 - **The third deposit.** The buyer paid it in September 2026, five months after the default notice. That suggests it still considers the agreement alive. The county says the agreement ended with the default.
-- **Timing.** The complaint was filed six days before the Nov. 3 election, where Urbana voters decide a charter amendment banning data centers and a recall of Mayor Bill Bean. City council may also take up the tabled Thor settlement that night.
+- **Timing.** The complaint was filed six days before the Nov. 3 election, when Urbana voters banned data centers and recalled Mayor Bill Bean. Thor withdrew its proposed settlement with the city on Nov. 17.
 
 ## Open Questions
 
 - Will Urbana0624C LLC or Talon contest the complaint, and on what grounds?
-- What role, if any, does Thor Equities have in Urbana0624C LLC? The county has not said in this filing.
-- Would the proposed city–Thor settlement, if approved, depend on access to or use of the county's 94 acres?
+- What role, if any, does Thor Equities have in Urbana0624C LLC? The county has not said in this filing. City records tie the LLC to Highland, and the Urbana Daily Citizen describes the purchase as Thor's and Highland Real Estate's.
+- With data centers now banned in the city and the settlement withdrawn, does the buyer still want the land?
 - Why is the county seeking only the $30,000 paid before default, and not the third $10,000 deposit?
 
 ## Related Posts
 
-- [The Thor Equities Data Center in Urbana, Ohio: Background and Timeline](/2026/10/02/urbana-thor-data-center-timeline.html), the full story, with the parcel map and both Thor lawsuits
-- [Holes in the Proposed Thor Equities Settlement](/2026/10/07/thor-settlement-holes.html), on the settlement council tabled Oct. 20
+- [The Thor Equities Data Center in Urbana, Ohio: Background and Timeline]({% post_url 2026-10-02-urbana-thor-data-center-timeline %}), the full story, with the parcel map and both Thor lawsuits
+- [Holes in the Proposed Thor Equities Settlement]({% post_url 2026-10-07-thor-settlement-holes %}), on the settlement Thor withdrew Nov. 17
 
 ## Sources
 
@@ -83,7 +90,11 @@ The complaint asks the court to:
 - Urbana Daily Citizen, "Council OKs zoning reversal" (June 16, 2026) — <https://www.urbanacitizen.com/2026/06/16/city-council-approves-zoning-reversal-relating-to-data-centers/>
 - Springfield News-Sun, "Potential data center considered for Champaign County" (Feb. 2026) — <https://www.springfieldnewssun.com/news/potential-data-center-considered-for-champaign-county/BYYV3EK3ARGZFM4ARE3NPOSEH4/>
 - Springfield News-Sun, "Urbana neighbors, Cedar Bog advocates push back against data center" — <https://www.springfieldnewssun.com/news/urbana-neighbors-cedar-bog-advocates-push-back-against-data-center/article_ef8b79ef-69ee-52f1-a625-70058877177e.html>
+- Urbana Daily Citizen, "Thor loses administrative appeal; federal lawsuit still in process" (Dec. 9, 2026) — <https://www.urbanacitizen.com/2026/12/09/thor-loses-administrative-appeal-federal-lawsuit-still-in-process/>
+- City of Urbana, "Response to Allegations of Lack of Transparency to Council: Overview and Timeline of Events" (Feb. 2026, per the file name) — <https://www.urbanaohio.com/uploads/1/2/4/6/124631710/data_center_timeline_public_notice_2.26.26.docx.pdf>
 
+[udc1209]: https://www.urbanacitizen.com/2026/12/09/thor-loses-administrative-appeal-federal-lawsuit-still-in-process/
+[city]: https://www.urbanaohio.com/uploads/1/2/4/6/124631710/data_center_timeline_public_notice_2.26.26.docx.pdf
 [udc1029]: https://www.urbanacitizen.com/2026/10/29/land-in-proposed-data-center-area-part-of-civil-case/
 [udc0616]: https://www.urbanacitizen.com/2026/06/16/city-council-approves-zoning-reversal-relating-to-data-centers/
 [sns-feb]: https://www.springfieldnewssun.com/news/potential-data-center-considered-for-champaign-county/BYYV3EK3ARGZFM4ARE3NPOSEH4/
