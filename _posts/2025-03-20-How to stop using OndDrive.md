@@ -5,6 +5,7 @@ categories: ["Windows & PC Help"]
 redirect_from:
   - "/tech/2025/03/20/How-to-stop-using-OndDrive.html"
 excerpt: "It's a common issue to want to revert your system's folder locations after OneDrive has taken over. Here's a detailed, step-by-step guide to help you quit OneDrive, move your files, and restore your default folder…"
+tags: [windows, onedrive, cloud-storage]
 ---
 
 

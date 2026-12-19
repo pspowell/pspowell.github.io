@@ -51,7 +51,7 @@ I'm active in several Champaign County and central Ohio community efforts, inclu
 - **[Fidelity-to-GnuCash import pipeline]({% post_url 2026-03-05-fidelity-import-classification-table %}):** Power Query and Python that turn brokerage exports into clean double-entry books
 - **[Welding cart build]({% post_url 2026-10-17-welding-cart-build-plan %}):** drawings, cut list and assembly for a square-tube cart
 - **[Old tractor recommissioning]({% post_url 2026-09-25-bringing-an-old-tractor-back-into-service %}):** a checklist for waking up equipment that has sat for years
-- **[Jekyll on WSL]({% post_url 2025-11-23-installing-jekyll-on-wsl %}):** the setup behind this site, plus a one-command install script
+- **[Jekyll on WSL]({% post_url 2026-11-14-installing-jekyll-on-wsl %}):** the setup behind this site, plus a one-command install script
 - **Local-Labor Directory** for community members
 - **WinPE boot disk integration** for backup/restore automation
 

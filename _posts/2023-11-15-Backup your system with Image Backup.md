@@ -5,6 +5,7 @@ categories: ["Windows & PC Help"]
 redirect_from:
   - "/tech/2023/11/15/Backup-your-system-with-Image-Backup.html"
 excerpt: "This batch file is meant to easily create a system image of the boot drive and all other essential partitions and data needed to successfully boot the computer. It creates the backup on whatever drive it is installed on."
+tags: [windows, backup, system-image]
 ---
 
 ## Backup your system with Image_Backup.bat
@@ -16,7 +17,7 @@ This batch file is meant to easily create a system image of the boot drive and a
 
 ### Download or create the Image_Backup.bat file
 
-I've written an article on downloading a set of [Windows Tech Helper files](https://pspowell.github.io/tech/2023/11/08/Windows-Tech-Helper-files.html).  Just download the files, then extract all.  The file Image_Backup.bat file will be in the Windows Image Backup section, along with a few others.
+I've written an article on downloading a set of [Windows Tech Helper files]({{ '/2024/08/06/Windows-Tech-Helper-files.html' | relative_url }}).  Just download the files, then extract all.  The file Image_Backup.bat file will be in the Windows Image Backup section, along with a few others.
 
 Or... get just the batch file [HERE](https://github.com/pspowell/Windows-tech-helper-files/blob/main/Windows%20Image%20Backup/Image_Backup.bat).  You may get warnings because you're downloading a batch file from the internet and should select to Keep the download.  Also, right-click on the Image_Backup.bat file in File Explorer select `<Properties>`, then select `<Unblock>`
 

@@ -40,7 +40,7 @@ git checkout main && git reset --hard origin/archive/minima && git push --force
 
 ## 2. A Local Build That Matches GitHub Pages
 
-I build on Windows 11 under WSL2. The full setup is in [Installing Jekyll on WSL]({% post_url 2025-11-23-installing-jekyll-on-wsl %}). The two things that matter most:
+I build on Windows 11 under WSL2. The full setup is in [Installing Jekyll on WSL]({% post_url 2026-11-14-installing-jekyll-on-wsl %}). The two things that matter most:
 
 - **Use GitHub's Ruby version and the `github-pages` gem**, not a global `gem install jekyll`. GitHub Pages runs Jekyll 3.10 on Ruby 3.3; a global install gives you Jekyll 4 and builds that don't match. Current versions are listed at [pages.github.com/versions](https://pages.github.com/versions/).
 - **Keep the repo in the Linux filesystem** (`~/dev`), not under `/mnt/c`. Builds are much faster and live reload actually notices your edits.

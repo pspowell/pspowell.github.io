@@ -6,8 +6,6 @@ categories: ["AI & Chat Tools"]
 excerpt: "A chat policy block is a structured section of instructions that defines how a chat should process inputs, apply rules, handle edge cases, and format outputs. Used well, it turns a general-purpose assistant into a much…"
 ---
 
-# Chat Policy Block Reference Guide {#chat-policy-block-reference-guide}
-
 A chat policy block is a structured section of instructions that defines how a chat should process inputs, apply rules, handle edge cases, and format outputs. Used well, it turns a general-purpose assistant into a much more consistent processing tool.
 
 This guide explains the purpose of a chat policy block, where it fits in a workflow, how to design one, common patterns, tips and tricks, useful development tools, and examples you can adapt.

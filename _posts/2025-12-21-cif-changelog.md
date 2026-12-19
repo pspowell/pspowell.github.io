@@ -6,8 +6,6 @@ categories: ["AI & Chat Tools"]
 excerpt: "This changelog records normative changes to the CIF language."
 ---
 
-# CIF CHANGELOG {#cif-changelog}
-
 This changelog records **normative changes** to the CIF language.
 
 ## v1.3 (Locked) {#v1-3}

@@ -3,7 +3,7 @@ title: "What Happens to a Covered Call if the Market Crashes"
 date: 2025-10-31 11:07:23 -0400
 tags: [investing, covered-calls, options, risk-management]
 categories: ["Money & Retirement"]
-excerpt: "When you sell (write) a covered call, you…"
+excerpt: "What a market crash does to a covered call position: the call loses value, but the shares you own take the hit, and the premium only softens the loss."
 ---
 
 ## 🧠 Understanding the Covered Call

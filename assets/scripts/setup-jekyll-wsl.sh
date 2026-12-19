@@ -97,48 +97,70 @@ bundle config set --local path vendor/bundle
 bundle install
 grep -qx 'vendor/' .gitignore 2>/dev/null || echo 'vendor/' >> .gitignore
 
-# --- Step 9 shortcuts: jserve, jpull and jpub -----------------------------------
-# Each one is added only if it isn't already in ~/.bashrc, so re-running the
-# script picks up any shortcut added in a newer version.
-if ! grep -q '^jserve()' "$HOME/.bashrc"; then
-  cat >> "$HOME/.bashrc" <<EOF
+# --- Step 9 shortcuts: jserve, jpull, jpub and jsite ------------------------------
+# The shortcuts work on whichever site folder you're in. Outside a site folder they
+# use your main site (the first one this script set up). Re-running the script
+# replaces the shortcuts with the latest version and never changes the main site.
+BASHRC="$HOME/.bashrc"
+MAIN_SITE="$(sed -n 's/^export JEKYLL_MAIN_SITE="\(.*\)"$/\1/p' "$BASHRC" | tail -1)"
+[ -n "$MAIN_SITE" ] || MAIN_SITE="$REPO_DIR"
 
-# Start the Jekyll site: type "jserve" (added by setup-jekyll-wsl.sh)
-jserve() {
-  cd "$REPO_DIR" || return
-  (sleep 6 && explorer.exe http://localhost:4000) &
-  bundle exec jekyll serve --livereload "\$@"
-}
+# Remove shortcuts from earlier versions of this script (plain functions) and
+# the marked block from this version, then write a fresh block.
+awk '
+  /^# >>> jekyll shortcuts/ {skip=1; next}
+  /^# <<< jekyll shortcuts/ {skip=0; next}
+  /\(added by setup-jekyll-wsl\.sh\)$/ {old=1; next}
+  old && /^}$/ {old=0; next}
+  !skip && !old
+' "$BASHRC" > "$BASHRC.tmp" && mv "$BASHRC.tmp" "$BASHRC"
+
+cat >> "$BASHRC" <<EOF
+# >>> jekyll shortcuts (setup-jekyll-wsl.sh) >>>
+export JEKYLL_MAIN_SITE="$MAIN_SITE"
 EOF
-fi
-
-if ! grep -q '^jpull()' "$HOME/.bashrc"; then
-  cat >> "$HOME/.bashrc" <<EOF
-
-# Pull the latest site changes: type "jpull" (added by setup-jekyll-wsl.sh)
+cat >> "$BASHRC" <<'EOF'
+# Go to the site you're working on: the repo you're in, or the main site.
+_jsite_dir() {
+  local top; top=$(git rev-parse --show-toplevel 2>/dev/null)
+  if [ -n "$top" ] && [ -f "$top/_config.yml" ]; then cd "$top"; else cd "$JEKYLL_MAIN_SITE"; fi
+}
+# jsite NAME: jump to a site folder in ~/dev (e.g. "jsite philiph966"); no NAME lists them.
+jsite() {
+  if [ -z "$1" ]; then ls -d ~/dev/*/ 2>/dev/null; return; fi
+  local d; d=$(ls -d ~/dev/"$1"*/ 2>/dev/null | head -1)
+  if [ -n "$d" ]; then cd "$d" && pwd; else echo "No site in ~/dev starting with '$1'"; return 1; fi
+}
+# jserve: build and preview the site; uses port 4000, or the next free one.
+jserve() {
+  _jsite_dir || return
+  local port=4000
+  while ss -ltn 2>/dev/null | grep -q ":$port "; do port=$((port+1)); done
+  echo "Serving $(basename "$PWD") at http://localhost:$port"
+  (sleep 6 && explorer.exe "http://localhost:$port") &
+  bundle exec jekyll serve --livereload --port "$port" \
+    --livereload-port $((35729 + port - 4000)) "$@"
+}
+# jpull: get the latest changes; reinstalls gems only if the Gemfile changed.
 jpull() {
-  cd "$REPO_DIR" || return
-  local before; before=\$(git rev-parse HEAD)
+  _jsite_dir || return
+  local before; before=$(git rev-parse HEAD)
   git pull --ff-only || return
-  if ! git diff --quiet "\$before" HEAD -- Gemfile Gemfile.lock; then
+  if ! git diff --quiet "$before" HEAD -- Gemfile Gemfile.lock; then
     echo "Gemfile changed - updating gems..."
     bundle install
   fi
 }
-EOF
-fi
-
-if ! grep -q '^jpub()' "$HOME/.bashrc"; then
-  cat >> "$HOME/.bashrc" <<EOF
-
-# Commit and push the site: type jpub "message" (added by setup-jekyll-wsl.sh)
+# jpub "message": add, commit and push every change in the site.
 jpub() {
-  cd "$REPO_DIR" || return
-  git add . && git commit -m "\${1:-Update site}" && git push
+  _jsite_dir || return
+  git status --short
+  git add . && git commit -m "${1:-Update site}" && git push
 }
+# <<< jekyll shortcuts <<<
 EOF
-fi
 
 say "All set. Close this terminal and open a new one, then type:  jserve"
 say "Get the latest changes first with:  jpull"
 say "When you're happy with a change, publish it with:  jpub \"New post\""
+say "Work on another site in ~/dev with:  jsite NAME   (then jserve, jpull, jpub)"

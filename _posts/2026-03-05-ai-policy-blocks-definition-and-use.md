@@ -6,8 +6,6 @@ categories: ["AI & Chat Tools"]
 excerpt: "AI systems often interpret data based on context and probability. A policy block provides explicit rules that control how the AI interprets information and performs a task."
 ---
 
-# AI Policy Blocks: Definition and Use {#ai-policy-blocks-definition-and-use}
-
 AI systems often interpret data based on context and probability.  
 A **policy block** provides explicit rules that control how the AI interprets information and performs a task.
 
@@ -15,7 +13,7 @@ A policy block acts like a **mini‑specification** or **rulebook** for a datase
 
 ---
 
-# Definition {#definition}
+## Definition {#definition}
 
 **Policy block**
 
@@ -25,7 +23,7 @@ Policy blocks remove ambiguity and enforce consistent behavior across different 
 
 ---
 
-# Purpose {#purpose}
+## Purpose {#purpose}
 
 Policy blocks are used to:
 
@@ -38,11 +36,11 @@ They effectively function as **operating instructions for the AI**.
 
 ---
 
-# Core Components of a Policy Block {#components}
+## Core Components of a Policy Block {#components}
 
 A strong policy block typically contains the following sections.
 
-## Scope {#scope}
+### Scope {#scope}
 
 Defines the dataset or problem domain the rules apply to.
 
@@ -55,7 +53,7 @@ should be interpreted when generating accounting rollups.
 
 ---
 
-## Rules {#rules}
+### Rules {#rules}
 
 The core interpretation logic.
 
@@ -67,7 +65,7 @@ Trades must be ignored when calculating cash flow.
 
 ---
 
-## Exclusions {#exclusions}
+### Exclusions {#exclusions}
 
 Defines items that must never be processed as normal data.
 
@@ -81,7 +79,7 @@ DIVIDEND REINVESTMENT
 
 ---
 
-## Mappings {#mappings}
+### Mappings {#mappings}
 
 Defines how raw data maps to structured outputs.
 
@@ -95,7 +93,7 @@ Fees → Expenses:Investment Fees
 
 ---
 
-## Formulas {#formulas}
+### Formulas {#formulas}
 
 Defines calculation logic.
 
@@ -115,7 +113,7 @@ MarketChange =
 
 ---
 
-## Validation / Sanity Checks {#sanity-checks}
+### Validation / Sanity Checks {#sanity-checks}
 
 Used to detect errors or misclassification.
 
@@ -127,9 +125,9 @@ Fees greater than $10,000 per month should be flagged.
 
 ---
 
-# Why Policy Blocks Are Powerful {#why-policy-blocks}
+## Why Policy Blocks Are Powerful {#why-policy-blocks}
 
-## Prevent incorrect assumptions {#prevent-assumptions}
+### Prevent incorrect assumptions {#prevent-assumptions}
 
 Without explicit rules, AI may misinterpret data.
 
@@ -152,7 +150,7 @@ prevents that error.
 
 ---
 
-## Preserve knowledge across chats {#knowledge-preservation}
+### Preserve knowledge across chats {#knowledge-preservation}
 
 AI conversations do not retain permanent memory.
 
@@ -160,7 +158,7 @@ Policy blocks allow you to **reapply previously discovered rules** in future ses
 
 ---
 
-## Enforce consistent outputs {#consistent-outputs}
+### Enforce consistent outputs {#consistent-outputs}
 
 Using the same policy block ensures:
 
@@ -174,11 +172,11 @@ across different AI sessions or tools.
 
 ---
 
-# When to Use Policy Blocks {#when-to-use}
+## When to Use Policy Blocks {#when-to-use}
 
 Policy blocks are useful whenever you work with:
 
-### Messy datasets
+#### Messy datasets
 
 Examples:
 
@@ -189,7 +187,7 @@ Examples:
 
 ---
 
-### Domain logic
+#### Domain logic
 
 Examples:
 
@@ -200,7 +198,7 @@ Examples:
 
 ---
 
-### Repeated AI workflows
+#### Repeated AI workflows
 
 Examples:
 
@@ -212,7 +210,7 @@ data export → analytics pipeline
 
 ---
 
-# Mental Model {#mental-model}
+## Mental Model {#mental-model}
 
 Policy blocks can be thought of as:
 
@@ -224,7 +222,7 @@ They control **how the AI interprets reality within a task**.
 
 ---
 
-# Expected Benefits {#benefits}
+## Expected Benefits {#benefits}
 
 Properly designed policy blocks produce:
 
@@ -235,7 +233,7 @@ Properly designed policy blocks produce:
 
 ---
 
-# Summary {#summary}
+## Summary {#summary}
 
 Policy blocks transform AI interactions from:
 

@@ -156,7 +156,7 @@ Assets:Investments:Fidelity:Cash -5
 
 ---
 
-# Fidelity Import Policy Block {#fidelity-import-policy-block}
+## Fidelity Import Policy Block {#fidelity-import-policy-block}
 
 The Python importer must classify Fidelity activity codes according to the following rules.
 

@@ -6,8 +6,6 @@ categories: ["Money & Retirement"]
 excerpt: "If you’ve spent any time around markets, you’ve heard labels like day trader, swing trader, or scalper. Those labels describe how someone trades: their time horizon, tools, risk tolerance, and even personality."
 ---
 
-# Types of Traders and Trading Strategies {#types-of-traders-trading-strategies}
-
 If you’ve spent any time around markets, you’ve heard labels like *day trader*, *swing trader*, or *scalper*. Those labels describe **how** someone trades: their time horizon, tools, risk tolerance, and even personality.
 
 This guide breaks down the major trader types and the common strategies they use so you can start to see where you might fit—and just as importantly, where you *don’t*.

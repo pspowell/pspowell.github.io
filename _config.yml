@@ -89,7 +89,6 @@ exclude:
   - Rakefile
   - README.md
   - tmp
-  - _config.yml.save
   - CLAUDE.md
   - _config.highserv.yml
 keep_files:

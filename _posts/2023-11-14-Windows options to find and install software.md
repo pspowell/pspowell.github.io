@@ -5,6 +5,7 @@ categories: ["Windows & PC Help"]
 redirect_from:
   - "/software/2023/11/15/Windows-options-to-find-and-install-software.html"
 excerpt: "This blog describes several different ways to install software on a Windows PC. With the exception of a direct download, all provide an assurance that the software is coming from a reputable source. Links are provided…"
+tags: [windows, software-install, winget]
 ---
 
 This blog describes several different ways to install software on a Windows PC.  With the exception of a direct download, all provide an assurance that the software is coming from a reputable source.  Links are provided where helpful.

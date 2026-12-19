@@ -5,6 +5,7 @@ categories: ["Windows & PC Help"]
 redirect_from:
   - "/tech/2023/11/18/Image-Windows-with-native-Windows-tools.html"
 excerpt: "While many third-party tools exist to backup your PC, a Windows Image Backup created using the Microsoft tools has several advantages…"
+tags: [windows, backup, system-image]
 ---
 While many third-party tools exist to backup your PC, a Windows Image Backup created using the Microsoft tools has several advantages:
 
@@ -34,4 +35,4 @@ Recovery in Windows 10:
 
 [WATCH A VIDEO OF THIS (Windows 10 and step sequence is different)](https://youtu.be/ap2Nd3ZtJi0?si=Yt3RXhW--SvZ_LU0)
 
-I've written a few helper tools to automate this and handle exceptions, like using a flash drive.  These tools are available [HERE](https://pspowell.github.io/tech/2023/11/08/Windows-Tech-Helper-files.html)
+I've written a few helper tools to automate this and handle exceptions, like using a flash drive.  These tools are available [HERE]({{ '/2024/08/06/Windows-Tech-Helper-files.html' | relative_url }})

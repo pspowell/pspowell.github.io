@@ -1,4 +1,5 @@
 # Extra settings for the copy of the site hosted at www.highserv.com (VeeroTech).
 # Used only by:  bundle exec jekyll build --config _config.yml,_config.highserv.yml
-# (the hpub shortcut does this). GitHub Pages ignores this file.
+# (the deploy-highserv.yml GitHub Actions workflow does this on every push to main).
+# GitHub Pages ignores this file.
 url: "https://www.highserv.com"

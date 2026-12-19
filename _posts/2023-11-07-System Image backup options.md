@@ -5,6 +5,7 @@ categories: ["Windows & PC Help"]
 redirect_from:
   - "/tech/2023/11/15/System-Image-backup-options.html"
 excerpt: "It is critically important to take an image backup of the operating system periodically. An image backup differs from a file backup in that it images the entire disk instead of just files, and allows the disc to be…"
+tags: [windows, backup, system-image]
 ---
 
 It is critically important to take an image backup of the operating
@@ -29,11 +30,11 @@ This option typically requires a separate boot disk or USB in order to restore t
 
 This option does not require any extra software and typically can be restored
   using the system troubleshooting menu which is available on windows
-  boot.  I've written a seperate blog on this [here](https://pspowell.github.io/tech/2023/11/07/Image-Windows-with-native-Windows-tools.html)
+  boot.  I've written a seperate blog on this [here]({{ '/2023/11/18/Image-Windows-with-native-Windows-tools.html' | relative_url }})
   
 ### My Recommendation
 I'm a fan of two methods in particular however. The first uses commands or scripts that execute native Windows commands to build a backup, and the second uses a prebuilt technician boot USB which includes most of the options above.  I've written a post for each of those methods:
 
-1.  Image Windows with native Windows tools [\[I've written a blog\]](https://pspowell.github.io/tech/2023/11/07/Image-Windows-with-native-Windows-tools.html) [\[and another\]](https://pspowell.github.io/tech/2023/11/08/Windows-Tech-Helper-files.html)
-2.  Build and use the Hirens BootPE USB [\[another blog\]](https://pspowell.github.io/tech/2023/11/08/Build-and-use-the-Hirens-BootCD-PE-USB.html)
+1.  Image Windows with native Windows tools [\[I've written a blog\]]({{ '/2023/11/18/Image-Windows-with-native-Windows-tools.html' | relative_url }}) [\[and another\]]({{ '/2024/08/06/Windows-Tech-Helper-files.html' | relative_url }})
+2.  Build and use the Hirens BootPE USB [\[another blog\]]({{ '/2024/09/27/Build-and-use-the-Hirens-BootCD-PE-USB.html' | relative_url }})
 

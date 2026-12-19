@@ -3,15 +3,16 @@ title: ".NET Static Methods for PowerShell Cheat Sheet"
 date: 2025-10-31 07:32:31 -0400
 tags: [PowerShell, .NET, Reference, CheatSheet]
 categories: ["Coding & Automation"]
+excerpt: "A quick-reference table of the .NET static methods and properties you can call from PowerShell with [Type]::Member, from math and strings to dates and paths."
 ---
 
-# 🧩 PowerShell → .NET Static Method Cheat Sheet
+## 🧩 PowerShell → .NET Static Method Cheat Sheet
 
 > Common static methods and properties you can call with `[Type]::Member`.
 
 ---
 
-## 🧮 `[Math]` — Numeric Operations
+### 🧮 `[Math]` — Numeric Operations
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -26,7 +27,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## 🕓 `[DateTime]` — Date & Time
+### 🕓 `[DateTime]` — Date & Time
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -39,7 +40,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## 📄 `[IO.File]` — File Handling
+### 📄 `[IO.File]` — File Handling
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -51,7 +52,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## 📁 `[IO.Directory]` — Directories
+### 📁 `[IO.Directory]` — Directories
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -62,7 +63,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## 🌐 `[Environment]` — System Info
+### 🌐 `[Environment]` — System Info
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -74,7 +75,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## 🔤 `[String]` — String Utilities
+### 🔤 `[String]` — String Utilities
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -86,7 +87,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## 🔢 `[Convert]` — Type Conversions
+### 🔢 `[Convert]` — Type Conversions
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -97,7 +98,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## 🧩 `[Guid]` — Identifiers
+### 🧩 `[Guid]` — Identifiers
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -106,7 +107,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## ⚙️ `[Activator]` — Dynamic Instantiation
+### ⚙️ `[Activator]` — Dynamic Instantiation
 
 | Example | Result | Description |
 |----------|---------|-------------|
@@ -115,7 +116,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## ♻️ `[GC]` — Garbage Collector
+### ♻️ `[GC]` — Garbage Collector
 
 | Example | Description |
 |----------|-------------|
@@ -123,7 +124,7 @@ categories: ["Coding & Automation"]
 
 ---
 
-## 📚 References
+### 📚 References
 
 - [.NET Base Class Library Reference](https://learn.microsoft.com/en-us/dotnet/api/?view=netframework-4.8)
 - [PowerShell about_Types](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_Types)

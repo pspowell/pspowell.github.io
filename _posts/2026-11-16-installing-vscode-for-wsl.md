@@ -8,7 +8,7 @@ excerpt: "One script installs VS Code on Windows, connects it to Ubuntu on WSL, 
 
 VS Code runs on Windows, but with the **WSL** extension it edits files and runs terminals *inside* Ubuntu, so your Linux tools, permissions and line endings all behave. This guide sets that up, with two downloadable scripts that do the whole thing for you.
 
-It assumes WSL and Ubuntu are already installed. If they aren't, start with [Power-user WSL setup from scratch]({% post_url 2026-03-19-power-user-wsl-setup-from-scratch %}) or [Installing Jekyll on WSL]({% post_url 2025-11-23-installing-jekyll-on-wsl %}).
+It assumes WSL and Ubuntu are already installed. If they aren't, start with [Power-user WSL setup from scratch]({% post_url 2026-03-19-power-user-wsl-setup-from-scratch %}) or [Installing Jekyll on WSL]({% post_url 2026-11-14-installing-jekyll-on-wsl %}).
 
 ## What You End Up With
 

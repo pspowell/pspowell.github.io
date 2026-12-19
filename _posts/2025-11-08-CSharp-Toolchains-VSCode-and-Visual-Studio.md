@@ -11,15 +11,13 @@ categories: ["Coding & Automation"]
 excerpt: "This guide explains how the C# toolchain works with Visual Studio Code and Visual Studio, how the .NET SDK fits into the picture, and how to configure projects correctly."
 ---
 
-# C# Toolchains: VSCode and Visual Studio {#csharp-toolchains-vscode-and-visual-studio}
-
 This guide explains how the C# toolchain works with **Visual Studio Code** and **Visual Studio**, how the .NET SDK fits into the picture, and how to configure projects correctly.
 
 Understanding the toolchain helps when debugging build issues, setting up development environments, or maintaining consistent builds across machines.
 
 ---
 
-# Overview of the C# Toolchain {#overview-of-the-csharp-toolchain}
+## Overview of the C# Toolchain {#overview-of-the-csharp-toolchain}
 
 Modern C# development relies on several components working together.
 
@@ -36,7 +34,7 @@ Visual Studio and VS Code simply sit on top of this system.
 
 ---
 
-# The .NET SDK {#the-net-sdk}
+## The .NET SDK {#the-net-sdk}
 
 The **.NET SDK** provides the fundamental command-line tools for building and running applications.
 
@@ -58,7 +56,7 @@ You should see a version similar to:
 
 ---
 
-# Core CLI Commands {#core-cli-commands}
+## Core CLI Commands {#core-cli-commands}
 
 Create a project:
 
@@ -92,7 +90,7 @@ dotnet publish -c Release
 
 ---
 
-# The Roslyn Compiler {#the-roslyn-compiler}
+## The Roslyn Compiler {#the-roslyn-compiler}
 
 The **Roslyn compiler** is the C# compiler used by the .NET SDK.
 
@@ -112,7 +110,7 @@ Roslyn is also what powers features such as:
 
 ---
 
-# MSBuild {#msbuild}
+## MSBuild {#msbuild}
 
 **MSBuild** is the build engine used by .NET.
 
@@ -134,7 +132,7 @@ the SDK is internally invoking MSBuild.
 
 ---
 
-# Project Files {#project-files}
+## Project Files {#project-files}
 
 C# projects are typically defined using `.csproj` files.
 
@@ -160,7 +158,7 @@ The project file controls:
 
 ---
 
-# global.json {#global-json}
+## global.json {#global-json}
 
 The `global.json` file lets you **pin a specific SDK version** for a repository.
 
@@ -182,7 +180,7 @@ The .NET CLI will search upward from the working directory to find it.
 
 ---
 
-# Why global.json Matters {#why-global-json-matters}
+## Why global.json Matters {#why-global-json-matters}
 
 Without `global.json`, the CLI uses the **latest installed SDK**.
 
@@ -196,7 +194,7 @@ Pinning the SDK version improves reproducibility.
 
 ---
 
-# Visual Studio Code Setup {#visual-studio-code-setup}
+## Visual Studio Code Setup {#visual-studio-code-setup}
 
 To use C# in VS Code you typically install the following extensions:
 
@@ -213,7 +211,7 @@ These extensions enable:
 
 ---
 
-# Typical VS Code Workflow {#typical-vs-code-workflow}
+## Typical VS Code Workflow {#typical-vs-code-workflow}
 
 1. Install the .NET SDK.
 2. Install the C# extension.
@@ -231,7 +229,7 @@ dotnet run
 
 ---
 
-# Visual Studio IDE {#visual-studio-ide}
+## Visual Studio IDE {#visual-studio-ide}
 
 Visual Studio provides a full integrated environment.
 
@@ -253,7 +251,7 @@ as the CLI.
 
 ---
 
-# CLI vs IDE {#cli-vs-ide}
+## CLI vs IDE {#cli-vs-ide}
 
 | Tool | Purpose |
 |-----|--------|
@@ -263,7 +261,7 @@ as the CLI.
 
 ---
 
-# Build Configuration {#build-configuration}
+## Build Configuration {#build-configuration}
 
 Typical configurations include:
 
@@ -278,7 +276,7 @@ dotnet build -c Release
 
 ---
 
-# Running Tests {#running-tests}
+## Running Tests {#running-tests}
 
 If the project includes tests:
 
@@ -290,7 +288,7 @@ This runs all unit tests using the configured test framework.
 
 ---
 
-# Publishing Applications {#publishing-applications}
+## Publishing Applications {#publishing-applications}
 
 Publishing produces deployable artifacts.
 
@@ -308,7 +306,7 @@ bin/Release/{framework}/publish
 
 ---
 
-# Multi-Project Solutions {#multi-project-solutions}
+## Multi-Project Solutions {#multi-project-solutions}
 
 Larger applications often use multiple projects.
 
@@ -326,7 +324,7 @@ Solutions (`.sln` files) organize these projects.
 
 ---
 
-# Solution Files {#solution-files}
+## Solution Files {#solution-files}
 
 Create a solution:
 
@@ -342,7 +340,7 @@ dotnet sln add project.csproj
 
 ---
 
-# Package Management {#package-management}
+## Package Management {#package-management}
 
 Dependencies are usually added via NuGet.
 
@@ -360,7 +358,7 @@ dotnet restore
 
 ---
 
-# Summary {#summary}
+## Summary {#summary}
 
 The C# development toolchain consists of:
 

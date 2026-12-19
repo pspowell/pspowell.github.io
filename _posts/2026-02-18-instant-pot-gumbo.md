@@ -3,6 +3,7 @@ title: "Instant Pot Gumbo (Chicken & Sausage)"
 date: 2026-02-18 03:46:01 -0500
 tags: [cooking, instant-pot, cajun, gumbo, recipes]
 categories: ["Kitchen & Recipes"]
+excerpt: "A Cajun-style chicken and andouille gumbo with a dark roux, made faster in the Instant Pot."
 ---
 
 ## Overview {#overview}

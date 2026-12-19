@@ -21,7 +21,7 @@ Agentic systems can:
 
 This document is intentionally **topic-oriented** so readers can jump directly to the sections most relevant to them.
 
-## Topics
+### Topics
 
 - [Topic 1 — Real Agentic AI Systems You Can Run Today](#topic-1)
 - [Topic 2 — Most Powerful Open-Source Agent Frameworks](#topic-2)
@@ -36,16 +36,16 @@ This document is intentionally **topic-oriented** so readers can jump directly t
 
 ---
 
-# Topic 1 — Real Agentic AI Systems You Can Run Today
+## Topic 1 — Real Agentic AI Systems You Can Run Today
 {: #topic-1 }
 
 These are **working agent platforms** you can study or run today. They differ in architecture and maturity, but they all help illustrate the move from prompt-response systems to **goal-driven AI execution**.
 
-## Full Autonomous AI Agents
+### Full Autonomous AI Agents
 
 These attempt something close to **end-to-end goal completion**.
 
-### OpenDevin
+#### OpenDevin
 
 OpenDevin is one of the closest open-source efforts to reproduce the capabilities demonstrated by autonomous coding agents such as Devin.
 
@@ -73,7 +73,7 @@ A system like this might:
 Repository  
 https://github.com/OpenDevin/OpenDevin
 
-### AutoGPT (modern versions)
+#### AutoGPT (modern versions)
 
 AutoGPT was one of the earliest agent systems to popularize the idea of autonomous task loops. Early versions were often unstable, but later versions became more structured.
 
@@ -92,7 +92,7 @@ Example task:
 Repository  
 https://github.com/Significant-Gravitas/AutoGPT
 
-### MetaGPT
+#### MetaGPT
 
 MetaGPT models a task as if it were being handled by an entire **AI software company**.
 
@@ -112,11 +112,11 @@ Example task:
 Repository  
 https://github.com/geekan/MetaGPT
 
-## Multi-Agent Collaboration Systems
+### Multi-Agent Collaboration Systems
 
 These systems use **teams of specialized agents** instead of one general-purpose agent.
 
-### CrewAI
+#### CrewAI
 
 CrewAI has become one of the most intuitive frameworks for modeling AI systems as teams.
 
@@ -142,7 +142,7 @@ Possible workflow:
 Repository  
 https://github.com/joaomdmoura/crewAI
 
-### Microsoft AutoGen
+#### Microsoft AutoGen
 
 AutoGen is designed around **agents talking to one another** in structured loops.
 
@@ -163,11 +163,11 @@ The system can use one agent to propose an approach, another to execute it, and 
 Repository  
 https://github.com/microsoft/autogen
 
-## Tool-Using Agent Systems
+### Tool-Using Agent Systems
 
 These systems are especially focused on letting the model **act through tools**.
 
-### LangGraph
+#### LangGraph
 
 LangGraph is one of the most important frameworks in modern agent engineering because it combines LLM reasoning with **structured workflow control**.
 
@@ -182,7 +182,7 @@ Capabilities include:
 Repository  
 https://github.com/langchain-ai/langgraph
 
-### Open Interpreter
+#### Open Interpreter
 
 Open Interpreter allows an AI system to interact with a computer environment more directly.
 
@@ -200,11 +200,11 @@ Example task:
 Repository  
 https://github.com/OpenInterpreter/open-interpreter
 
-## Knowledge and Research Agents
+### Knowledge and Research Agents
 
 These systems emphasize **retrieval and reasoning over information sources**.
 
-### LlamaIndex Agents
+#### LlamaIndex Agents
 
 LlamaIndex focuses on connecting AI systems to documents, archives, and knowledge stores.
 
@@ -218,7 +218,7 @@ Example use cases:
 Repository  
 https://github.com/run-llama/llama_index
 
-### SuperAGI
+#### SuperAGI
 
 SuperAGI is more of an orchestration platform for managing multiple agent workflows.
 
@@ -232,9 +232,9 @@ Features include:
 Repository  
 https://github.com/TransformerOptimus/SuperAGI
 
-## Experimental Systems
+### Experimental Systems
 
-### BabyAGI (modern versions)
+#### BabyAGI (modern versions)
 
 BabyAGI explored recursive task generation:
 
@@ -253,7 +253,7 @@ This style of self-expanding task tree was an influential idea in early agent ex
 Repository  
 https://github.com/yoheinakajima/babyagi
 
-## Most Practical Systems Right Now
+### Most Practical Systems Right Now
 
 For real-world projects, the most practical and influential systems in this landscape include:
 
@@ -267,7 +267,7 @@ These represent the shift from **chat-oriented AI** toward **goal-oriented autom
 
 ---
 
-# Topic 2 — Most Powerful Open-Source Agent Frameworks
+## Topic 2 — Most Powerful Open-Source Agent Frameworks
 {: #topic-2 }
 
 Agent frameworks provide the infrastructure required to build reliable AI agents. They are the layer that helps coordinate:
@@ -281,7 +281,7 @@ Agent frameworks provide the infrastructure required to build reliable AI agents
 
 The most important open-source frameworks today tend to fall into a few categories.
 
-## LangGraph
+### LangGraph
 
 LangGraph is arguably the most important modern framework for production-grade agent systems.
 
@@ -329,7 +329,7 @@ That makes LangGraph well suited for:
 Repository  
 https://github.com/langchain-ai/langgraph
 
-## CrewAI
+### CrewAI
 
 CrewAI specializes in **collaborating teams of agents**.
 
@@ -354,7 +354,7 @@ This makes CrewAI especially approachable for users who think in terms of delega
 Repository  
 https://github.com/joaomdmoura/crewAI
 
-## Microsoft AutoGen
+### Microsoft AutoGen
 
 AutoGen is one of the most flexible frameworks for **agent-to-agent conversations**.
 
@@ -381,7 +381,7 @@ AutoGen is especially strong for:
 Repository  
 https://github.com/microsoft/autogen
 
-## Semantic Kernel
+### Semantic Kernel
 
 Semantic Kernel is Microsoft’s enterprise-oriented orchestration framework.
 
@@ -408,7 +408,7 @@ It is especially relevant when an organization wants AI systems integrated with:
 Repository  
 https://github.com/microsoft/semantic-kernel
 
-## LlamaIndex
+### LlamaIndex
 
 LlamaIndex focuses on **knowledge retrieval and reasoning**.
 
@@ -424,7 +424,7 @@ Typical use cases include:
 Repository  
 https://github.com/run-llama/llama_index
 
-## Haystack
+### Haystack
 
 Haystack is a strong framework for **search-heavy AI systems**.
 
@@ -438,7 +438,7 @@ It is particularly useful for:
 Repository  
 https://github.com/deepset-ai/haystack
 
-## Core Comparison
+### Core Comparison
 
 | Framework | Primary Strength |
 |---|---|
@@ -449,13 +449,13 @@ https://github.com/deepset-ai/haystack
 | LlamaIndex | knowledge retrieval |
 | Haystack | search pipelines |
 
-## Key Insight
+### Key Insight
 
 These frameworks are not always best thought of as direct competitors. In many real systems, they become **complementary layers** in a larger stack.
 
 ---
 
-# Topic 3 — Building Your Own AI Agent in ~100 Lines of Python
+## Topic 3 — Building Your Own AI Agent in ~100 Lines of Python
 {: #topic-3 }
 
 One of the most useful things to understand is that an agent is not magic. At its core, an agent is often just a **loop**.
@@ -478,7 +478,7 @@ This is closely related to the **ReAct pattern**:
 
 > Reason → Act → Observe
 
-## Core Components of a Minimal Agent
+### Core Components of a Minimal Agent
 
 A small agent generally needs five things:
 
@@ -490,7 +490,7 @@ A small agent generally needs five things:
 | Planner | determine next step |
 | Loop | repeat until the task is complete |
 
-## Minimal Conceptual Example
+### Minimal Conceptual Example
 
 A tiny agent can:
 
@@ -510,7 +510,7 @@ Step 3: Return DONE
 
 That may not look glamorous, but conceptually it captures the essence of an agent.
 
-## Why This Matters
+### Why This Matters
 
 Many people imagine agents as requiring huge frameworks from the start. In practice, most real systems begin with something much simpler:
 
@@ -523,7 +523,7 @@ LLM
 
 Everything else is an engineering refinement of that core pattern.
 
-## Modern Improvements
+### Modern Improvements
 
 Production systems extend this pattern using:
 
@@ -538,12 +538,12 @@ That gives us the modern agent stack, but the minimal loop remains the foundatio
 
 ---
 
-# Topic 4 — The Most Advanced Agent Tools Available Today
+## Topic 4 — The Most Advanced Agent Tools Available Today
 {: #topic-4 }
 
 While many frameworks and projects exist, a smaller set of tools stand out as especially important because they represent the leading edge of what agents can do in practice.
 
-## OpenDevin
+### OpenDevin
 
 OpenDevin is one of the most visible open-source attempts to approximate an autonomous AI software engineer.
 
@@ -560,7 +560,7 @@ It is especially interesting because it treats software engineering as a multi-s
 Repository  
 https://github.com/OpenDevin/OpenDevin
 
-## LangGraph
+### LangGraph
 
 LangGraph is included here again because it is not just a framework in the abstract; it has become one of the most important **practical tools** for orchestrating reliable AI behavior.
 
@@ -574,7 +574,7 @@ It supports:
 Repository  
 https://github.com/langchain-ai/langgraph
 
-## CrewAI
+### CrewAI
 
 CrewAI matters because it provides a very usable abstraction for **delegated agent teams**.
 
@@ -588,7 +588,7 @@ This makes it attractive for users who want systems like:
 Repository  
 https://github.com/joaomdmoura/crewAI
 
-## Open Interpreter
+### Open Interpreter
 
 Open Interpreter is especially important because it blurs the line between a model and a computer operator.
 
@@ -602,7 +602,7 @@ It enables things like:
 Repository  
 https://github.com/OpenInterpreter/open-interpreter
 
-## AutoGen
+### AutoGen
 
 AutoGen is powerful because it treats agent systems as **conversations among specialized participants**.
 
@@ -616,7 +616,7 @@ That makes it strong for tasks where:
 Repository  
 https://github.com/microsoft/autogen
 
-## Emerging Combined Stack
+### Emerging Combined Stack
 
 A modern stack often combines several of these:
 
@@ -632,7 +632,7 @@ The important shift is that these tools are moving AI away from **answering ques
 
 ---
 
-# Topic 5 — Modern Agent Architecture
+## Topic 5 — Modern Agent Architecture
 {: #topic-5 }
 
 Most modern agent systems follow a layered architecture. That architecture is important because it helps explain why agents behave differently from ordinary chat systems.
@@ -653,7 +653,7 @@ Environment
 Memory
 ```
 
-## Goal Layer
+### Goal Layer
 
 Everything starts with a goal.
 
@@ -663,7 +663,7 @@ Example:
 
 The agent needs to convert that goal into smaller tasks.
 
-## Planning Layer
+### Planning Layer
 
 The planning layer breaks a high-level objective into steps.
 
@@ -679,7 +679,7 @@ Example:
 
 Some systems plan once at the beginning. Others **re-plan dynamically** after each step.
 
-## Agent Execution Loop
+### Agent Execution Loop
 
 The execution loop is the core engine.
 
@@ -701,7 +701,7 @@ Repeat
 
 That loop is what makes the system feel agentic rather than conversational.
 
-## Tools Layer
+### Tools Layer
 
 Tools are what allow the agent to do things in the world.
 
@@ -717,13 +717,13 @@ Examples include:
 
 Without tools, an agent is really just a chatbot with ambition. Tools turn it into an actor.
 
-## Memory Layer
+### Memory Layer
 
 Memory is what allows multi-step continuity.
 
 Two common forms:
 
-### Short-Term Memory
+#### Short-Term Memory
 
 Used for:
 
@@ -731,7 +731,7 @@ Used for:
 - recent steps
 - temporary task reasoning
 
-### Long-Term Memory
+#### Long-Term Memory
 
 Used for:
 
@@ -740,7 +740,7 @@ Used for:
 - execution histories
 - vector retrieval
 
-## Why This Architecture Matters
+### Why This Architecture Matters
 
 A chat system usually looks like this:
 
@@ -758,12 +758,12 @@ That difference is the heart of agentic AI.
 
 ---
 
-# Topic 6 — Comparison of Major Agent Frameworks
+## Topic 6 — Comparison of Major Agent Frameworks
 {: #topic-6 }
 
 Different frameworks solve different parts of the agent problem. Understanding that makes it easier to choose the right one.
 
-## Framework Categories
+### Framework Categories
 
 Most frameworks fall into a few broad categories.
 
@@ -774,7 +774,7 @@ Most frameworks fall into a few broad categories.
 | knowledge systems | retrieval and reasoning |
 | enterprise orchestration | reliability and integration |
 
-## LangGraph
+### LangGraph
 
 **Category:** workflow orchestration
 
@@ -792,7 +792,7 @@ Best use cases:
 - research agents
 - coding workflows
 
-## CrewAI
+### CrewAI
 
 **Category:** multi-agent coordination
 
@@ -804,7 +804,7 @@ Best use cases:
 - analysis pipelines
 - delegated task systems
 
-## AutoGen
+### AutoGen
 
 **Category:** agent conversation framework
 
@@ -816,7 +816,7 @@ Best use cases:
 - coding assistants
 - iterative problem solving
 
-## Semantic Kernel
+### Semantic Kernel
 
 **Category:** enterprise orchestration
 
@@ -828,7 +828,7 @@ Best use cases:
 - internal workflow automation
 - business process tooling
 
-## LlamaIndex
+### LlamaIndex
 
 **Category:** knowledge retrieval framework
 
@@ -840,7 +840,7 @@ Best use cases:
 - research assistants
 - internal knowledge systems
 
-## Haystack
+### Haystack
 
 **Category:** search and retrieval pipelines
 
@@ -852,7 +852,7 @@ Best use cases:
 - knowledge discovery
 - support automation
 
-## Capability Comparison Table
+### Capability Comparison Table
 
 | Framework | Strength | Primary Role |
 |---|---|---|
@@ -863,7 +863,7 @@ Best use cases:
 | LlamaIndex | knowledge retrieval | RAG systems |
 | Haystack | search pipelines | document discovery |
 
-## Practical Rule of Thumb
+### Practical Rule of Thumb
 
 | If you want… | Use |
 |---|---|
@@ -876,7 +876,7 @@ Best use cases:
 
 ---
 
-# Topic 7 — Real-World Agent Workflow Example
+## Topic 7 — Real-World Agent Workflow Example
 {: #topic-7 }
 
 A practical workflow helps tie all the abstractions together.
@@ -893,7 +893,7 @@ This is a good example because it is not a single-answer question. It requires:
 - drafting communication
 - possibly taking action
 
-## Step 1 — Goal Intake
+### Step 1 — Goal Intake
 
 The request enters the system as a task:
 
@@ -903,7 +903,7 @@ Find compatible skylight panels for Regal Rib roofing
 and contact suppliers.
 ```
 
-## Step 2 — Planning
+### Step 2 — Planning
 
 The planner decomposes the task:
 
@@ -915,7 +915,7 @@ The planner decomposes the task:
 5. Draft supplier outreach email
 ```
 
-## Step 3 — Research Phase
+### Step 3 — Research Phase
 
 The agent uses tools such as:
 
@@ -931,7 +931,7 @@ Search:
 "skylight panels compatible with 12 inch rib metal roofing"
 ```
 
-## Step 4 — Analysis Phase
+### Step 4 — Analysis Phase
 
 The agent compares what it found.
 
@@ -946,7 +946,7 @@ Candidate compatible profiles:
 - R Panel
 ```
 
-## Step 5 — Supplier Identification
+### Step 5 — Supplier Identification
 
 The system compiles a structured list:
 
@@ -956,7 +956,7 @@ The system compiles a structured list:
 | Metal Sales | polycarbonate panel |
 | Fabral | translucent panel |
 
-## Step 6 — Action Phase
+### Step 6 — Action Phase
 
 Now the system can act.
 
@@ -968,7 +968,7 @@ Draft outreach email to suppliers
 
 If the system is connected to an email capability, it could generate and send supplier messages, possibly with approval gates.
 
-## Step 7 — Evaluation
+### Step 7 — Evaluation
 
 The agent checks progress:
 
@@ -980,7 +980,7 @@ Remaining tasks:
 - finalize supplier contact list
 ```
 
-## Workflow Summary
+### Workflow Summary
 
 ```text
 User Goal
@@ -1002,12 +1002,12 @@ This is what distinguishes agentic AI from a normal chatbot.
 
 ---
 
-# Topic 8 — Where Agentic AI Is Going
+## Topic 8 — Where Agentic AI Is Going
 {: #topic-8 }
 
 The systems we have now are probably the **first generation** of practical AI agents. Several trends point toward where the next generation is going.
 
-## Persistent Agents
+### Persistent Agents
 
 Most current agents are task-bounded:
 
@@ -1034,7 +1034,7 @@ Examples include:
 - watching data feeds
 - managing systems continuously
 
-## Hierarchical Agent Systems
+### Hierarchical Agent Systems
 
 Future systems are likely to involve agents coordinating other agents.
 
@@ -1052,7 +1052,7 @@ Execution Agents
 
 This begins to resemble a digital organization.
 
-## Agent Operating Systems
+### Agent Operating Systems
 
 An emerging idea is that AI becomes the orchestrator for software, rather than merely one feature inside software.
 
@@ -1068,7 +1068,7 @@ Apps and APIs
 Real-world actions
 ```
 
-## Autonomous Research Agents
+### Autonomous Research Agents
 
 These systems can increasingly:
 
@@ -1085,7 +1085,7 @@ This is relevant to:
 - intelligence analysis
 - technical research
 
-## Agent Economies
+### Agent Economies
 
 Some researchers are exploring ecosystems where agents exchange services or information.
 
@@ -1101,7 +1101,7 @@ Agent C performs analysis
 
 This is still experimental, but conceptually important.
 
-## Self-Improving Agents
+### Self-Improving Agents
 
 A future direction is agents that refine strategies over time:
 
@@ -1115,7 +1115,7 @@ Update strategy
 Try again
 ```
 
-## Key Long-Term Shift
+### Key Long-Term Shift
 
 The big transition is from:
 
@@ -1133,14 +1133,14 @@ That is the deeper significance of agentic AI.
 
 ---
 
-# Topic 9 — Where an Agent Stack Actually Lives
+## Topic 9 — Where an Agent Stack Actually Lives
 {: #topic-9 }
 
 One of the most confusing things for new builders is understanding where an “agent stack” actually exists.
 
 It is usually **not one thing in one place**. Instead, it is spread across multiple layers.
 
-## Local Machine Layer
+### Local Machine Layer
 
 This is what lives on your PC.
 
@@ -1157,7 +1157,7 @@ Examples include:
 
 This is the part you control directly.
 
-## Session / Runtime Layer
+### Session / Runtime Layer
 
 This exists only while the agent is running.
 
@@ -1171,7 +1171,7 @@ Examples include:
 
 This often disappears unless you save it.
 
-## Persistent Storage Layer
+### Persistent Storage Layer
 
 This is what survives across runs.
 
@@ -1186,7 +1186,7 @@ Examples include:
 
 This is what gives the system continuity.
 
-## Cloud Services Layer
+### Cloud Services Layer
 
 Many agent stacks also depend on external services.
 
@@ -1200,7 +1200,7 @@ Examples include:
 
 These are the outside services your stack can call.
 
-## Mental Model
+### Mental Model
 
 A useful metaphor is:
 
@@ -1211,11 +1211,11 @@ Persistent storage = the shelves and filing cabinets
 Cloud APIs = outside vendors and tools
 ```
 
-## Building the Stack Layer by Layer
+### Building the Stack Layer by Layer
 
 The easiest way to think about building an agent stack is in layers.
 
-### Layer 1 — Model Layer
+#### Layer 1 — Model Layer
 
 This is the reasoning engine.
 
@@ -1229,7 +1229,7 @@ Question:
 
 > What will do the reasoning?
 
-### Layer 2 — Orchestration Layer
+#### Layer 2 — Orchestration Layer
 
 This manages the workflow.
 
@@ -1244,7 +1244,7 @@ Question:
 
 > How will tasks be coordinated?
 
-### Layer 3 — Tool Layer
+#### Layer 3 — Tool Layer
 
 This gives the agent actions.
 
@@ -1261,7 +1261,7 @@ Question:
 
 > What can the agent actually do?
 
-### Layer 4 — Memory Layer
+#### Layer 4 — Memory Layer
 
 This determines what persists.
 
@@ -1276,7 +1276,7 @@ Question:
 
 > What should survive between runs?
 
-### Layer 5 — Interface Layer
+#### Layer 5 — Interface Layer
 
 This is how you interact with the system.
 
@@ -1291,7 +1291,7 @@ Question:
 
 > How will the user talk to the agent?
 
-## Can Agents Automatically Configure the Stack?
+### Can Agents Automatically Configure the Stack?
 
 Partially, yes.
 
@@ -1316,7 +1316,7 @@ So today the realistic model is usually:
 
 > AI-assisted setup, not fully hands-off autonomous setup.
 
-## Practical Build Order
+### Practical Build Order
 
 A sensible progression is:
 
@@ -1333,7 +1333,7 @@ That is much safer than beginning with a giant multi-agent stack.
 
 ---
 
-# Topic 10 — Sample Walkthrough: Building a Small Personal Agent Stack
+## Topic 10 — Sample Walkthrough: Building a Small Personal Agent Stack
 {: #topic-10 }
 
 This section turns the ideas in the document into a **practical walkthrough**.
@@ -1349,7 +1349,7 @@ Phase C — Add a real external tool
 Phase D — Expand into multi-agent orchestration
 ```
 
-## Suggested Project Layout
+### Suggested Project Layout
 
 ```text
 agent-stack/
@@ -1362,12 +1362,12 @@ agent-stack/
 
 ---
 
-## Phase A — Minimal Agent
+### Phase A — Minimal Agent
 {: #phase-a }
 
 This phase creates the smallest useful agent.
 
-### Stack
+#### Stack
 
 ```text
 Python
@@ -1379,7 +1379,7 @@ simple reasoning loop
 terminal interface
 ```
 
-### What It Does
+#### What It Does
 
 This version can:
 
@@ -1389,7 +1389,7 @@ This version can:
 
 It does **not** persist memory yet.
 
-### Architecture
+#### Architecture
 
 ```text
 User Goal
@@ -1401,7 +1401,7 @@ LLM Reasoning
 Output
 ```
 
-### Runnable Example
+#### Runnable Example
 
 ```python
 # /// script
@@ -1433,13 +1433,13 @@ print("\nAgent suggestion:\n")
 print(response.output_text)
 ```
 
-### Run It
+#### Run It
 
 ```bash
 uv run phase-a-agent.py
 ```
 
-### Why This Matters
+#### Why This Matters
 
 Even though it is tiny, this already demonstrates the core agent idea:
 
@@ -1447,12 +1447,12 @@ Even though it is tiny, this already demonstrates the core agent idea:
 
 ---
 
-## Phase B — Add Persistent Memory
+### Phase B — Add Persistent Memory
 {: #phase-b }
 
 The next step is to give the agent continuity.
 
-### Updated Stack
+#### Updated Stack
 
 ```text
 Python
@@ -1464,7 +1464,7 @@ agent loop
 SQLite memory
 ```
 
-### What Changes
+#### What Changes
 
 Now the system can store:
 
@@ -1472,7 +1472,7 @@ Now the system can store:
 - previous outputs
 - notes from past runs
 
-### Architecture
+#### Architecture
 
 ```text
 User Goal
@@ -1486,7 +1486,7 @@ Memory Store (SQLite)
 Output
 ```
 
-### Runnable Example
+#### Runnable Example
 
 ```python
 # /// script
@@ -1553,26 +1553,26 @@ print(suggestion)
 conn.close()
 ```
 
-### Run It
+#### Run It
 
 ```bash
 uv run phase-b-memory-agent.py
 ```
 
-### Why This Matters
+#### Why This Matters
 
 This is the point where the system starts to feel less like a stateless prompt and more like a persistent assistant.
 
 ---
 
-## Phase C — Add a Real External Tool
+### Phase C — Add a Real External Tool
 {: #phase-c }
 
 Now we add a capability that allows the system to do something beyond thinking and remembering.
 
 For a safe introductory example, the tool will **draft and simulate sending** an email rather than actually sending one. That keeps the example simple while still showing the mechanics.
 
-### Updated Stack
+#### Updated Stack
 
 ```text
 Python
@@ -1586,7 +1586,7 @@ SQLite memory
 tool execution
 ```
 
-### Architecture
+#### Architecture
 
 ```text
 User Goal
@@ -1600,7 +1600,7 @@ Tool Call
 Stored Result
 ```
 
-### Runnable Example
+#### Runnable Example
 
 ```python
 # /// script
@@ -1707,13 +1707,13 @@ conn.commit()
 conn.close()
 ```
 
-### Run It
+#### Run It
 
 ```bash
 uv run phase-c-tool-agent.py
 ```
 
-### Why This Matters
+#### Why This Matters
 
 At this point the system becomes an **action-capable agent**.
 
@@ -1728,7 +1728,7 @@ That is the moment where the system stops being just a smart text generator and 
 
 ---
 
-## Phase D — Expand the System
+### Phase D — Expand the System
 {: #phase-d }
 
 Only after the single-agent version works reliably does it make sense to expand into a larger stack.
@@ -1759,7 +1759,7 @@ Tools and APIs
 Persistent Memory
 ```
 
-### Why This Build Order Is Important
+#### Why This Build Order Is Important
 
 Many people try to begin here:
 
@@ -1785,13 +1785,13 @@ one tool
 
 Then grow the system gradually.
 
-## Core Takeaway
+### Core Takeaway
 
 Most strong agent stacks do not begin as giant systems. They begin small, prove one capability at a time, and expand only after each layer works.
 
 ---
 
-# Final Thoughts
+## Final Thoughts
 
 Agentic AI represents a shift from software that merely responds to software that can **pursue goals, coordinate actions, and complete tasks**.
 

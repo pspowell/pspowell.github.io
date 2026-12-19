@@ -12,26 +12,26 @@ categories: ["AI & Chat Tools"]
 excerpt: "Training Summary:\\ Nvidia leads for general-purpose training. TPUs excel when fully embraced within Google's ecosystem."
 ---
 
-# TPU vs Nvidia: Training vs Inference and Business Model Differences
+## TPU vs Nvidia: Training vs Inference and Business Model Differences
 
-## 1. TPU vs Nvidia: Training vs Inference
+### 1. TPU vs Nvidia: Training vs Inference
 
-### A. Training Big Models
+#### A. Training Big Models
 
-#### Nvidia Strengths
+##### Nvidia Strengths
 
 -   **CUDA ecosystem**: dominant ML software stack.
 -   **Hardware + networking**: NVLink, InfiniBand, multi-GPU scaling.
 -   **Default choice for new model training** due to maturity and
     compatibility.
 
-#### Google TPU Strengths
+##### Google TPU Strengths
 
 -   **Highly optimized tensor cores and pod-scale systems**.
 -   **Excellent cost/performance** on some LLM workloads.
 -   **JAX/XLA** enables highly efficient execution if designed for it.
 
-#### Limitations
+##### Limitations
 
 -   TPU ecosystem is not as mature as CUDA.
 -   More friction porting research pipelines designed for Nvidia.
@@ -42,19 +42,19 @@ embraced within Google's ecosystem.
 
 ------------------------------------------------------------------------
 
-### B. Inference (Serving Models)
+#### B. Inference (Serving Models)
 
-#### Why inference is different
+##### Why inference is different
 
 -   Billions of small calls vs a few huge training runs.
 -   Cost per token and energy efficiency dominate.
 
-#### Nvidia Inference
+##### Nvidia Inference
 
 -   Same GPU can train & serve models.
 -   Strong inference frameworks like TensorRT and Triton.
 
-#### TPU Inference
+##### TPU Inference
 
 -   New generations (e.g., Ironwood) optimized for **low-cost,
     high-throughput serving**.
@@ -66,16 +66,16 @@ cheaper at hyperscale.
 
 ------------------------------------------------------------------------
 
-## 2. Business Model: Sell Chips vs Sell Cloud & Services
+### 2. Business Model: Sell Chips vs Sell Cloud & Services
 
-### Nvidia's Model
+#### Nvidia's Model
 
 -   Sells GPUs, systems, networking.
 -   Massive margins.
 -   CUDA is the moat.
 -   Broad customer base.
 
-### Google's Model
+#### Google's Model
 
 -   Doesn't sell TPUs; **sells TPU compute via Google Cloud**.
 -   TPUs also power internal products:
@@ -85,14 +85,14 @@ cheaper at hyperscale.
     -   Better product performance,
     -   Internal cost savings.
 
-### Strategic Differences
+#### Strategic Differences
 
 -   Nvidia: wants everyone dependent on CUDA.
 -   Google: wants workloads on **Google Cloud**, using TPUs and Gemini.
 
 ------------------------------------------------------------------------
 
-## TL;DR
+### TL;DR
 
 -   **Training:** Nvidia remains dominant; TPUs strong when aligned with
     Google's stack.

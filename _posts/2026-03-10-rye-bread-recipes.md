@@ -7,7 +7,7 @@ tags:
   - github-pages
   - publishing
 categories: ["Kitchen & Recipes"]
-excerpt: "This guide includes four rye sourdough recipes…"
+excerpt: "Four rye sourdough recipes that build on each other: a rustic loaf, a loaf-pan version, soft sandwich bread and classic deli rye."
 ---
 
 
@@ -23,11 +23,11 @@ Each recipe builds on the previous one but is optimized for a different baking s
 
 ---
 
-# Rustic Rye Sourdough Loaf {#rustic-rye}
+## Rustic Rye Sourdough Loaf {#rustic-rye}
 
 A classic artisan rye sourdough with a chewy crust and slightly dense crumb.
 
-## Levain (Preferment) {#rustic-levain}
+### Levain (Preferment) {#rustic-levain}
 
 Mix:
 
@@ -37,7 +37,7 @@ Mix:
 
 Ferment **4–6 hours** until bubbly.
 
-## Dough Ingredients {#rustic-ingredients}
+### Dough Ingredients {#rustic-ingredients}
 
 * 120 g active starter
 * 300 g bread flour
@@ -49,7 +49,7 @@ Optional:
 
 * 1 tbsp caraway seeds
 
-## Mix {#rustic-mix}
+### Mix {#rustic-mix}
 
 Combine starter, water, bread flour, and rye flour.
 
@@ -59,24 +59,24 @@ Rest **30 minutes**.
 
 Add salt and mix.
 
-## Bulk Fermentation {#rustic-bulk}
+### Bulk Fermentation {#rustic-bulk}
 
 Ferment **3–4 hours**.
 
 Perform **stretch-and-folds every 30 minutes** during the first two hours.
 
-## Shape {#rustic-shape}
+### Shape {#rustic-shape}
 
 Shape into a **boule** and place in a floured banneton.
 
-## Proof {#rustic-proof}
+### Proof {#rustic-proof}
 
 Proof:
 
 * **1–2 hours room temperature**, or
 * **8–16 hours refrigerated**
 
-## Bake {#rustic-bake}
+### Bake {#rustic-bake}
 
 Preheat Dutch oven to **475°F (245°C)**.
 
@@ -89,11 +89,11 @@ Cool at least **1 hour** before slicing.
 
 ---
 
-# Rye Sourdough Loaf (Loaf Pan Version) {#pan-rye}
+## Rye Sourdough Loaf (Loaf Pan Version) {#pan-rye}
 
 This variation uses a **loaf pan**, making rye bread easier to shape.
 
-## Ingredients {#pan-ingredients}
+### Ingredients {#pan-ingredients}
 
 * 120 g sourdough starter
 * 300 g bread flour
@@ -105,7 +105,7 @@ Optional:
 
 * 1 tbsp caraway seeds
 
-## Mix {#pan-mix}
+### Mix {#pan-mix}
 
 Mix starter, water, and flours until combined.
 
@@ -113,21 +113,21 @@ Rest **30 minutes**.
 
 Add salt and mix.
 
-## Bulk Fermentation {#pan-bulk}
+### Bulk Fermentation {#pan-bulk}
 
 Ferment **3–4 hours**, performing stretch-and-folds during the first two hours.
 
-## Shape for Pan {#pan-shape}
+### Shape for Pan {#pan-shape}
 
 Shape dough into a **tight log**.
 
 Place seam-side down in a **greased loaf pan (8.5 × 4.5 or 9 × 5)**.
 
-## Proof {#pan-proof}
+### Proof {#pan-proof}
 
 Allow dough to rise until it reaches **about 1 inch below the top of the pan**.
 
-## Bake {#pan-bake}
+### Bake {#pan-bake}
 
 Bake at **450°F (232°C)** for **40–45 minutes**.
 
@@ -135,11 +135,11 @@ Cool completely before slicing.
 
 ---
 
-# Rye Sourdough Sandwich Bread {#sandwich-rye}
+## Rye Sourdough Sandwich Bread {#sandwich-rye}
 
 A softer rye bread designed for **sandwich slices**.
 
-## Ingredients {#sandwich-ingredients}
+### Ingredients {#sandwich-ingredients}
 
 * 120 g sourdough starter
 * 280 g bread flour
@@ -153,7 +153,7 @@ Optional:
 
 * 1 tbsp caraway seeds
 
-## Mix {#sandwich-mix}
+### Mix {#sandwich-mix}
 
 Combine starter, water, flours, honey, and oil.
 
@@ -163,21 +163,21 @@ Rest **30 minutes**.
 
 Add salt and mix.
 
-## Bulk Fermentation {#sandwich-bulk}
+### Bulk Fermentation {#sandwich-bulk}
 
 Ferment **3–4 hours**, performing stretch-and-folds every 30 minutes during the first two hours.
 
-## Shape {#sandwich-shape}
+### Shape {#sandwich-shape}
 
 Shape dough into a **log**.
 
 Place into a greased loaf pan.
 
-## Proof {#sandwich-proof}
+### Proof {#sandwich-proof}
 
 Allow dough to rise until **level with the top of the pan**.
 
-## Bake {#sandwich-bake}
+### Bake {#sandwich-bake}
 
 Bake at **375°F (190°C)** for **40–45 minutes**.
 
@@ -185,11 +185,11 @@ Remove from pan immediately and cool.
 
 ---
 
-# Deli-Style Rye Bread {#deli-rye}
+## Deli-Style Rye Bread {#deli-rye}
 
 A classic rye used for **pastrami and corned beef sandwiches**.
 
-## Ingredients {#deli-ingredients}
+### Ingredients {#deli-ingredients}
 
 * 120 g sourdough starter
 * 320 g bread flour
@@ -205,7 +205,7 @@ Optional (traditional deli flavor):
 * 1 tsp cocoa powder
 * 1 tsp instant coffee
 
-## Mix {#deli-mix}
+### Mix {#deli-mix}
 
 Combine starter, water, flours, honey, oil, and optional cocoa/coffee.
 
@@ -215,27 +215,27 @@ Rest **30 minutes**.
 
 Add salt and caraway seeds.
 
-## Bulk Fermentation {#deli-bulk}
+### Bulk Fermentation {#deli-bulk}
 
 Ferment **3–4 hours** with stretch-and-folds during the first two hours.
 
-## Shape {#deli-shape}
+### Shape {#deli-shape}
 
 Shape dough into a **tight log**.
 
 Place in a greased loaf pan.
 
-## Proof {#deli-proof}
+### Proof {#deli-proof}
 
 Proof until dough rises **near the rim of the pan**.
 
-## Bake {#deli-bake}
+### Bake {#deli-bake}
 
 Bake at **375°F (190°C)** for **40–45 minutes**.
 
 If crust browns too quickly, tent with foil during the final 10 minutes.
 
-## Optional Deli Finish {#deli-finish}
+### Optional Deli Finish {#deli-finish}
 
 For a traditional deli crust:
 
@@ -247,7 +247,7 @@ Optional topping:
 
 ---
 
-# Baking Notes {#notes}
+## Baking Notes {#notes}
 
 * Rye dough is naturally **stickier than wheat dough**.
 * Allow bread to **cool fully before slicing**.

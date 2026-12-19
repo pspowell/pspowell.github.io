@@ -5,6 +5,7 @@ categories: ["Windows & PC Help"]
 redirect_from:
   - "/tech/2024/09/27/Build-and-use-the-Hirens-BootCD-PE-USB.html"
 excerpt: "On the newest computers, secure boot may be enabled. In short, this means that the computer will not boot from the device unless it's been \"Enrolled\" by adding a Machine Owner Key (MOK) into a hidden, secure record in…"
+tags: [windows, recovery, bootable-usb, secure-boot]
 ---
 
 ### Build the USB

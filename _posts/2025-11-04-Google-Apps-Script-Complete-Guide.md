@@ -6,7 +6,7 @@ categories: ["Coding & Automation"]
 excerpt: "Google Apps Script is a cloud‑based JavaScript platform from Google LLC that lets you automate, extend, and integrate Google Workspace apps (Sheets, Docs, Slides, Forms, Drive, Gmail, Calendar, etc.). Key points: - It…"
 ---
 
-# What is Google Apps Script (GAS)
+## What is Google Apps Script (GAS)
 
 Google Apps Script is a cloud‑based JavaScript platform from Google LLC that lets you **automate**, **extend**, and **integrate** Google Workspace apps (Sheets, Docs, Slides, Forms, Drive, Gmail, Calendar, etc.).  
 Key points:
@@ -16,7 +16,7 @@ Key points:
 
 ---
 
-# What Can You Do With GAS
+## What Can You Do With GAS
 
 Typical capabilities and use cases include:
 
@@ -30,14 +30,14 @@ Typical capabilities and use cases include:
 
 ---
 
-# Getting Started: Create a Script
+## Getting Started: Create a Script
 
-## Bound vs Standalone
+### Bound vs Standalone
 
 - **Standalone script**: Create at [script.google.com](https://script.google.com/) → New Project → Code.gs, etc.  
 - **Container‑bound script**: Open a Google Sheet/Doc → Extensions → Apps Script → script bound to that file.
 
-## Basic Hello World
+### Basic Hello World
 
 ```javascript
 function helloWorld() {
@@ -49,7 +49,7 @@ Run the function once from the editor to authorize the script (you’ll get a pe
 
 ---
 
-# How to Invoke / Run Scripts
+## How to Invoke / Run Scripts
 
 | Invocation Method | Use Case | Example |
 |-------------------|----------|---------|
@@ -62,7 +62,7 @@ Run the function once from the editor to authorize the script (you’ll get a pe
 | **API Invocation / Execution API** | Call script programmatically from external code | Use Apps Script Execution API |
 | **Library / Cross‑project call** | Reuse functions across projects | Include script as library |
 
-### Example: Custom menu
+#### Example: Custom menu
 
 ```javascript
 function onOpen() {
@@ -77,7 +77,7 @@ function sayHello() {
 }
 ```
 
-### Example: Web App
+#### Example: Web App
 
 ```javascript
 function doGet(e) {
@@ -94,9 +94,9 @@ function doPost(e) {
 
 ---
 
-# Working with Google Sheets & Other Services
+## Working with Google Sheets & Other Services
 
-### Basic read/write in Sheets:
+#### Basic read/write in Sheets:
 
 ```javascript
 function writeExample() {
@@ -115,7 +115,7 @@ function readExample() {
 }
 ```
 
-### Interacting with other services:
+#### Interacting with other services:
 
 - Drive: `DriveApp` to create/manage files/folders.  
 - Gmail: `GmailApp` to read/send emails.  
@@ -125,7 +125,7 @@ function readExample() {
 
 ---
 
-# Best Practices & Tips
+## Best Practices & Tips
 
 - **Minimize service calls**: Batch operations when possible.  
 - Use `Logger.log()` or `console.log()` (in V8) for debugging.  
@@ -137,7 +137,7 @@ function readExample() {
 
 ---
 
-# Limitations & Considerations
+## Limitations & Considerations
 
 - Execution time per invocation is limited.  
 - Some Google services impose quotas.  
@@ -148,7 +148,7 @@ function readExample() {
 
 ---
 
-# Architecture & Runtime Details
+## Architecture & Runtime Details
 
 - Uses the **V8 JavaScript engine**.  
 - Supports both bound and standalone scripts.  
@@ -158,7 +158,7 @@ function readExample() {
 
 ---
 
-# Deployment & Sharing
+## Deployment & Sharing
 
 - **Deploy → New deployment**:  
   - Web App (choose execution context)  
@@ -170,7 +170,7 @@ function readExample() {
 
 ---
 
-# Security & Permissions
+## Security & Permissions
 
 - Authorization prompts occur when new scopes are added.  
 - “Anyone, even anonymous” web apps are public—use caution.  
@@ -179,7 +179,7 @@ function readExample() {
 
 ---
 
-# Monitoring & Debugging
+## Monitoring & Debugging
 
 - Use **Executions** dashboard for logs and errors.  
 - Use `Logger.log()` and `try/catch` for diagnostics.  
@@ -188,7 +188,7 @@ function readExample() {
 
 ---
 
-# Version Control & Local Development
+## Version Control & Local Development
 
 - Use **Clasp** CLI for local editing and GitHub integration.  
 - Modularize code into multiple files.  
@@ -197,7 +197,7 @@ function readExample() {
 
 ---
 
-# Real‑World Examples
+## Real‑World Examples
 
 - Automated emails from Sheets data.  
 - Form submissions logging to Sheets and notifying via Chat.  
@@ -208,7 +208,7 @@ function readExample() {
 
 ---
 
-# Resources
+## Resources
 
 - [Google Developers — Apps Script](https://developers.google.com/apps-script)  
 - [Ben Collins Beginner Guide](https://www.benlcollins.com/apps-script/google-apps-script-beginner-guide/)  
@@ -218,7 +218,7 @@ function readExample() {
 
 ---
 
-# Summary
+## Summary
 
 Google Apps Script is a **powerful**, **accessible**, and **flexible** automation platform for Google Workspace.  
 Whether you’re building a one‑off tool or enterprise add‑on, GAS brings serverless JavaScript automation to your browser.

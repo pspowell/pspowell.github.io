@@ -6,8 +6,6 @@ categories: ["AI & Chat Tools"]
 excerpt: "Chat Instructional Format (CIF) by Preston Powell"
 ---
 
-# CIF Language Definition {#cif-language-definition}
-
 *Chat Instructional Format (CIF)*  
 **by Preston Powell**
 

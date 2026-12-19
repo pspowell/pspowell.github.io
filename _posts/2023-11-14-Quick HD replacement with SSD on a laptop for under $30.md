@@ -5,6 +5,7 @@ categories: ["Windows & PC Help"]
 redirect_from:
   - "/software/2023/11/15/Quick-HD-replacement-with-SSD-on-a-laptop-for-under-$30.html"
 excerpt: "This is just a quick recounting of how I'd replace the Hard Disk on a laptop PC, for under $30. Prices change daily, so you'll find different deals, but the cost will be similar."
+tags: [windows, ssd, laptop, hardware-upgrade]
 ---
 
 This is just a quick recounting of how I'd replace the Hard Disk on a laptop PC, for under $30. Prices change daily, so you'll find different deals, but the cost will be similar.

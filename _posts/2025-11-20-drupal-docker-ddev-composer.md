@@ -6,9 +6,9 @@ categories: ["Coding & Automation"]
 excerpt: "Docker provides containers, which are lightweight, isolated environments for running applications."
 ---
 
-# 1. Docker and DDEV
+## 1. Docker and DDEV
 
-## 1.1 Docker
+### 1.1 Docker
 
 Docker provides **containers**, which are lightweight, isolated environments for running applications.
 
@@ -19,7 +19,7 @@ Docker provides **containers**, which are lightweight, isolated environments for
 - Reproducible, portable environments
 - Clean separation of services (web, db, extras like Redis/Mailpit)
 
-## 1.2 DDEV
+### 1.2 DDEV
 
 DDEV is a developer tool built on top of Docker that hides most of Docker’s complexity behind a **simple CLI** tailored for web development (Drupal, WordPress, Laravel, etc.).
 
@@ -45,7 +45,7 @@ Instead of hand-writing `docker-compose.yml`, fighting ports, and remembering `d
 
 ---
 
-# 2. Composer Basics (for Drupal 11)
+## 2. Composer Basics (for Drupal 11)
 
 Composer is the **package manager for PHP**, comparable to:
 
@@ -54,7 +54,7 @@ Composer is the **package manager for PHP**, comparable to:
 
 Modern Drupal (including 11) assumes you’re using Composer.
 
-## 2.1 What Composer does
+### 2.1 What Composer does
 
 - Installs PHP packages (Drupal core, contrib modules, themes, libraries)
 - Resolves version constraints and dependencies
@@ -69,7 +69,7 @@ composer require drupal/pathauto
 
 This downloads `drupal/pathauto`, adds it to `composer.json`, and updates `composer.lock`.
 
-## 2.2 Why Drupal uses Composer
+### 2.2 Why Drupal uses Composer
 
 Drupal 11 uses Composer to:
 
@@ -90,7 +90,7 @@ composer create-project drupal/recommended-project mysite "^11"
 ddev composer create-project "drupal/recommended-project:^11" .
 ```
 
-## 2.3 Common Composer commands
+### 2.3 Common Composer commands
 
 Run **inside** DDEV with `ddev composer …`:
 
@@ -118,7 +118,7 @@ ddev composer update drupal/core --with-all-dependencies
 
 ---
 
-# 3. Step-by-Step: Drupal 11 + DDEV on Windows 11
+## 3. Step-by-Step: Drupal 11 + DDEV on Windows 11
 
 These steps assume:
 
@@ -126,7 +126,7 @@ These steps assume:
 - DDEV is installed and `ddev version` works  
 - You’re using PowerShell (paths are Windows-style)
 
-## 3.1 One-time checks
+### 3.1 One-time checks
 
 ```powershell
 docker version
@@ -143,7 +143,7 @@ Then open a new terminal and try again.
 
 ---
 
-## 3.2 Create a project directory
+### 3.2 Create a project directory
 
 ```powershell
 cd C:/Users/Preston/OneDrive/Documents
@@ -155,7 +155,7 @@ cd Drupal
 
 ---
 
-## 3.3 Configure DDEV for Drupal 11
+### 3.3 Configure DDEV for Drupal 11
 
 ```powershell
 ddev config --project-name=drupal-ddev --project-type=drupal --docroot=web --create-docroot
@@ -170,7 +170,7 @@ This:
 
 ---
 
-## 3.4 Start the DDEV environment
+### 3.4 Start the DDEV environment
 
 ```powershell
 ddev start
@@ -199,7 +199,7 @@ Project can be reached at https://drupal-ddev.ddev.site
 
 ---
 
-## 3.5 Install Drupal 11 with Composer (inside DDEV)
+### 3.5 Install Drupal 11 with Composer (inside DDEV)
 
 Now that DDEV is running, install Drupal 11 into this directory:
 
@@ -228,7 +228,7 @@ ddev restart
 
 ---
 
-## 3.6 Run the Drupal installer
+### 3.6 Run the Drupal installer
 
 Open in a browser:
 
@@ -238,7 +238,7 @@ https://drupal-ddev.ddev.site
 
 You should now see the **Drupal 11 installer**, not a 403.
 
-### Database settings (DDEV defaults)
+#### Database settings (DDEV defaults)
 
 Use:
 
@@ -260,7 +260,7 @@ When it finishes, you’ll land on your new Drupal 11 front page.
 
 ---
 
-## 3.7 Everyday commands
+### 3.7 Everyday commands
 
 From the project root (`C:/Users/Preston/OneDrive/Documents/Drupal`):
 
@@ -294,7 +294,7 @@ ddev delete -Oy
 
 ---
 
-## 3.8 Optional: Make a simple homepage
+### 3.8 Optional: Make a simple homepage
 
 1. Log into Drupal at `/user/login`.  
 2. Go to **Content → Add content → Basic page** and create a “Home” page.  
@@ -306,9 +306,9 @@ Now your site lands on that page instead of the default welcome page.
 
 ---
 
-# 4. DDEV Command Cheatsheet
+## 4. DDEV Command Cheatsheet
 
-## 4.1 Project lifecycle
+### 4.1 Project lifecycle
 
 ```bash
 # Configure (once per project)
@@ -327,7 +327,7 @@ ddev restart
 ddev delete -Oy
 ```
 
-## 4.2 Inside the container
+### 4.2 Inside the container
 
 ```bash
 # Shell into web container
@@ -344,7 +344,7 @@ ddev drush cr
 ddev drush uli
 ```
 
-## 4.3 Database helpers
+### 4.3 Database helpers
 
 ```bash
 # Open DB in a GUI (varies by OS/tools)
@@ -357,7 +357,7 @@ ddev export-db --file=./db.sql.gz
 ddev import-db --src=./db.sql.gz
 ```
 
-## 4.4 Snapshots
+### 4.4 Snapshots
 
 ```bash
 # Create a named snapshot
@@ -370,7 +370,7 @@ ddev snapshot list
 ddev snapshot restore before-update
 ```
 
-## 4.5 Info and URLs
+### 4.5 Info and URLs
 
 ```bash
 # Show project info, URLs, services
@@ -385,7 +385,7 @@ Project can be reached at https://myproj.ddev.site
 
 ---
 
-# 5. Troubleshooting — 403 and Missing index.php
+## 5. Troubleshooting — 403 and Missing index.php
 
 If you see a **403 Forbidden** when you visit `https://drupal-ddev.ddev.site`, and DDEV showed:
 
@@ -401,7 +401,7 @@ Ignore if a later action (like `ddev composer create-project`) will create it.
 - DDEV is pointed at `web/` correctly  
 - But Drupal has **not** been installed there yet (no `index.php`)  
 
-### Fix
+#### Fix
 
 From the project root:
 
@@ -436,7 +436,7 @@ If `index.php` is missing, the Composer step didn’t finish or ran in the wrong
 
 ---
 
-# 6. Big-picture summary
+## 6. Big-picture summary
 
 - **Docker** gives you clean, isolated containers for web + DB.  
 - **DDEV** makes those containers easy to configure, start, stop, and share.  

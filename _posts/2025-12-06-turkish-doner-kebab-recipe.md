@@ -3,9 +3,8 @@ title: "Turkish Doner Kebab Recipe"
 date: 2025-12-07 11:56:28 -0500
 tags: [recipe, cooking, kebab, turkish]
 categories: ["Kitchen & Recipes"]
+excerpt: "A home-kitchen version of Turkish doner kebab: seasoned ground beef cooked as a loaf and sliced thin, with a garlicky lemon and za'atar sauce."
 ---
-
-# Turkish Doner Kebab {#turkish-doner-kebab}
 
 ## Meat Ingredients {#meat-ingredients}
 - 2 lb ground beef

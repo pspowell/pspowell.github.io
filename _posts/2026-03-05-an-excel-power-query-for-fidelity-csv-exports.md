@@ -26,7 +26,7 @@ The workbook uses:
 
 The workbook is available here:
 
-[Download the workbook](/assets/Fidelity Activity Export.xlsx)
+[Download the workbook](/assets/Fidelity%20Activity%20Export.xlsx)
 
 ------------------------------------------------------------------------
 

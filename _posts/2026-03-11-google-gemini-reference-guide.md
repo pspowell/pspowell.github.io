@@ -9,11 +9,11 @@ redirect_from:
 excerpt: "A comprehensive guide to capabilities, tips, and tricks for optimal use of Google Gemini, including command aliases and workflow shortcuts."
 ---
 
-# Google Gemini: The Complete Reference Guide
+## Google Gemini: The Complete Reference Guide
 
 Welcome to the ultimate reference document for Google Gemini. This guide covers the core capabilities of the platform, the best prompting strategies, and the fastest shortcuts and aliases to get the most out of your interactions.
 
-## Table of Contents
+### Table of Contents
 * [Core Capabilities](#core-capabilities)
   * [1. Text & Code Synthesis](#1-text--code-synthesis)
   * [2. Image Generation & Editing](#2-image-generation--editing)
@@ -36,55 +36,55 @@ Welcome to the ultimate reference document for Google Gemini. This guide covers 
 
 ---
 
-## Core Capabilities
+### Core Capabilities
 
 As Gemini 3.1 Pro, operating on the Paid tier, the platform brings a highly robust set of generative and analytical tools.
 
-### 1. Text & Code Synthesis
+#### 1. Text & Code Synthesis
 * **Deep Analysis:** Capable of processing massive context windows for entire books or codebases.
 * **Agentic Workflows:** Performs multi-step reasoning and formats data into complex structures.
 * **Shortcut / Alias:** Use the `+` icon or drag-and-drop to upload files instantly. In supported IDEs, use the shortcut `Cmd/Ctrl + I` to trigger inline code generation.
 
-### 2. Image Generation & Editing
+#### 2. Image Generation & Editing
 * **Powered By:** Nano Banana 2 (officially known as Gemini 3 Flash Image).
 * **Features:** State-of-the-art text-to-image generation, editing, composition, and style transfer. 
 * **Shortcut / Alias:** Start your prompt with action verbs like `> Draw`, `> Generate`, or `> Create an image of`. 
 * **Pro Shortcut:** To upgrade an image, click the three-dot menu and select **Redo with Pro** (accesses the Nano Banana Pro model).
 
-### 3. Video Generation 
+#### 3. Video Generation 
 * **Powered By:** Veo.
 * **Features:** Generates high-fidelity videos with natively generated audio, text-to-video, and video extension.
 * **Shortcut / Alias:** Use the prompt alias `> Animate this` when attaching reference images, or start text prompts with `> Create a video showing...`
 
-### 4. Music Generation 
+#### 4. Music Generation 
 * **Powered By:** Lyria 3.
 * **Features:** Creates professional-grade 30-second tracks with granular control over tempo, genre, and mood (includes SynthID watermark).
 * **Shortcut / Alias:** Start prompts with `> Score this` (for images/video) or `> Produce a track...`
 
-### 5. Gemini Live Mode
+#### 5. Gemini Live Mode
 * **Availability:** Android and iOS.
 * **Features:** Natural, real-time voice conversations with screen and camera sharing.
 * **Shortcut / Alias:** Tap the **Waveform Icon** in the mobile app to launch instantly. Say *"Hold on"* or *"Stop"* to interrupt the model mid-sentence.
 
 ---
 
-## Tips & Tricks for Optimal Prompting
+### Tips & Tricks for Optimal Prompting
 
-### The "Anchor" Technique for Massive Context
+#### The "Anchor" Technique for Massive Context
 Load your context (PDFs, videos, code) *first*. Put your specific instructions at the very *end* of the prompt.
 * **Shortcut / Alias:** Save a text-expander snippet like `/anchor`: *"Based strictly on the documents uploaded above, answer the following: [Insert Question]"*
 
-### Leverage @ Extensions
+#### Leverage @ Extensions
 * **Best Practice:** Pull real-time data from Workspace files.
 * **Shortcut / Alias:** Type `@` to immediately open the extension drop-down. Use `@Docs [Filename]` or `@Drive [Keyword]` to bypass manual searching.
 
-### Command, Don't Chat
+#### Command, Don't Chat
 * **Best Practice:** Use specific formatting constraints rather than conversational requests.
 * **Shortcut / Alias:** Prefix your desired output format at the end of the prompt: `-> [Markdown Table]`, `-> [JSON]`, or `-> [Bulleted List]`.
 
 ---
 
-## Quick Reference: Prompting Strategies
+### Quick Reference: Prompting Strategies
 
 | Technique | Description | Shortcut / Alias |
 | :--- | :--- | :--- |
@@ -95,23 +95,23 @@ Load your context (PDFs, videos, code) *first*. Put your specific instructions a
 
 ---
 
-## Advanced Multimodal Workflows
+### Advanced Multimodal Workflows
 
-### 1. Image Editing and Composition
+#### 1. Image Editing and Composition
 * **Features:** Inpainting, outpainting, and style transfer.
 * **Shortcut / Alias:** Upload an image and use quick commands like `> Remove background`, `> Expand to 16:9`, or `> Apply watercolor style`.
 
-### 2. Video Direction
+#### 2. Video Direction
 * **Features:** Audio cues, video extension, and keyframing via reference images.
 * **Shortcut / Alias:** Upload a start and end image and use the alias `> Morph A to B`. For audio, append `[Audio: description]` to your prompt.
 
-### 3. Music Production
+#### 3. Music Production
 * **Features:** High-fidelity, 30-second track generation. 
 * **Shortcut / Alias:** Use standard musical notation abbreviations in your prompt (e.g., `> 120BPM`, `> 4/4 time`, `> C minor`).
 
 ---
 
-## Mastering Gemini Live (Mobile)
+### Mastering Gemini Live (Mobile)
 
 * **Interrupt and Pivot:** You don't need to wait for Gemini to finish speaking.
 * **Shortcut / Alias:** Use physical gestures (if enabled) or quick verbal stops like *"Pivot,"* *"Nevermind,"* or *"Skip to the end."*
@@ -119,7 +119,7 @@ Load your context (PDFs, videos, code) *first*. Put your specific instructions a
 
 ---
 
-## Advanced Workspace Integrations
+### Advanced Workspace Integrations
 
 * **Cross-App Synthesis:** Use multiple `@` tags to cross-reference data.
 * **Shortcut / Alias:** `> Compare @DocA and @DocB -> [Summary]`
@@ -127,7 +127,7 @@ Load your context (PDFs, videos, code) *first*. Put your specific instructions a
 
 ---
 
-## Best Practices for Hallucination Mitigation
+### Best Practices for Hallucination Mitigation
 
 1.  **Mandate Citations:** * **Shortcut / Alias:** Append `+CiteSources` or `+URLs` to the end of your prompt.
 2.  **The "I Don't Know" Clause:** * **Shortcut / Alias:** Append `+StrictContext`. (e.g., *"If not in the document, say 'I do not know'"*).
@@ -135,7 +135,7 @@ Load your context (PDFs, videos, code) *first*. Put your specific instructions a
 
 ---
 
-## The 4-Part Prompt Framework
+### The 4-Part Prompt Framework
 
 Use the **PACT** framework shortcut for reliable results:
 1. **P**ersona: Tell Gemini who it is.
@@ -143,7 +143,7 @@ Use the **PACT** framework shortcut for reliable results:
 3. **C**ontext: Provide the background.
 4. **T**emplate: Define the exact output structure.
 
-### Specific Use-Case Templates (Text Expander Aliases)
+#### Specific Use-Case Templates (Text Expander Aliases)
 
 Create shortcuts in your OS text expander to instantly populate these frameworks:
 
@@ -158,7 +158,7 @@ Create shortcuts in your OS text expander to instantly populate these frameworks
 
 ---
 
-## Integrating Gemini via API
+### Integrating Gemini via API
 
 * **The Hub:** Google AI Studio. 
 * **Shortcut / Alias:** Go to `aistudio.google.com` to instantly grab your API key and access the GUI testing environment.
@@ -167,7 +167,7 @@ Create shortcuts in your OS text expander to instantly populate these frameworks
 
 ---
 
-## Extracting a Policy Block (Context Synthesis)
+### Extracting a Policy Block (Context Synthesis)
 
 To avoid losing valuable context, extract learned parameters into a portable "Policy Block."
 

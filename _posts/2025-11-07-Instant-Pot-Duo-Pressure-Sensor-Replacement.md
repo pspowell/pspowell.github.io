@@ -26,16 +26,11 @@ If the cooker fails to pressurize, vents steam early, or displays **C6L / C6H**,
 
 ## 🔧 2. Identifying the High-Pressure Sensor
 
-Below is a labeled view of the **Instant Pot Duo base (upside-down)** with the bottom cover removed:
-
-![Instant Pot Duo High-Pressure Sensor](/assets/images/instant-pot-duo-pressure-sensor.png)
+With the **Instant Pot Duo base upside-down** and the bottom cover removed, look for these two parts:
 
 > **High-Pressure Sensor (KSD105)** — small round metal puck mounted near the center with two insulated wires (often white or blue).  
 >  
 > **Thermal Safety Switch (KSD301)** — slightly larger disk near the heater edge, heavier wiring.
-
-You can use this image in your repo by placing the file  
-`instant-pot-duo-pressure-sensor.png` in your `/assets/images/` folder.
 
 ---
 
@@ -122,7 +117,5 @@ Perform at least two dry water tests before cooking food.
 
 ---
 
-**File:** `2025-11-07-Instant-Pot-Duo-Pressure-Sensor-Replacement.md`  
-**Image:** `assets/images/instant-pot-duo-pressure-sensor.png`  
 **Author:** Preston Powell  
 **License:** CC BY-SA 4.0  

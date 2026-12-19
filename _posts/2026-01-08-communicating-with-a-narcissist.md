@@ -3,6 +3,7 @@ title: "How to Communicate with a Narcissist (Concise, Battle-Tested Rules)"
 date: 2026-01-08 22:29:44 -0500
 tags: [communication, boundaries, conflict, psychology]
 categories: ["Health & Safety"]
+excerpt: "Short, practical rules for dealing with a narcissist: don't explain, defend or emote, keep it brief and boring, and use a few ready-made phrases."
 ---
 
 ## The Core Rules {#core-rules}

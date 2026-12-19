@@ -10,9 +10,7 @@ categories: ["Coding & Automation"]
 excerpt: "This policy defines how Fidelity transaction exports (CSV/XLS/XLSX) should be interpreted when generating monthly rollups for GnuCash."
 ---
 
-# Fidelity Transaction Import Policy (Rollup Model) {#overview}
-
-## Scope
+### Scope
 
 This policy defines how **Fidelity transaction exports (CSV/XLS/XLSX)**
 should be interpreted when generating **monthly rollups for GnuCash**.
@@ -26,7 +24,7 @@ Transaction exports are used only to identify **true cash flows**.
 
 ------------------------------------------------------------------------
 
-# 1. Trades MUST be ignored {#trades-ignore}
+## 1. Trades MUST be ignored {#trades-ignore}
 
 Most rows in Fidelity exports represent the **cash leg of a trade**, not
 an actual movement of money.
@@ -63,7 +61,7 @@ These are internal portfolio transactions already embedded in the
 
 ------------------------------------------------------------------------
 
-# 2. Money market sweeps MUST be ignored {#money-market-sweeps}
+## 2. Money market sweeps MUST be ignored {#money-market-sweeps}
 
 Fidelity frequently sweeps cash into and out of the money market.
 
@@ -77,7 +75,7 @@ These are **not deposits, withdrawals, or fees** and must be ignored.
 
 ------------------------------------------------------------------------
 
-# 3. ACAT transfers are not income or contributions {#acat-transfers}
+## 3. ACAT transfers are not income or contributions {#acat-transfers}
 
 Rows containing:
 
@@ -95,11 +93,11 @@ entirely**.
 
 ------------------------------------------------------------------------
 
-# 4. Only three transaction categories are allowed {#transaction-categories}
+## 4. Only three transaction categories are allowed {#transaction-categories}
 
 All remaining rows must map into exactly one of these categories.
 
-## 4.1 External Deposits {#deposits}
+### 4.1 External Deposits {#deposits}
 
 Map to:
 
@@ -118,7 +116,7 @@ These represent **real money entering Fidelity from outside**.
 
 ------------------------------------------------------------------------
 
-## 4.2 External Withdrawals {#withdrawals}
+### 4.2 External Withdrawals {#withdrawals}
 
 Map to:
 
@@ -138,7 +136,7 @@ These represent **money leaving Fidelity**.
 
 ------------------------------------------------------------------------
 
-## 4.3 Fees
+### 4.3 Fees
 
 Map to:
 
@@ -156,7 +154,7 @@ Fees should generally be **small relative to account value**.
 
 ------------------------------------------------------------------------
 
-# 5. Dividends and Interest {#dividends-interest}
+## 5. Dividends and Interest {#dividends-interest}
 
 Dividends and interest are typically more reliable in **statements**,
 but when detected in transaction exports:
@@ -168,7 +166,7 @@ Map to:
 
 ------------------------------------------------------------------------
 
-# 6. Market Change must be calculated from balances {#market-change}
+## 6. Market Change must be calculated from balances {#market-change}
 
 Investment performance must **never be inferred from trade cash flows**.
 
@@ -188,11 +186,11 @@ Where **BeginningValue and EndingValue come from statements**.
 
 ------------------------------------------------------------------------
 
-# 7. Sanity checks (critical) {#sanity-checks}
+## 7. Sanity checks (critical) {#sanity-checks}
 
 Any automated system must flag these anomalies.
 
-## Fee sanity
+### Fee sanity
 
 Monthly fees greater than:
 
@@ -202,7 +200,7 @@ are almost certainly misclassified trades.
 
 ------------------------------------------------------------------------
 
-## Deposit / withdrawal sanity
+### Deposit / withdrawal sanity
 
 Large deposits or withdrawals that correspond to:
 
@@ -213,7 +211,7 @@ indicate trade cash was incorrectly classified.
 
 ------------------------------------------------------------------------
 
-## Market change sanity
+### Market change sanity
 
 If:
 
@@ -227,7 +225,7 @@ incorrectly.
 
 ------------------------------------------------------------------------
 
-# 8. Priority order of data sources {#data-priority}
+## 8. Priority order of data sources {#data-priority}
 
 When generating accounting rollups:
 
@@ -245,7 +243,7 @@ When generating accounting rollups:
 
 ------------------------------------------------------------------------
 
-# 9. Expected result
+## 9. Expected result
 
 Correct implementation should produce:
 

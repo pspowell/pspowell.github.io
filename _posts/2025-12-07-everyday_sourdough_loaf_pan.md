@@ -11,7 +11,7 @@ excerpt: "This post covers baking sourdough in a loaf pan for consistent shape, 
 This post covers **baking sourdough in a loaf pan** for consistent shape, even slices, and sandwich-friendly crumb.
 
 > Want a rustic boule with bold oven spring? See the companion post:  
-> **[Everyday Sourdough Bread (Dutch Oven Method)](/2025/12/07/everyday-sourdough-dutch-oven.html)**
+> **[Everyday Sourdough Bread (Dutch Oven Method)]({% post_url 2025-12-07-everyday_sourdough_dutch_oven %})**
 
 - Yield: 1 pan loaf (750–850 g baked)  
 - Hydration target: ~65–68%  

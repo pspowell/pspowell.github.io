@@ -5,6 +5,7 @@ categories: ["Windows & PC Help"]
 redirect_from:
   - "/tech/2023/11/15/How-to-Install-and-Use-Winget-on-Windows.html"
 excerpt: "Winget, also known as the Windows Package Manager, is a free and open-source package manager designed for Windows. It allows users to automate the process of installing, upgrading, configuring, and removing…"
+tags: [windows, winget, software-install]
 ---
 
 Winget, also known as the Windows Package Manager, is a free and

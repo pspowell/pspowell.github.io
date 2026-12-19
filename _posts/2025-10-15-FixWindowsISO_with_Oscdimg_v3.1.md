@@ -5,11 +5,12 @@ permalink: /fix-windows-iso/
 date: 2025-10-17 20:08:38 -0400
 categories: ["Windows & PC Help"]
 excerpt: "Automated PowerShell tool for rebuilding Windows ISOs with TPM check removed and oscdimg integration."
+tags: [windows, iso, oscdimg, powershell]
 ---
 
-# 🧰 FixWindowsISO_with_Oscdimg_v3.1.ps1
+## 🧰 FixWindowsISO_with_Oscdimg_v3.1.ps1
 
-## Overview
+### Overview
 `FixWindowsISO_with_Oscdimg_v3.1.ps1` automates the process of rebuilding a Windows installation ISO to **bypass TPM and Secure Boot checks**, while ensuring that **`oscdimg.exe`** is automatically installed, copied into the system, and safely cleaned up afterward.
 
 It performs the following tasks:
@@ -26,7 +27,7 @@ It performs the following tasks:
 
 ---
 
-## ⚙️ Key Features
+### ⚙️ Key Features
 
 | Feature | Description |
 |----------|-------------|
@@ -40,7 +41,7 @@ It performs the following tasks:
 
 ---
 
-## 🪟 Requirements
+### 🪟 Requirements
 
 - **Windows 10/11** (x64 recommended)
 - **PowerShell 5.1 or higher**  
@@ -49,12 +50,12 @@ It performs the following tasks:
 
 ---
 
-## 🧩 Script Flow Summary
+### 🧩 Script Flow Summary
 
-### 1. `Assert-Admin`
+#### 1. `Assert-Admin`
 Ensures the script is running elevated. If not, it relaunches itself as Administrator.
 
-### 2. `Ensure-Oscdimg`
+#### 2. `Ensure-Oscdimg`
 - Searches for `oscdimg.exe` in PATH, System32, and known ADK locations.  
 - If not found:
   - Installs the Windows ADK via `winget install -e --id Microsoft.WindowsADK`.  
@@ -62,24 +63,24 @@ Ensures the script is running elevated. If not, it relaunches itself as Administ
   - Immediately uninstalls the ADK via `winget uninstall`.  
 - Fallback: instructs the user to install ADK manually.
 
-### 3. `Select-IsoIfNeeded`
+#### 3. `Select-IsoIfNeeded`
 Prompts the user with a file dialog to select a `.iso` if not provided as a parameter.
 
-### 4. `Expand-Iso`
+#### 4. `Expand-Iso`
 Mounts the ISO, copies its contents via `robocopy`, and dismounts it.
 
-### 5. `Remove-AppraiserRes`
+#### 5. `Remove-AppraiserRes`
 Deletes `sources\appraiserres.dll` (the TPM enforcement file).
 
-### 6. `Build-Iso`
+#### 6. `Build-Iso`
 Rebuilds the ISO using `oscdimg.exe` with multiple strategies and logs all attempts.
 
-### 7. `Cleanup`
+#### 7. `Cleanup`
 Removes temporary directories and retains logs for review.
 
 ---
 
-## 🧾 Usage
+### 🧾 Usage
 
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force
@@ -94,7 +95,7 @@ With parameters:
 
 ---
 
-## 📁 Outputs
+### 📁 Outputs
 
 | Path | Description |
 |------|--------------|
@@ -104,7 +105,7 @@ With parameters:
 
 ---
 
-## ⚠️ Common Issues
+### ⚠️ Common Issues
 
 | Error | Cause | Solution |
 |-------|--------|-----------|
@@ -115,7 +116,7 @@ With parameters:
 
 ---
 
-## 🧠 Design Notes
+### 🧠 Design Notes
 
 - **Winget-first install** ensures correct platform version.  
 - **No bootstrapper downloads** — avoids platform mismatch errors.  
@@ -124,12 +125,12 @@ With parameters:
 
 ---
 
-## 🧩 Licensing
+### 🧩 Licensing
 
 Includes `oscdimg.exe` (© Microsoft) from the Windows ADK, used under its redistribution terms.
 
 ---
 
-## 🪙 Author
+### 🪙 Author
 
 **Script + Documentation:** Adapted with ChatGPT GPT‑5 for **Preston S. Powell**, October 2025.

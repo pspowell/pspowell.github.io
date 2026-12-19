@@ -3,7 +3,7 @@ title: "GnuCash → Beancount + Fava Workflow (uv + Windows 11)"
 date: 2026-03-03 11:13:59 -0500
 tags: [gnucash, beancount, fava, uv, windows]
 categories: ["Coding & Automation"]
-excerpt: "This document describes the complete workflow for…"
+excerpt: "Export a GnuCash SQLite book to Beancount and browse it in Fava, using uv-managed Python on Windows 11 with virtual environments kept out of OneDrive."
 ---
 
 ## Overview {#overview}

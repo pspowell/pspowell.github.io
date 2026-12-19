@@ -3,6 +3,7 @@ title: "Social Security Early-Claim Workbook (Before FRA)"
 date: 2026-02-26 11:56:07 -0500
 categories: ["Money & Retirement"]
 excerpt: "This page documents the Excel workbook used to analyze whether to claim Social Security before full retirement age (FRA) versus claiming at FRA or delaying (typically to age 70)."
+tags: [social-security, retirement, excel]
 ---
 
 This page documents the Excel workbook used to analyze whether to **claim Social Security before full retirement age (FRA)** versus **claiming at FRA** or **delaying (typically to age 70)**.

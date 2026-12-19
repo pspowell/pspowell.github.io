@@ -6,8 +6,6 @@ categories: ["AI & Chat Tools"]
 excerpt: "This appendix defines the formal grammar for CIF v1.x using Extended Backus–Naur Form (EBNF). The grammar is normative."
 ---
 
-# CIF Grammar Appendix {#cif-grammar-appendix}
-
 This appendix defines the **formal grammar** for CIF v1.x using Extended Backus–Naur Form (EBNF).
 The grammar is normative.
 

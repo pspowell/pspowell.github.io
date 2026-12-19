@@ -11,8 +11,6 @@ categories: ["Coding & Automation"]
 excerpt: "A reusable, GnuCash-safe SQL workflow for DB Browser for SQLite."
 ---
 
-# GnuCash SQLite Master SQL Template {#top}
-
 A reusable, **GnuCash-safe SQL workflow** for DB Browser for SQLite.
 
 This guide follows a strict safety pattern:
@@ -26,7 +24,7 @@ This guide follows a strict safety pattern:
 
 ------------------------------------------------------------------------
 
-# Safety Rules
+## Safety Rules
 
 -   Always back up your `.gnucash` file first.
 -   Prefer moving splits (`splits.account_guid`) over editing amounts.
@@ -35,7 +33,7 @@ This guide follows a strict safety pattern:
 
 ------------------------------------------------------------------------
 
-# Find Accounts (With Full Path) {#find-accounts}
+## Find Accounts (With Full Path) {#find-accounts}
 
 ``` sql
 WITH RECURSIVE acct_tree AS (
@@ -55,7 +53,7 @@ ORDER BY full_name;
 
 ------------------------------------------------------------------------
 
-# Preview Candidate Transactions {#preview-transactions}
+## Preview Candidate Transactions {#preview-transactions}
 
 ``` sql
 SELECT
@@ -71,7 +69,7 @@ LIMIT 200;
 
 ------------------------------------------------------------------------
 
-# Preview Splits That Would Move {#preview-splits}
+## Preview Splits That Would Move {#preview-splits}
 
 ``` sql
 SELECT
@@ -94,7 +92,7 @@ LIMIT 500;
 
 ------------------------------------------------------------------------
 
-# Count Before Updating {#count-before}
+## Count Before Updating {#count-before}
 
 ``` sql
 SELECT COUNT(*) AS splits_to_move
@@ -106,7 +104,7 @@ WHERE t.description LIKE '%YOUR_MATCH_TEXT%'
 
 ------------------------------------------------------------------------
 
-# Safe Update Template {#safe-update}
+## Safe Update Template {#safe-update}
 
 ``` sql
 BEGIN TRANSACTION;
@@ -139,7 +137,7 @@ WHERE t.description LIKE '%YOUR_MATCH_TEXT%'
 
 ------------------------------------------------------------------------
 
-# Bulk Description Cleanup {#bulk-description}
+## Bulk Description Cleanup {#bulk-description}
 
 ``` sql
 BEGIN TRANSACTION;
@@ -157,7 +155,7 @@ SELECT changes();
 
 ------------------------------------------------------------------------
 
-# Date Range Filter Example {#date-range}
+## Date Range Filter Example {#date-range}
 
 ``` sql
 WHERE t.post_date >= strftime('%s','2025-01-01')
@@ -166,7 +164,7 @@ WHERE t.post_date >= strftime('%s','2025-01-01')
 
 ------------------------------------------------------------------------
 
-# Reconciliation Safety Filter {#reconcile-filter}
+## Reconciliation Safety Filter {#reconcile-filter}
 
 ``` sql
 AND (s.reconcile_state IS NULL OR s.reconcile_state IN ('n','c'))
@@ -174,7 +172,7 @@ AND (s.reconcile_state IS NULL OR s.reconcile_state IN ('n','c'))
 
 ------------------------------------------------------------------------
 
-# Integrity Checks
+## Integrity Checks
 
 ``` sql
 SELECT COUNT(*) AS splits_missing_tx
@@ -190,7 +188,7 @@ WHERE a.guid IS NULL;
 
 ------------------------------------------------------------------------
 
-# Final Reminder
+## Final Reminder
 
 Preview first.\
 Count second.\

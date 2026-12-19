@@ -3,6 +3,7 @@ title: "Windows Troubleshooting Keyboard Shortcuts"
 date: 2025-12-25 09:44:01 -0500
 tags: [windows, troubleshooting, keyboard-shortcuts, windows11]
 categories: ["Windows & PC Help"]
+excerpt: "Keyboard shortcuts that get Windows unstuck: reset a frozen graphics driver, open Task Manager directly, and reach recovery tools when the screen or Explorer hangs."
 ---
 
 ## Core Troubleshooting Shortcuts {#core-troubleshooting}

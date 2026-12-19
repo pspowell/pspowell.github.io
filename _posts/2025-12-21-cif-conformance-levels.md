@@ -6,8 +6,6 @@ categories: ["AI & Chat Tools"]
 excerpt: "CIF defines explicit conformance levels to allow partial or strict implementations."
 ---
 
-# CIF Conformance Levels {#cif-conformance-levels}
-
 CIF defines explicit conformance levels to allow partial or strict implementations.
 
 ## CIF-Core {#cif-core}

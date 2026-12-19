@@ -8,7 +8,7 @@ tags:
 - devops
 title: Why You Should Use uv on Windows (And How to Automate It)
 categories: ["Coding & Automation"]
-excerpt: "The diagram above shows how uv simplifies everything…"
+excerpt: "uv replaces pip, virtualenv, pip-tools and manual activation with one fast tool. Here is why it is worth switching on Windows, and how to install and automate it."
 ---
 
 ## 🚀 Why uv Is the Future of Python on Windows {#why-uv}
@@ -27,7 +27,7 @@ You're doing more work than necessary.
 
 ## 📊 Traditional vs uv Workflow {#workflow-diagram}
 
-![uv Workflow Diagram](/assets/uv-workflow-diagram.png)
+![uv Workflow Diagram](/assets/uv-workflow-diagram.svg)
 
 The diagram above shows how `uv` simplifies everything:
 
