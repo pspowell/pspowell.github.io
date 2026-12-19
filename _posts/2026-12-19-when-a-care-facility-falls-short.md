@@ -1,6 +1,6 @@
 ---
 title: "When a Care Facility Falls Short: A Family's Guide to Getting Help in Ohio"
-date: 2026-12-19 09:45:00 -0500
+date: 2026-12-19 09:40:00 -0500
 categories: ["Health & Safety"]
 tags: [nursing-homes, senior-care, elder-advocacy, ombudsman, ohio, residents-rights]
 excerpt: "What Ohio families can do when a nursing home or care facility puts revenue ahead of a loved one's care: residents' rights, the ombudsman, state complaints, and who to call."
