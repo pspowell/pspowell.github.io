@@ -6,7 +6,7 @@ tags: [nursing-homes, senior-care, elder-advocacy, ombudsman, ohio, residents-ri
 excerpt: "What Ohio families can do when a nursing home or care facility puts revenue ahead of a loved one's care: residents' rights, the ombudsman, state complaints, and who to call."
 ---
 
-It's hard to watch someone you love get treated like a line on a revenue report. You trusted a facility with your parent, spouse, or friend, and the people in charge seem more interested in billing than in their wellbeing. Call lights go unanswered. Meals sit untouched. Medications are late. Questions get a shrug. Families often feel stuck and don't know who to turn to.
+It's hard to watch someone you love get treated like a line on a revenue report. You trusted a facility with your parent, spouse, or friend, and the people in charge seem more interested in billing than in their wellbeing. Call lights go unanswered. Meals sit untouched. Cold-sores develop. Medications are late. Questions get a shrug. Families often feel stuck and don't know who to turn to.
 
 You aren't stuck. Ohio and federal law give nursing home residents real rights, and several agencies exist to enforce them. Most of them are **free**. This article lays out what's available to families, the order I'd use them in, and how to make each one count. I'm writing it as an advocate, because nobody should have to figure this out alone in the middle of a crisis.
 
