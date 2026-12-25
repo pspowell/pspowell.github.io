@@ -1,0 +1,1241 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Complete Guide: Drupal 11 with Docker, DDEV, and Composer (Windows 11) | Highland Services</title>
+<meta name="description" content="Docker provides containers, which are lightweight, isolated environments for running applications.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Complete Guide: Drupal 11 with Docker, DDEV, and Composer (Windows 11)">
+<meta property="og:url" content="https://pspowell.github.io/2025/11/20/drupal-docker-ddev-composer.html">
+
+
+  <meta property="og:description" content="Docker provides containers, which are lightweight, isolated environments for running applications.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Complete Guide: Drupal 11 with Docker, DDEV, and Composer (Windows 11)">
+  <meta name="twitter:description" content="Docker provides containers, which are lightweight, isolated environments for running applications.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2025/11/20/drupal-docker-ddev-composer.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-11-20T12:46:38+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2025/11/20/drupal-docker-ddev-composer.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Complete Guide: Drupal 11 with Docker, DDEV, and Composer (Windows 11)">
+    <meta itemprop="description" content="Docker provides containers, which are lightweight, isolated environments for running applications.">
+    <meta itemprop="datePublished" content="2025-11-20T12:46:38+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2025/11/20/drupal-docker-ddev-composer.html" itemprop="url">Complete Guide: Drupal 11 with Docker, DDEV, and Composer (Windows 11)
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-11-20T12:46:38+00:00">November 20, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          5 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#1-docker-and-ddev">1. Docker and DDEV</a><ul><li><a href="#11-docker">1.1 Docker</a></li><li><a href="#12-ddev">1.2 DDEV</a></li></ul></li><li><a href="#2-composer-basics-for-drupal-11">2. Composer Basics (for Drupal 11)</a><ul><li><a href="#21-what-composer-does">2.1 What Composer does</a></li><li><a href="#22-why-drupal-uses-composer">2.2 Why Drupal uses Composer</a></li><li><a href="#23-common-composer-commands">2.3 Common Composer commands</a></li></ul></li><li><a href="#3-step-by-step-drupal-11--ddev-on-windows-11">3. Step-by-Step: Drupal 11 + DDEV on Windows 11</a><ul><li><a href="#31-one-time-checks">3.1 One-time checks</a></li><li><a href="#32-create-a-project-directory">3.2 Create a project directory</a></li><li><a href="#33-configure-ddev-for-drupal-11">3.3 Configure DDEV for Drupal 11</a></li><li><a href="#34-start-the-ddev-environment">3.4 Start the DDEV environment</a></li><li><a href="#35-install-drupal-11-with-composer-inside-ddev">3.5 Install Drupal 11 with Composer (inside DDEV)</a></li><li><a href="#36-run-the-drupal-installer">3.6 Run the Drupal installer</a><ul><li><a href="#database-settings-ddev-defaults">Database settings (DDEV defaults)</a></li></ul></li><li><a href="#37-everyday-commands">3.7 Everyday commands</a></li><li><a href="#38-optional-make-a-simple-homepage">3.8 Optional: Make a simple homepage</a></li></ul></li><li><a href="#4-ddev-command-cheatsheet">4. DDEV Command Cheatsheet</a><ul><li><a href="#41-project-lifecycle">4.1 Project lifecycle</a></li><li><a href="#42-inside-the-container">4.2 Inside the container</a></li><li><a href="#43-database-helpers">4.3 Database helpers</a></li><li><a href="#44-snapshots">4.4 Snapshots</a></li><li><a href="#45-info-and-urls">4.5 Info and URLs</a></li></ul></li><li><a href="#5-troubleshooting--403-and-missing-indexphp">5. Troubleshooting — 403 and Missing index.php</a><ul><li><a href="#fix">Fix</a></li></ul></li></ul></li><li><a href="#6-big-picture-summary">6. Big-picture summary</a></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="1-docker-and-ddev">1. Docker and DDEV</h2>
+
+<h3 id="11-docker">1.1 Docker</h3>
+
+<p>Docker provides <strong>containers</strong>, which are lightweight, isolated environments for running applications.</p>
+
+<p><strong>Key benefits:</strong></p>
+
+<ul>
+  <li>Identical environment every time</li>
+  <li>Isolation from the host OS (no polluting Windows with random PHP/MySQL setups)</li>
+  <li>Reproducible, portable environments</li>
+  <li>Clean separation of services (web, db, extras like Redis/Mailpit)</li>
+</ul>
+
+<h3 id="12-ddev">1.2 DDEV</h3>
+
+<p>DDEV is a developer tool built on top of Docker that hides most of Docker’s complexity behind a <strong>simple CLI</strong> tailored for web development (Drupal, WordPress, Laravel, etc.).</p>
+
+<p>Instead of hand-writing <code class="language-plaintext highlighter-rouge">docker-compose.yml</code>, fighting ports, and remembering <code class="language-plaintext highlighter-rouge">docker run</code> incantations, you use:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">ddev config</code> – configure a project</li>
+  <li><code class="language-plaintext highlighter-rouge">ddev start</code> / <code class="language-plaintext highlighter-rouge">ddev stop</code> / <code class="language-plaintext highlighter-rouge">ddev restart</code></li>
+  <li><code class="language-plaintext highlighter-rouge">ddev ssh</code> – shell into the web container</li>
+  <li><code class="language-plaintext highlighter-rouge">ddev composer …</code> – run Composer inside the container</li>
+  <li><code class="language-plaintext highlighter-rouge">ddev drush …</code> – run Drush inside the container (once installed)</li>
+</ul>
+
+<p><strong>Nice extras:</strong></p>
+
+<ul>
+  <li>Automatic HTTPS with trusted certs for <code class="language-plaintext highlighter-rouge">*.ddev.site</code></li>
+  <li>Multiple projects at once (no port conflicts)</li>
+  <li>Snapshots of the database (<code class="language-plaintext highlighter-rouge">ddev snapshot …</code>)</li>
+  <li>Team-shareable config via the <code class="language-plaintext highlighter-rouge">.ddev/</code> directory</li>
+</ul>
+
+<p><strong>How they fit:</strong></p>
+
+<ul>
+  <li>Docker = engine that runs containers</li>
+  <li>DDEV = dashboard/driver’s seat that makes them easy for web dev</li>
+</ul>
+
+<hr />
+
+<h2 id="2-composer-basics-for-drupal-11">2. Composer Basics (for Drupal 11)</h2>
+
+<p>Composer is the <strong>package manager for PHP</strong>, comparable to:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">npm</code> for JavaScript</li>
+  <li><code class="language-plaintext highlighter-rouge">pip</code> for Python</li>
+</ul>
+
+<p>Modern Drupal (including 11) assumes you’re using Composer.</p>
+
+<h3 id="21-what-composer-does">2.1 What Composer does</h3>
+
+<ul>
+  <li>Installs PHP packages (Drupal core, contrib modules, themes, libraries)</li>
+  <li>Resolves version constraints and dependencies</li>
+  <li>Produces reproducible installs via <code class="language-plaintext highlighter-rouge">composer.lock</code></li>
+  <li>Generates an autoloader (<code class="language-plaintext highlighter-rouge">vendor/autoload.php</code>)</li>
+</ul>
+
+<p><strong>Example:</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>composer require drupal/pathauto
+</code></pre></div></div>
+
+<p>This downloads <code class="language-plaintext highlighter-rouge">drupal/pathauto</code>, adds it to <code class="language-plaintext highlighter-rouge">composer.json</code>, and updates <code class="language-plaintext highlighter-rouge">composer.lock</code>.</p>
+
+<h3 id="22-why-drupal-uses-composer">2.2 Why Drupal uses Composer</h3>
+
+<p>Drupal 11 uses Composer to:</p>
+
+<ul>
+  <li>Install Drupal core from <code class="language-plaintext highlighter-rouge">drupal/recommended-project</code></li>
+  <li>Add contrib modules/themes</li>
+  <li>Pull in Symfony, Guzzle, and other PHP libraries</li>
+  <li>Apply security/bugfix updates in a controlled way</li>
+</ul>
+
+<p><strong>Starting a new Drupal 11 project (bare Composer):</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>composer create-project drupal/recommended-project mysite <span class="s2">"^11"</span>
+</code></pre></div></div>
+
+<p><strong>Inside DDEV:</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ddev composer create-project <span class="s2">"drupal/recommended-project:^11"</span> <span class="nb">.</span>
+</code></pre></div></div>
+
+<h3 id="23-common-composer-commands">2.3 Common Composer commands</h3>
+
+<p>Run <strong>inside</strong> DDEV with <code class="language-plaintext highlighter-rouge">ddev composer …</code>:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Install dependencies from composer.lock</span>
+composer <span class="nb">install</span>
+
+<span class="c"># Add a new package</span>
+composer require drupal/token
+
+<span class="c"># Update everything (within allowed version ranges)</span>
+composer update
+
+<span class="c"># Update just Drupal core and related dependencies</span>
+composer update drupal/core <span class="nt">--with-all-dependencies</span>
+</code></pre></div></div>
+
+<p>With DDEV:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ddev composer <span class="nb">install
+</span>ddev composer require drupal/token
+ddev composer update drupal/core <span class="nt">--with-all-dependencies</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="3-step-by-step-drupal-11--ddev-on-windows-11">3. Step-by-Step: Drupal 11 + DDEV on Windows 11</h2>
+
+<p>These steps assume:</p>
+
+<ul>
+  <li>Docker Desktop is installed and running</li>
+  <li>DDEV is installed and <code class="language-plaintext highlighter-rouge">ddev version</code> works</li>
+  <li>You’re using PowerShell (paths are Windows-style)</li>
+</ul>
+
+<h3 id="31-one-time-checks">3.1 One-time checks</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">docker</span><span class="w"> </span><span class="nx">version</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">version</span><span class="w">
+</span></code></pre></div></div>
+
+<p>If <code class="language-plaintext highlighter-rouge">ddev version</code> fails, install via Chocolatey (PowerShell as Administrator):</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">choco</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nx">ddev</span><span class="w"> </span><span class="nt">-y</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Then open a new terminal and try again.</p>
+
+<hr />
+
+<h3 id="32-create-a-project-directory">3.2 Create a project directory</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cd</span><span class="w"> </span><span class="nx">C:/Users/Preston/OneDrive/Documents</span><span class="w">
+</span><span class="n">mkdir</span><span class="w"> </span><span class="nx">Drupal</span><span class="w">
+</span><span class="n">cd</span><span class="w"> </span><span class="nx">Drupal</span><span class="w">
+</span></code></pre></div></div>
+
+<p>(Use a different path if you prefer, just be consistent.)</p>
+
+<hr />
+
+<h3 id="33-configure-ddev-for-drupal-11">3.3 Configure DDEV for Drupal 11</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">ddev</span><span class="w"> </span><span class="nx">config</span><span class="w"> </span><span class="nt">--project-name</span><span class="o">=</span><span class="n">drupal-ddev</span><span class="w"> </span><span class="nt">--project-type</span><span class="o">=</span><span class="n">drupal</span><span class="w"> </span><span class="nt">--docroot</span><span class="o">=</span><span class="n">web</span><span class="w"> </span><span class="nt">--create-docroot</span><span class="w">
+</span></code></pre></div></div>
+
+<p>This:</p>
+
+<ul>
+  <li>Creates a <code class="language-plaintext highlighter-rouge">.ddev</code> directory with config</li>
+  <li>Ensures <code class="language-plaintext highlighter-rouge">web/</code> exists as the docroot</li>
+  <li>Sets the project name (<code class="language-plaintext highlighter-rouge">drupal-ddev</code>) which appears in the URL:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">https://drupal-ddev.ddev.site</code></li>
+    </ul>
+  </li>
+</ul>
+
+<hr />
+
+<h3 id="34-start-the-ddev-environment">3.4 Start the DDEV environment</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">ddev</span><span class="w"> </span><span class="nx">start</span><span class="w">
+</span></code></pre></div></div>
+
+<p>You may see:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The index.php or index.html does not yet exist at this path:
+.../Drupal/web/index.*
+You may get 403 errors 'permission denied' from the browser until it does.
+Ignore if a later action (like `ddev composer create-project`) will create it.
+</code></pre></div></div>
+
+<p>That’s expected <strong>before</strong> Drupal is installed.</p>
+
+<p>DDEV will then:</p>
+
+<ul>
+  <li>Build/start the web and db containers</li>
+  <li>Set up the router and HTTPS</li>
+  <li>Show a URL like:</li>
+</ul>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Project can be reached at https://drupal-ddev.ddev.site
+</code></pre></div></div>
+
+<hr />
+
+<h3 id="35-install-drupal-11-with-composer-inside-ddev">3.5 Install Drupal 11 with Composer (inside DDEV)</h3>
+
+<p>Now that DDEV is running, install Drupal 11 into this directory:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">ddev</span><span class="w"> </span><span class="nx">composer</span><span class="w"> </span><span class="nx">create-project</span><span class="w"> </span><span class="s2">"drupal/recommended-project:^11"</span><span class="w"> </span><span class="o">.</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Notes:</p>
+
+<ul>
+  <li>The trailing <code class="language-plaintext highlighter-rouge">.</code> means “install into the <strong>current</strong> directory”.</li>
+  <li>This creates:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">composer.json</code>, <code class="language-plaintext highlighter-rouge">composer.lock</code></li>
+      <li><code class="language-plaintext highlighter-rouge">vendor/</code></li>
+      <li>Populates <code class="language-plaintext highlighter-rouge">web/</code> with:
+        <ul>
+          <li><code class="language-plaintext highlighter-rouge">index.php</code></li>
+          <li><code class="language-plaintext highlighter-rouge">core/</code></li>
+          <li><code class="language-plaintext highlighter-rouge">modules/</code></li>
+          <li><code class="language-plaintext highlighter-rouge">sites/</code></li>
+          <li><code class="language-plaintext highlighter-rouge">themes/</code>, etc.</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p>When Composer finishes, restart DDEV so the web container sees the new files:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">ddev</span><span class="w"> </span><span class="nx">restart</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h3 id="36-run-the-drupal-installer">3.6 Run the Drupal installer</h3>
+
+<p>Open in a browser:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>https://drupal-ddev.ddev.site
+</code></pre></div></div>
+
+<p>You should now see the <strong>Drupal 11 installer</strong>, not a 403.</p>
+
+<h4 id="database-settings-ddev-defaults">Database settings (DDEV defaults)</h4>
+
+<p>Use:</p>
+
+<ul>
+  <li>Database type: MySQL or MariaDB</li>
+  <li>Database name: <code class="language-plaintext highlighter-rouge">db</code></li>
+  <li>Database username: <code class="language-plaintext highlighter-rouge">db</code></li>
+  <li>Database password: <code class="language-plaintext highlighter-rouge">db</code></li>
+  <li>Host: <code class="language-plaintext highlighter-rouge">db</code></li>
+</ul>
+
+<p>These are the standard DDEV credentials.</p>
+
+<p>Let the installer run, then set:</p>
+
+<ul>
+  <li>Site name</li>
+  <li>Site email (dev/testing is fine)</li>
+  <li>Admin username/password</li>
+</ul>
+
+<p>When it finishes, you’ll land on your new Drupal 11 front page.</p>
+
+<hr />
+
+<h3 id="37-everyday-commands">3.7 Everyday commands</h3>
+
+<p>From the project root (<code class="language-plaintext highlighter-rouge">C:/Users/Preston/OneDrive/Documents/Drupal</code>):</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Start environment</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">start</span><span class="w">
+
+</span><span class="c"># Stop environment</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">stop</span><span class="w">
+
+</span><span class="c"># Restart environment</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">restart</span><span class="w">
+
+</span><span class="c"># Shell into container</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">ssh</span><span class="w">
+
+</span><span class="c"># Run Composer inside container</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">composer</span><span class="w"> </span><span class="nx">install</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">composer</span><span class="w"> </span><span class="nx">require</span><span class="w"> </span><span class="nx">drupal/token</span><span class="w">
+
+</span><span class="c"># Run Drush (after it’s installed via Composer)</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">drush</span><span class="w"> </span><span class="nx">status</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">drush</span><span class="w"> </span><span class="nx">cr</span><span class="w">
+</span></code></pre></div></div>
+
+<p>To completely tear down containers + DB (but keep your code):</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">ddev</span><span class="w"> </span><span class="nx">delete</span><span class="w"> </span><span class="nt">-Oy</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h3 id="38-optional-make-a-simple-homepage">3.8 Optional: Make a simple homepage</h3>
+
+<ol>
+  <li>Log into Drupal at <code class="language-plaintext highlighter-rouge">/user/login</code>.</li>
+  <li>Go to <strong>Content → Add content → Basic page</strong> and create a “Home” page.</li>
+  <li>Go to <strong>Configuration → System → Basic site settings</strong>.</li>
+  <li>Set <strong>Default front page</strong> to the path of your page (e.g. <code class="language-plaintext highlighter-rouge">/home</code>).</li>
+  <li>Save.</li>
+</ol>
+
+<p>Now your site lands on that page instead of the default welcome page.</p>
+
+<hr />
+
+<h2 id="4-ddev-command-cheatsheet">4. DDEV Command Cheatsheet</h2>
+
+<h3 id="41-project-lifecycle">4.1 Project lifecycle</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Configure (once per project)</span>
+ddev config <span class="nt">--project-name</span><span class="o">=</span>myproj <span class="nt">--project-type</span><span class="o">=</span>drupal <span class="nt">--docroot</span><span class="o">=</span>web <span class="nt">--create-docroot</span>
+
+<span class="c"># Start containers</span>
+ddev start
+
+<span class="c"># Stop containers</span>
+ddev stop
+
+<span class="c"># Restart containers</span>
+ddev restart
+
+<span class="c"># Delete containers and database (keep code)</span>
+ddev delete <span class="nt">-Oy</span>
+</code></pre></div></div>
+
+<h3 id="42-inside-the-container">4.2 Inside the container</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Shell into web container</span>
+ddev ssh
+
+<span class="c"># Composer inside container</span>
+ddev composer <span class="nb">install
+</span>ddev composer require drupal/token
+ddev composer update
+
+<span class="c"># Drush inside container (after install)</span>
+ddev drush status
+ddev drush cr
+ddev drush uli
+</code></pre></div></div>
+
+<h3 id="43-database-helpers">4.3 Database helpers</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Open DB in a GUI (varies by OS/tools)</span>
+ddev sequel
+
+<span class="c"># Export DB</span>
+ddev export-db <span class="nt">--file</span><span class="o">=</span>./db.sql.gz
+
+<span class="c"># Import DB</span>
+ddev import-db <span class="nt">--src</span><span class="o">=</span>./db.sql.gz
+</code></pre></div></div>
+
+<h3 id="44-snapshots">4.4 Snapshots</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Create a named snapshot</span>
+ddev snapshot <span class="nt">--name</span><span class="o">=</span>before-update
+
+<span class="c"># List snapshots</span>
+ddev snapshot list
+
+<span class="c"># Restore a snapshot</span>
+ddev snapshot restore before-update
+</code></pre></div></div>
+
+<h3 id="45-info-and-urls">4.5 Info and URLs</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Show project info, URLs, services</span>
+ddev describe
+</code></pre></div></div>
+
+<p>Look for:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Project can be reached at https://myproj.ddev.site
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="5-troubleshooting--403-and-missing-indexphp">5. Troubleshooting — 403 and Missing index.php</h2>
+
+<p>If you see a <strong>403 Forbidden</strong> when you visit <code class="language-plaintext highlighter-rouge">https://drupal-ddev.ddev.site</code>, and DDEV showed:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The index.php or index.html does not yet exist at this path:
+.../Drupal/web/index.*
+You may get 403 errors 'permission denied' from the browser until it does.
+Ignore if a later action (like `ddev composer create-project`) will create it.
+</code></pre></div></div>
+
+<p>…that means:</p>
+
+<ul>
+  <li>DDEV is pointed at <code class="language-plaintext highlighter-rouge">web/</code> correctly</li>
+  <li>But Drupal has <strong>not</strong> been installed there yet (no <code class="language-plaintext highlighter-rouge">index.php</code>)</li>
+</ul>
+
+<h4 id="fix">Fix</h4>
+
+<p>From the project root:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">ddev</span><span class="w"> </span><span class="nx">composer</span><span class="w"> </span><span class="nx">create-project</span><span class="w"> </span><span class="s2">"drupal/recommended-project:^11"</span><span class="w"> </span><span class="o">.</span><span class="w">
+</span><span class="n">ddev</span><span class="w"> </span><span class="nx">restart</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Then reload:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>https://drupal-ddev.ddev.site
+</code></pre></div></div>
+
+<p>You should now see the Drupal 11 installer.</p>
+
+<p>If you’re still stuck, check the <code class="language-plaintext highlighter-rouge">web/</code> folder:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">dir</span><span class="w"> </span><span class="nx">web</span><span class="w">
+</span></code></pre></div></div>
+
+<p>You should see at least:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">index.php</code></li>
+  <li><code class="language-plaintext highlighter-rouge">core/</code></li>
+  <li><code class="language-plaintext highlighter-rouge">modules/</code></li>
+  <li><code class="language-plaintext highlighter-rouge">sites/</code></li>
+  <li><code class="language-plaintext highlighter-rouge">themes/</code></li>
+</ul>
+
+<p>If <code class="language-plaintext highlighter-rouge">index.php</code> is missing, the Composer step didn’t finish or ran in the wrong folder.</p>
+
+<hr />
+
+<h2 id="6-big-picture-summary">6. Big-picture summary</h2>
+
+<ul>
+  <li><strong>Docker</strong> gives you clean, isolated containers for web + DB.</li>
+  <li><strong>DDEV</strong> makes those containers easy to configure, start, stop, and share.</li>
+  <li><strong>Composer</strong> installs and manages Drupal 11 and its dependencies.</li>
+</ul>
+
+<p>Together they give you:</p>
+
+<ul>
+  <li>A local Drupal 11 site you can destroy and recreate in minutes.</li>
+  <li>A setup you can commit to Git and share with others.</li>
+  <li>Confidence that “if it works here, it will work elsewhere.”</li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#composer" class="page__taxonomy-item p-category" rel="tag">composer</a><span class="sep">, </span>
+    
+      <a href="/tags/#ddev" class="page__taxonomy-item p-category" rel="tag">ddev</a><span class="sep">, </span>
+    
+      <a href="/tags/#docker" class="page__taxonomy-item p-category" rel="tag">docker</a><span class="sep">, </span>
+    
+      <a href="/tags/#drupal11" class="page__taxonomy-item p-category" rel="tag">drupal11</a><span class="sep">, </span>
+    
+      <a href="/tags/#php" class="page__taxonomy-item p-category" rel="tag">php</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows" class="page__taxonomy-item p-category" rel="tag">windows</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-11-20T12:46:38+00:00">November 20, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Complete+Guide%3A+Drupal+11+with+Docker%2C+DDEV%2C+and+Composer+%28Windows+11%29%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F20%2Fdrupal-docker-ddev-composer.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F20%2Fdrupal-docker-ddev-composer.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2025/11/20/drupal-docker-ddev-composer.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Complete+Guide%3A+Drupal+11+with+Docker%2C+DDEV%2C+and+Composer+%28Windows+11%29%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F20%2Fdrupal-docker-ddev-composer.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/11/20/wsl2-docker-desktop-ddev-setup-fixed.html" class="pagination--pager" title="WSL2 + Docker Desktop + DDEV Setup Guide">Previous</a>
+    
+    
+      <a href="/2025/11/20/ssh-vs-gpg.html" class="pagination--pager" title="SSH Keys vs GPG Keys Explained">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

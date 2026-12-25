@@ -1,0 +1,2536 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://pspowell.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://pspowell.github.io/" rel="alternate" type="text/html" /><updated>2026-12-25T21:39:15+00:00</updated><id>https://pspowell.github.io/feed.xml</id><title type="html">Highland Services</title><subtitle>Practical guides, scripts and write-ups: Windows and PC help, coding and automation, recipes, DIY and local Champaign County topics.</subtitle><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><entry><title type="html">How Loud Is a Good Neighbor?</title><link href="https://pspowell.github.io/2026/12/24/how-loud-is-a-good-neighbor.html" rel="alternate" type="text/html" title="How Loud Is a Good Neighbor?" /><published>2026-12-24T06:15:00+00:00</published><updated>2026-12-24T06:15:00+00:00</updated><id>https://pspowell.github.io/2026/12/24/how-loud-is-a-good-neighbor</id><content type="html" xml:base="https://pspowell.github.io/2026/12/24/how-loud-is-a-good-neighbor.html"><![CDATA[<p>Step outside in the country at two in the morning and it seems silent. It isn’t. There’s a truck on US 68, a furnace fan, a dog two farms over. You’ve stopped noticing because those sounds belong there.</p>
+
+<p>A new neighbor’s sounds don’t, at least not yet. Over the years, people here have argued about wind turbines and, more recently, a data center. In Columbus, lawmakers have been arguing about racetracks. The question underneath is the same each time: how loud is too loud, and who gets to decide?</p>
+
+<p>To compare them fairly, let’s stand in one spot: outdoors, half a mile away from each.</p>
+
+<h2 id="a-one-minute-lesson-in-decibels">A one-minute lesson in decibels</h2>
+
+<p>Sound is measured in decibels. The version used here, dBA, is adjusted to match how people hear. Two rules of thumb will get you through this article:</p>
+
+<ul>
+  <li><strong>Ten decibels more sounds about twice as loud.</strong> So 50 sounds roughly twice as loud as 40.</li>
+  <li><strong>Doubling your distance takes away about 6 decibels</strong>, over flat, open ground.</li>
+</ul>
+
+<h2 id="the-view-from-half-a-mile">The view from half a mile</h2>
+
+<p><img src="/assets/noise-half-mile-comparison.png" alt="Bar chart of noise half a mile away, in dBA. Countryside at night 30 to 39. Near US 68 at night 40 to 50. Wind turbines 35 to 44. Data center cooling 40 to 50. One generator being tested 31 to 44. All generators in an outage 51 to 64. Stock car race 72 to 79." /></p>
+
+<p>Only the countryside bar was measured here. The others are estimates, worked out from published figures. Hills, trees, buildings and weather would all change them.</p>
+
+<h2 id="the-quiet-we-already-have">The quiet we already have</h2>
+
+<p>When a wind farm was proposed for the county, the developer’s sound engineer measured the night. He got 39 dBA one way and 30 another.</p>
+
+<p>Both numbers are honest. The first averages everything, including each passing car. The second captures the lull between cars. The difference matters, because the noise limit was set by adding 5 to the background. Start at 39 and the limit is 44. Start at 30 and it’s 35. That choice was argued all the way to the Ohio Supreme Court, which left the limit at 44.</p>
+
+<h2 id="the-racetrack-loudest-then-gone">The racetrack: loudest, then gone</h2>
+
+<p>Nothing else on the chart comes close to a race. Researchers at a NASCAR event measured 96.5 to 104 dBA about 150 feet from the track. Half a mile out, that works out to somewhere in the 70s, which is plenty loud on a back porch.</p>
+
+<p>But a race has a schedule. It ends, and the night comes back.</p>
+
+<p>Racetracks also raise the question of who was there first. House Bill 639, which reached Governor DeWine on December 21, would protect a track from many nuisance suits brought by people within five miles who bought or built after the track did. Supporters call that common sense: you knew about the track when you moved in. Neighbors who were there before the track could still sue, and so could anyone with a claim for physical damage or injury.</p>
+
+<p>The final bill also carries a separate section on air pollution rules that has nothing to do with racing. That’s a story of its own.</p>
+
+<h2 id="the-wind-turbine-quieter-but-it-swishes">The wind turbine: quieter, but it swishes</h2>
+
+<p>The turbines proposed here would have stood as tall as 492 feet at the blade tip. At half a mile, they’d have been about as loud as a quiet room, roughly 35 to 44 dBA. The developer gave up its state certificates in 2019, so nobody here got to find out.</p>
+
+<p>Are turbines louder than people are told? The research points both ways. One European study, as summarized by the Acoustic Ecology Institute, found some nights ran 5 to 15 decibels over the prediction. Measurements in Massachusetts came in 1 to 3 decibels <em>under</em> it.</p>
+
+<p>The number may not be the whole story, though. In a year-long field study, people described a “swish” or “swoosh,” and annoyance rose when outdoor levels were between 40 and 45 dBA. A sound that comes and goes in a rhythm is harder to tune out.</p>
+
+<h2 id="the-data-center-the-one-that-doesnt-stop">The data center: the one that doesn’t stop</h2>
+
+<p>The Urbana data center is only a proposal, and <a href="/2026/10/02/urbana-thor-data-center-timeline.html">its future is unsettled</a>: voters approved a ban on large data centers in November, and the developer’s federal lawsuit is still open. If one were built, it would make two kinds of noise.</p>
+
+<p><strong>The generators</strong> are the dramatic part. They run for tests and during power outages. A single unit being tested would be a minor sound half a mile away. All of them at once would not. If the site needed 300 megawatts of backup, that would be about 100 large generators, and together they could reach 51 to 64 dBA. That’s conversation level, outside your bedroom window, on a night when the power is already out. It would also be rare. The 300 megawatts is an assumption. It matches <a href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html">a request in an AES Ohio filing</a> that doesn’t name the customer, and I haven’t found a published generator count.</p>
+
+<p><strong>The cooling equipment</strong> is the everyday part. The developer offered limits of 65 decibels by day and 55 at night. If 55 is met at the property line, a home half a mile away might hear about 40. If the noise ran at 65, it would be closer to 50. The published offer doesn’t say where the sound would be measured or whether generators count.</p>
+
+<p>Virginia has more experience with this than anyone. Its legislative auditors found that a large majority of data centers draw no noise complaints, thanks to their location or design. They also found that some neighbors are bothered by a low, constant sound that rarely breaks a noise ordinance. Both things are true.</p>
+
+<h2 id="so-is-it-a-good-neighbor">So, is it a good neighbor?</h2>
+
+<p>It depends on which kind of loud bothers you.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Neighbor</th>
+      <th>How loud</th>
+      <th>How often</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Racetrack</td>
+      <td>Very</td>
+      <td>A few hours on race days</td>
+    </tr>
+    <tr>
+      <td>Wind turbine</td>
+      <td>Faint to moderate</td>
+      <td>Whenever the wind is up</td>
+    </tr>
+    <tr>
+      <td>Data center cooling</td>
+      <td>Faint to moderate</td>
+      <td>Always</td>
+    </tr>
+    <tr>
+      <td>Data center generators, all running</td>
+      <td>Moderate to loud</td>
+      <td>Rarely</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>It also depends on where you live. Near US 68, a 40-decibel hum could disappear into the traffic. At a farmhouse where the night sits at 30, the same hum would sound about twice as loud as the quiet it replaced.</p>
+
+<p>And it depends on you. Some people sleep beside railroad tracks. Others hear the refrigerator.</p>
+
+<h2 id="four-questions-worth-asking-about-any-noisy-neighbor">Four questions worth asking about any noisy neighbor</h2>
+
+<ol>
+  <li>How loud will it be at the nearest home, at night, with everything running?</li>
+  <li>Where is that measured, and who checks?</li>
+  <li>How often will it happen, and for how long?</li>
+  <li>What happens if the promise isn’t kept?</li>
+</ol>
+
+<p>There’s also one thing anyone can do now, whichever side they’re on: measure the quiet. Once something new is built, nobody can go back and find out what two in the morning used to sound like.</p>
+
+<hr />
+
+<h2 id="how-the-estimates-were-made">How the estimates were made</h2>
+
+<ul>
+  <li><strong>Distance:</strong> a drop of 6 dB for each doubling, over flat, open ground. Air absorption, berms and buildings would generally lower the levels.</li>
+  <li><strong>Race:</strong> 96.5–104 dBA at 150 feet, carried out to half a mile.</li>
+  <li><strong>Generators:</strong> 3-megawatt diesel units in sound enclosures, rated 72–85 dBA at 23 feet. The total assumes 100 units at full load, treated as if they stood in one place.</li>
+  <li><strong>Cooling:</strong> 55 and 65 dBA at a property line 500 feet from the equipment. This is an assumption, not a site plan.</li>
+  <li><strong>Turbines:</strong> 106 dBA of sound power, the loudest model studied, from one turbine up to several nearby.</li>
+  <li><strong>Near US 68:</strong> a typical range for homes near a busy highway, not a measurement.</li>
+</ul>
+
+<p>dBA understates low-pitched hum, so two sounds with the same number may not be equally easy to live with. This article is general information, not engineering or legal advice.</p>
+
+<h2 id="sources">Sources</h2>
+
+<p><strong>Local and Ohio</strong></p>
+
+<ul>
+  <li><a href="https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2016/2016-ohio-1513.pdf">In re Application of Champaign Wind, 2016-Ohio-1513</a>, Supreme Court of Ohio. The 44 dBA limit is at ¶ 35. The 39 and 30 dBA readings are discussed in the dissent, ¶¶ 68–70.</li>
+  <li><a href="https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2012/2012-Ohio-878.pdf">In re Application of Buckeye Wind, 2012-Ohio-878</a>, Supreme Court of Ohio. Turbine height.</li>
+  <li><a href="https://aeinews.org/aeiarchive/wind/winddocs/noise/Hessler%20OH%202012%20Buckeye-II%20NoisePart2%20%28annotated%29.pdf">Hessler Associates noise study</a>, Ohio Power Siting Board Case No. 12-0160-EL-BGN (copy with others’ annotations).</li>
+  <li><a href="https://www.urbanacitizen.com/2019/09/10/buckeye-wind-project-is-dead-for-now/">Buckeye Wind project is dead, for now</a>, Urbana Daily Citizen, Sept. 10, 2019.</li>
+  <li><a href="https://www.urbanacitizen.com/2026/02/18/data-center-plans-revealed-at-city-meeting/">Data center plans revealed at city meeting</a>, Urbana Daily Citizen, Feb. 18, 2026. The 65 and 55 dB offer.</li>
+  <li><a href="https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb639/07_EN/pdf/">House Bill 639, enrolled text</a> and <a href="https://legiscan.com/OH/bill/HB639/2025">bill history</a>.</li>
+</ul>
+
+<p><strong>Noise studies</strong></p>
+
+<ul>
+  <li><a href="https://pubmed.ncbi.nlm.nih.gov/19105144/">Noise exposure levels in stock car auto racing</a>, PubMed.</li>
+  <li><a href="https://aleainstitute.ai/papers/noise-vibration-rules-data-centers/2026-11-30/S3-sound-sources-mitigation-costs.pdf">Data Center Sound Sources, Mitigation, and Costs</a>, ALEA Institute, 2026. Generator ratings.</li>
+  <li><a href="https://jlarc.virginia.gov/landing-2024-data-centers-in-virginia.asp">Data Centers in Virginia</a>, Joint Legislative Audit and Review Commission, 2024.</li>
+  <li><a href="https://www.researchgate.net/publication/353977511_Amplitude_modulated_wind_farm_noise_relationship_with_annoyance_A_year-long_field_study">Amplitude modulated wind farm noise: a year-long field study</a>.</li>
+  <li><a href="https://aeinews.org/aeiarchive/docs/AEI%20Wind%20Turbine%20Noise%20FactSheet.pdf">Wind Turbine Noise Fact Sheet</a>, Acoustic Ecology Institute. Summarizes the van den Berg study.</li>
+  <li><a href="https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B521F06C9-10EF-4445-B04B-D5063328D47C%7D">Regulating and predicting wind turbine sound in the U.S.</a>, K. Kaliski. Reports the Massachusetts results.</li>
+</ul>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Local Interest" /><category term="urbana" /><category term="champaign-county" /><category term="noise" /><category term="data-centers" /><category term="wind-turbines" /><category term="racetracks" /><summary type="html"><![CDATA[Data centers, wind turbines, racetracks and a quiet night in Champaign County.]]></summary></entry><entry><title type="html">How Much Power Would the Urbana Data Center Use?</title><link href="https://pspowell.github.io/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="alternate" type="text/html" title="How Much Power Would the Urbana Data Center Use?" /><published>2026-12-23T20:00:00+00:00</published><updated>2026-12-23T20:00:00+00:00</updated><id>https://pspowell.github.io/2026/12/23/how-much-power-would-the-urbana-data-center-use</id><content type="html" xml:base="https://pspowell.github.io/2026/12/23/how-much-power-would-the-urbana-data-center-use.html"><![CDATA[<p>In July 2025, AES Ohio told the regional grid operator that a customer had <a href="https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2025/20250708/20250708-item-05---dayton-supplemental-projects.pdf#page=6">requested service near its Urbana Substation</a>: 150 megawatts by October 2026, rising to 300 megawatts by June 2030.</p>
+
+<p>The filing does not name the customer or say what the power is for, so I can’t say it is the Thor Equities data center. If it is, the finished site could use about <strong>2.1 billion kilowatt-hours a year</strong>. That is roughly as much electricity as 200,000 typical Ohio homes use.</p>
+
+<p><em>Updated the evening of December 23, 2026. The first version of this post, published that afternoon, estimated 84 megawatts by comparing building sizes. I have since found the AES Ohio filing, which shows a much larger request. The original estimate is still below as a cross-check. On December 25, I added a comparison with Columbus and Franklin County.</em></p>
+
+<h2 id="two-terms-to-know">Two Terms to Know</h2>
+
+<ul>
+  <li><strong>Megawatt (MW):</strong> how much power a place can draw at one moment. Think of the speedometer in your car.</li>
+  <li><strong>Kilowatt-hour (kWh):</strong> how much electricity gets used over time. Think of the odometer. This is what your electric bill counts.</li>
+</ul>
+
+<p>One megawatt is 1,000 kilowatts. A year has 8,760 hours. So one megawatt running nonstop for a year uses 8.76 million kWh.</p>
+
+<h2 id="what-the-aes-ohio-filing-says">What the AES Ohio Filing Says</h2>
+
+<p>PJM Interconnection runs the power grid for 13 states, including Ohio, and the District of Columbia. Utilities bring it requests that may need new transmission equipment. AES Ohio presented this one on July 8, 2025, as need number Dayton-2025-006.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Requested in-service date</th>
+      <th>Total requested new load</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>October 2026</td>
+      <td>150 MW</td>
+    </tr>
+    <tr>
+      <td>June 2030</td>
+      <td>300 MW</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The slide says AES Ohio “has a customer request for service in the vicinity of its Urbana Substation in Urbana, OH.” A star on its map sits beside that substation.</p>
+
+<p>I read 300 MW as the full total, not 300 on top of 150, because the column is headed “Total Requested New Load.” The slide does not spell that out.</p>
+
+<p>For comparison, the <a href="https://www.wyso.org/government-politics-news/2026-11-04/across-southwest-ohio-voters-pushed-back-against-data-centers-and-politicians-who-support-them">charter amendment</a> Urbana voters approved in November bans data centers above 7.5 MW. A 300 MW request is 40 times that limit.</p>
+
+<h2 id="turning-megawatts-into-a-year-of-electricity">Turning Megawatts Into a Year of Electricity</h2>
+
+<p>No data center runs at its full limit every hour, so here are three cases. All figures are millions of kWh per year.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Load</th>
+      <th>Half of capacity</th>
+      <th>80% of capacity</th>
+      <th>Nonstop at 100%</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>150 MW</td>
+      <td>657</td>
+      <td>1,051</td>
+      <td>1,314</td>
+    </tr>
+    <tr>
+      <td><strong>300 MW</strong></td>
+      <td><strong>1,314</strong></td>
+      <td><strong>2,102</strong></td>
+      <td><strong>2,628</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li><strong>80%</strong> is AES Ohio’s own planning figure. It told PJM in September 2026 that it plans for data centers at <a href="https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5j---dayton_aes.pdf">about an 80% load factor</a>. (pp. 3, 6)</li>
+  <li><strong>Half</strong> comes from a 2026 <a href="https://escholarship.org/uc/item/33m6w3x0">Lawrence Berkeley National Laboratory report</a>, which assumes data centers use about 50% of their grid connection on average. The authors say this is not well documented. (p. 10)</li>
+  <li><strong>100%</strong> is a ceiling, not a prediction.</li>
+</ul>
+
+<p>Here is the math for 300 MW at 80%: 300 × 1,000 × 8,760 × 0.8 = 2,102,400,000 kWh.</p>
+
+<h2 id="what-that-looks-like-in-homes">What That Looks Like in Homes</h2>
+
+<p>The Ohio Consumers’ Counsel says a typical Ohio household uses <a href="https://occ.ohio.gov/factsheet/watts-driving-your-electric-bill">750 to 1,000 kWh a month</a>. The middle of that range is 10,500 kWh a year.</p>
+
+<ul>
+  <li>150 MW at 80% = about <strong>100,000 homes</strong></li>
+  <li>300 MW at 80% = about <strong>200,000 homes</strong></li>
+</ul>
+
+<h2 id="compared-with-columbus-and-franklin-county">Compared With Columbus and Franklin County</h2>
+
+<p>Homes are only part of the picture. Here is the same request next to all the electricity used by homes, businesses and industry in Columbus, and in Franklin County as a whole.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Place</th>
+      <th>Electricity used in a year</th>
+      <th>150 MW at 80% would equal</th>
+      <th>300 MW at 80% would equal</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>City of Columbus (2023)</td>
+      <td>about 8.4 billion kWh</td>
+      <td>about 13%</td>
+      <td><strong>about 25%</strong></td>
+    </tr>
+    <tr>
+      <td>Franklin County (2015)</td>
+      <td>about 15.2 billion kWh</td>
+      <td>about 7%</td>
+      <td><strong>about 14%</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Put another way, at 300 MW this one customer near Urbana could use about <strong>a quarter as much electricity as the entire city of Columbus</strong>, or about one-seventh as much as all of Franklin County.</p>
+
+<p>Where the numbers come from:</p>
+
+<ul>
+  <li><strong>Columbus:</strong> The city’s <a href="https://columbus.gov/files/sharedassets/city/v/1/sustainable/columbus-2023-ghg-inventory-report.pdf">2023 greenhouse gas inventory</a> lists electricity use for the whole community, split between AEP and the city’s own utility. It does not print a total, so I added its five lines for homes, businesses and industry. They come to 8,352,688,493 kWh. (p. 30)</li>
+  <li><strong>Franklin County:</strong> A <a href="https://www.morpc.org/wp-content/uploads/2023/03/2018-Franklin-County-Energy-Study.pdf">2018 county energy study</a> puts 2015 electricity use at 52 trillion Btu, a measure of energy. At 3,412 Btu per kWh, that is about 15.2 billion kWh. (p. 28)</li>
+</ul>
+
+<p>Two cautions. The two figures are eight years apart, and the county figure includes Columbus, so don’t add them together. The county figure is also the newest I could find. Use there has probably changed since 2015, so treat that percentage as a rough guide.</p>
+
+<h2 id="a-cross-check-from-new-albany">A Cross-Check From New Albany</h2>
+
+<p>Before I found the filing, I estimated the power from building size.</p>
+
+<p>CyrusOne, the company <a href="https://www.wyso.org/news/2026-03-04/urbana-passes-moratorium-on-new-data-centers-leaving-1b-proposal-in-limbo">attached to the Urbana project</a>, is also building a data center in New Albany. State permits list it as <a href="https://finance.yahoo.com/news/permits-offer-details-groundbreaking-150-150000856.html">274,518 square feet</a>. In September 2025, a CyrusOne presenter reportedly said it would have about 36 megawatts for the computers and <a href="https://citizenportal.ai/articles/7969741/ohio/school-districts/johnstown-monroe-local/cyrus-1-announces-co1-columbus-1-data-center-in-new-albany-cites-36-mw-of-it-capacity-and-local-investment">nearly 50 megawatts in total</a>.</p>
+
+<ul>
+  <li>50 MW ÷ 274,518 square feet = about 182 watts per square foot</li>
+  <li>182 watts × Urbana’s original <a href="https://www.wyso.org/news/2026-03-04/urbana-passes-moratorium-on-new-data-centers-leaving-1b-proposal-in-limbo">460,000 square feet</a> = <strong>about 84 MW</strong></li>
+</ul>
+
+<p>That is well below the AES Ohio request. But the settlement Thor withdrew in November would have allowed <a href="/2026/10/31/thor-settlement-holes.html">up to 2 million square feet</a>. At the same power per square foot, that much space would need about 364 MW. The 300 MW request falls between the two.</p>
+
+<p>Two outside listings are also lower: a <a href="https://ryangrissinger.com/issues/data-centers/OH-DC-0165">Central Ohio tracker</a> shows 50 MW and marks it as a low-confidence estimate, and <a href="https://datacenterplanet.com/listings/urbana-technology-hub">Data Center Planet</a> shows 100 MW with no source that I could find.</p>
+
+<h2 id="what-we-still-dont-know">What We Still Don’t Know</h2>
+
+<ul>
+  <li><strong>Who asked.</strong> The filing says only “a customer.” The location and timing may fit the Thor project, but nothing I have seen confirms it.</li>
+  <li><strong>Whether the request is still active.</strong> The filing is from July 2025. Since then Urbana has restricted data centers, and a judge upheld the city’s rejection of Thor’s application. See the <a href="/2026/10/02/urbana-thor-data-center-timeline.html">full timeline</a>.</li>
+  <li><strong>How much would really be used.</strong> A request is what a customer asks for. Actual use could be lower.</li>
+  <li><strong>How solid the New Albany figure is.</strong> It comes from a website’s summary of a presentation, not a CyrusOne document.</li>
+</ul>
+
+<h2 id="how-to-find-out-more">How to Find Out More</h2>
+
+<p>Anyone can file a public records request with the City of Urbana for its correspondence with AES Ohio, Thor and CyrusOne about the site’s power needs. Asking about need number Dayton-2025-006 by name would help.</p>
+
+<h2 id="sources">Sources</h2>
+
+<ul>
+  <li>AES Ohio, “Dayton Supplemental Projects,” presented to PJM’s Transmission Expansion Advisory Committee (July 8, 2025), slide 6 — <a href="https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2025/20250708/20250708-item-05---dayton-supplemental-projects.pdf">https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2025/20250708/20250708-item-05---dayton-supplemental-projects.pdf</a></li>
+  <li>AES Ohio, “2027 PJM Large Load Adjustment Request” (Sept. 21, 2026), pages 3 and 6 — <a href="https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5j---dayton_aes.pdf">https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5j---dayton_aes.pdf</a></li>
+  <li>WYSO, “Urbana passes moratorium on new data centers, leaving $1B proposal in limbo” (March 4, 2026) — <a href="https://www.wyso.org/news/2026-03-04/urbana-passes-moratorium-on-new-data-centers-leaving-1b-proposal-in-limbo">https://www.wyso.org/news/2026-03-04/urbana-passes-moratorium-on-new-data-centers-leaving-1b-proposal-in-limbo</a></li>
+  <li>WYSO, “Across Southwest Ohio, voters pushed back against data centers” (Nov. 4, 2026) — <a href="https://www.wyso.org/government-politics-news/2026-11-04/across-southwest-ohio-voters-pushed-back-against-data-centers-and-politicians-who-support-them">https://www.wyso.org/government-politics-news/2026-11-04/across-southwest-ohio-voters-pushed-back-against-data-centers-and-politicians-who-support-them</a></li>
+  <li>WCMH via Yahoo Finance, permits for the New Albany data center (Sept. 2025) — <a href="https://finance.yahoo.com/news/permits-offer-details-groundbreaking-150-150000856.html">https://finance.yahoo.com/news/permits-offer-details-groundbreaking-150-150000856.html</a></li>
+  <li>Citizen Portal, summary of the CyrusOne presentation (Sept. 18, 2025) — <a href="https://citizenportal.ai/articles/7969741/ohio/school-districts/johnstown-monroe-local/cyrus-1-announces-co1-columbus-1-data-center-in-new-albany-cites-36-mw-of-it-capacity-and-local-investment">https://citizenportal.ai/articles/7969741/ohio/school-districts/johnstown-monroe-local/cyrus-1-announces-co1-columbus-1-data-center-in-new-albany-cites-36-mw-of-it-capacity-and-local-investment</a></li>
+  <li>Data Centers in Central Ohio tracker, run by a Delaware County commissioner candidate’s campaign — <a href="https://ryangrissinger.com/issues/data-centers/tracker">https://ryangrissinger.com/issues/data-centers/tracker</a></li>
+  <li>Lawrence Berkeley National Laboratory, “United States Data Center Energy Usage Report: 2025 Update” (June 2026) — <a href="https://escholarship.org/uc/item/33m6w3x0">https://escholarship.org/uc/item/33m6w3x0</a></li>
+  <li>City of Columbus, “2023 City of Columbus Greenhouse Gas Inventory,” Appendix A, page 30 — <a href="https://columbus.gov/files/sharedassets/city/v/1/sustainable/columbus-2023-ghg-inventory-report.pdf">https://columbus.gov/files/sharedassets/city/v/1/sustainable/columbus-2023-ghg-inventory-report.pdf</a></li>
+  <li>Mid-Ohio Regional Planning Commission, “2018 Franklin County Energy Study,” Table 5, page 28 — <a href="https://www.morpc.org/wp-content/uploads/2023/03/2018-Franklin-County-Energy-Study.pdf">https://www.morpc.org/wp-content/uploads/2023/03/2018-Franklin-County-Energy-Study.pdf</a></li>
+  <li>Office of the Ohio Consumers’ Counsel, “Watts Driving Your Electric Bill” — <a href="https://occ.ohio.gov/factsheet/watts-driving-your-electric-bill">https://occ.ohio.gov/factsheet/watts-driving-your-electric-bill</a></li>
+</ul>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Local Interest" /><category term="urbana" /><category term="champaign-county" /><category term="data-centers" /><category term="thor-equities" /><category term="cyrusone" /><category term="aes-ohio" /><category term="electricity" /><category term="new-albany" /><summary type="html"><![CDATA[AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with every step shown.]]></summary></entry><entry><title type="html">All the World’s a Stage, in Modern Prose</title><link href="https://pspowell.github.io/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="alternate" type="text/html" title="All the World’s a Stage, in Modern Prose" /><published>2026-12-23T14:20:00+00:00</published><updated>2026-12-23T14:20:00+00:00</updated><id>https://pspowell.github.io/2026/12/23/all-the-worlds-a-stage-in-modern-prose</id><content type="html" xml:base="https://pspowell.github.io/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html"><![CDATA[<p>When I was a child, my mother would witness some craziness in the world, shake her head, look at me and say, “All the world’s a stage, we are but merely players…”</p>
+
+<p>The line is Shakespeare’s, near enough. It opens a speech in <em>As You Like It</em> (Act 2, Scene 7), written around 1599, that takes a person from the cradle to the grave in 28 lines. Most of us know how it starts; fewer remember where it goes.</p>
+
+<p>The speaker is Jaques, a nobleman living in exile in the Forest of Arden, known for his melancholy. He watches life more than he joins it, and it shows. His portraits are funny, sharp and not very kind.</p>
+
+<p>Here is the speech as Shakespeare wrote it, then the same journey in the plain prose of our own day.</p>
+
+<h2 id="the-original-speech">The original speech</h2>
+
+<blockquote>
+  <p>All the world’s a stage,<br />
+And all the men and women merely players;<br />
+They have their exits and their entrances,<br />
+And one man in his time plays many parts,<br />
+His acts being seven ages. At first, the infant,<br />
+Mewling and puking in the nurse’s arms.<br />
+Then the whining schoolboy, with his satchel<br />
+And shining morning face, creeping like snail<br />
+Unwillingly to school. And then the lover,<br />
+Sighing like furnace, with a woeful ballad<br />
+Made to his mistress’ eyebrow. Then a soldier,<br />
+Full of strange oaths and bearded like the pard,<br />
+Jealous in honour, sudden and quick in quarrel,<br />
+Seeking the bubble reputation<br />
+Even in the cannon’s mouth. And then the justice,<br />
+In fair round belly with good capon lined,<br />
+With eyes severe and beard of formal cut,<br />
+Full of wise saws and modern instances;<br />
+And so he plays his part. The sixth age shifts<br />
+Into the lean and slippered pantaloon,<br />
+With spectacles on nose and pouch on side;<br />
+His youthful hose, well saved, a world too wide<br />
+For his shrunk shank, and his big manly voice,<br />
+Turning again toward childish treble, pipes<br />
+And whistles in his sound. Last scene of all,<br />
+That ends this strange eventful history,<br />
+Is second childishness and mere oblivion,<br />
+Sans teeth, sans eyes, sans taste, sans everything.</p>
+</blockquote>
+
+<h2 id="the-speech-in-modern-prose">The speech in modern prose</h2>
+
+<p>The whole world is a theater, and every one of us is only an actor in it. We come on, we go off, and in between each of us plays a good many roles. The play has seven acts.</p>
+
+<h3 id="1-the-infant">1. The infant</h3>
+
+<p>First comes the baby, crying and spitting up in the arms of whoever is looking after him.</p>
+
+<h3 id="2-the-schoolboy">2. The schoolboy</h3>
+
+<p>Next is the schoolboy, bag on his shoulder and face scrubbed bright for the morning. He complains the whole way and drags himself to school at a snail’s pace, because he would rather be anywhere else.</p>
+
+<h3 id="3-the-lover">3. The lover</h3>
+
+<p>Then he falls in love. He heaves sighs like a blast furnace and writes a heartbroken song about, of all things, his girlfriend’s eyebrow.</p>
+
+<h3 id="4-the-soldier">4. The soldier</h3>
+
+<p>Now he is a soldier, swearing oaths picked up in far-off places, bearded and fierce as a leopard. He guards his honor closely and is quick to pick a fight. He will stare straight into a cannon to win a reputation, though reputation is a bubble that can pop at any moment.</p>
+
+<h3 id="5-the-judge">5. The judge</h3>
+
+<p>In middle age he becomes the judge, with a comfortable round belly built on good dinners. His gaze is stern and his beard is neatly trimmed. He has a wise saying for every occasion and a stock example to back it up, and he plays the role just as expected.</p>
+
+<h3 id="6-the-old-man">6. The old man</h3>
+
+<p>The sixth act finds him thin and in his slippers, glasses on his nose and a purse at his side. He has carefully saved the clothes of his youth, but they hang loose on his shrunken legs. The deep voice of his prime has climbed back toward a child’s, and it pipes and whistles when he talks.</p>
+
+<h3 id="7-the-final-scene">7. The final scene</h3>
+
+<p>The last scene closes this strange and eventful story. He is a child a second time, and everything slips from memory. He has no teeth, no sight, no taste, nothing at all.</p>
+
+<h2 id="shakespeares-quiet-reply">Shakespeare’s quiet reply</h2>
+
+<p>Jaques gets the last word in the speech, but not in the scene. As he finishes, young Orlando comes in carrying Adam, his old servant, who is weak with hunger. Adam had given Orlando his life savings and followed him into exile out of loyalty.</p>
+
+<p>By Jaques’s reckoning, Adam should be nearly “sans everything.” Yet he arrives with his loyalty intact, borne in by someone who cares for him, and he is welcomed to the table.</p>
+
+<p>Shakespeare never says that Jaques is wrong. He simply lets us see what the speech left out.</p>
+
+<h2 id="the-parts-we-play">The parts we play</h2>
+
+<p>I believe in Providence. It is my only explanation for why my mother’s words came to mind recently, as I was reading a thread from a friend.</p>
+
+<p>The subject was the Texas Tech quarterback, <a href="https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question">ruled ineligible</a> just days before the College Football Playoff. The commentary ran to backroom deals, betting and politics, and from there to the general state of man. Two days after that ruling, <a href="https://www.kcbd.com/2026/12/17/thomas-castellanos-challenges-ncaa-eligibility-rule-court/">another judge cleared him to play</a>. His team then <a href="https://collegefootballplayoff.com/sports/2026/12/20/R1-ttu-at-mia">lost by two points in double overtime</a>. They have their exits and their entrances, indeed.</p>
+
+<p>It was just the sort of craziness that would have had my mother shaking her head. “All the world’s a stage, we are but merely players…”</p>
+
+<p>We don’t build the stage, and we don’t write the other players’ lines. The only choice we have is the parts that we play.</p>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Life &amp; Leisure" /><category term="shakespeare" /><category term="as-you-like-it" /><category term="seven-ages-of-man" /><category term="literature" /><category term="providence" /><category term="reflections" /><summary type="html"><![CDATA[My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back to me.]]></summary></entry><entry><title type="html">Run a Jekyll Site on Your Web Host, Without GitHub</title><link href="https://pspowell.github.io/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="alternate" type="text/html" title="Run a Jekyll Site on Your Web Host, Without GitHub" /><published>2026-12-22T19:30:00+00:00</published><updated>2026-12-22T19:30:00+00:00</updated><id>https://pspowell.github.io/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github</id><content type="html" xml:base="https://pspowell.github.io/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html"><![CDATA[<p>Most Jekyll guides send your site through GitHub. You don’t have to. If your web host uses cPanel and offers SSH or Terminal, the hosting account can hold the site’s files and history, build the pages and publish them, all by itself.</p>
+
+<p>This guide has one setup script and two ways to work afterward: entirely in your browser, or with a copy on your PC.</p>
+
+<h2 id="two-options">Two Options</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>Option A: Server only</th>
+      <th>Option B: With a PC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>What you install</td>
+      <td>Nothing</td>
+      <td>WSL and Jekyll on the PC</td>
+    </tr>
+    <tr>
+      <td>Where you edit</td>
+      <td>cPanel’s File Manager</td>
+      <td>Your PC</td>
+    </tr>
+    <tr>
+      <td>How you check a change first</td>
+      <td>A private, password-protected preview page</td>
+      <td><code class="language-plaintext highlighter-rouge">jserve</code>, on your own PC</td>
+    </tr>
+    <tr>
+      <td>How you publish</td>
+      <td><code class="language-plaintext highlighter-rouge">site publish</code></td>
+      <td><code class="language-plaintext highlighter-rouge">jpub</code></td>
+    </tr>
+    <tr>
+      <td>Best for</td>
+      <td>Simple sites, and owners who just want a browser</td>
+      <td>Frequent or larger changes</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The setup script is the same for both. It asks which one you want.</p>
+
+<h2 id="what-you-need-first">What You Need First</h2>
+
+<ol>
+  <li><strong>A cPanel hosting account</strong> with the domain pointed at it.</li>
+  <li><strong>A way to type commands on the server.</strong> In cPanel, look under <strong>Advanced</strong> for <strong>Terminal</strong>. If it isn’t there, ask your host to turn on Terminal and SSH.</li>
+  <li><strong>Anything worth keeping from the old site.</strong> The script can save a copy of the old files, but not a WordPress database. Export that in cPanel first if you want it.</li>
+</ol>
+
+<h2 id="set-it-up">Set It Up</h2>
+
+<p>Open <strong>Terminal</strong> in cPanel and paste these lines:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+curl <span class="nt">-fsSL</span> https://www.highserv.com/assets/scripts/setup-jekyll-cpanel.sh <span class="nt">-o</span> ~/setup-jekyll-cpanel.sh
+bash ~/setup-jekyll-cpanel.sh
+</code></pre></div></div>
+
+<p>It asks about:</p>
+
+<ol>
+  <li>the domain</li>
+  <li>the site’s title</li>
+  <li>whether the main address has <code class="language-plaintext highlighter-rouge">www</code></li>
+  <li>where you’ll edit: on the server or on a PC</li>
+  <li>whether to go live when it’s finished, or stop at a dry run</li>
+  <li>what to do with any files already in the web folder: save a copy, delete them, or stop</li>
+</ol>
+
+<p>If you’ll edit on the server, it also asks you to choose a password for the private preview page.</p>
+
+<p>You then see a summary, and nothing changes until you type <code class="language-plaintext highlighter-rouge">yes</code>. After that it runs on its own. <strong>On an older server it can take 10 minutes or more</strong>, because some parts have to be built there. You can close the window and check on it later:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bash ~/.jekyll-setup/setup.sh <span class="nt">--status</span>
+</code></pre></div></div>
+
+<p>It finishes with a short report. <code class="language-plaintext highlighter-rouge">PASS</code> means that part was tested and works. <code class="language-plaintext highlighter-rouge">CHECK</code> means something needs a look, and says what to do.</p>
+
+<p class="notice--info"><strong>If it stops partway,</strong> it says which step failed. Fix the problem and run it again. Finished steps are skipped.</p>
+
+<h2 id="option-a-server-only">Option A: Server Only</h2>
+
+<p>Your site’s files are in <code class="language-plaintext highlighter-rouge">sites/</code>, in a folder named after the domain. For example.com, that’s <code class="language-plaintext highlighter-rouge">sites/example</code>.</p>
+
+<ol>
+  <li><strong>Edit</strong> a file in cPanel’s <strong>File Manager</strong>. The home page is <code class="language-plaintext highlighter-rouge">index.md</code>.</li>
+  <li>
+    <p><strong>Preview</strong> it. In Terminal, run:</p>
+
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>site preview
+</code></pre></div>    </div>
+
+    <p>Then open <code class="language-plaintext highlighter-rouge">https://YOUR-DOMAIN/preview/</code> and sign in with the user name <code class="language-plaintext highlighter-rouge">preview</code> and the password you chose.</p>
+  </li>
+  <li>
+    <p><strong>Publish</strong> it when you’re happy:</p>
+
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>site publish <span class="s2">"Changed the opening hours"</span>
+</code></pre></div>    </div>
+  </li>
+</ol>
+
+<h2 id="option-b-with-a-pc">Option B: With a PC</h2>
+
+<p>You need Jekyll on the PC (<a href="/2026/11/14/installing-jekyll-on-wsl.html">Installing Jekyll on WSL</a>), your <a href="/2026/11/14/installing-jekyll-on-wsl.html#authorize-your-ssh-key-in-cpanel">SSH key authorized in cPanel</a>, and an <a href="/2026/11/14/installing-jekyll-on-wsl.html#add-a-nickname-and-a-deploy-file">SSH nickname</a> for the server.</p>
+
+<p>Copy the site to your PC once. The setup report shows these lines with your site’s name filled in; <code class="language-plaintext highlighter-rouge">SITE</code> is your SSH nickname:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+git clone SITE:repos/example.git ~/dev/example <span class="o">&amp;&amp;</span> <span class="nb">cd</span> ~/dev/example
+bundle config <span class="nb">set</span> <span class="nt">--local</span> path vendor/bundle <span class="o">&amp;&amp;</span> bundle <span class="nb">install</span>
+</code></pre></div></div>
+
+<p>After that:</p>
+
+<ol>
+  <li><strong>Get the latest version:</strong> <code class="language-plaintext highlighter-rouge">jpull</code></li>
+  <li><strong>Edit</strong> the files on your PC.</li>
+  <li><strong>Preview:</strong> <code class="language-plaintext highlighter-rouge">jserve</code></li>
+  <li><strong>Publish:</strong> <code class="language-plaintext highlighter-rouge">jpub "Changed the opening hours"</code></li>
+</ol>
+
+<p>You’ll see lines starting with <code class="language-plaintext highlighter-rouge">remote:</code> as the server builds the site. The last one says it’s published.</p>
+
+<h2 id="everyday-commands-on-the-server">Everyday Commands on the Server</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Command</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site preview</code></td>
+      <td>Shows your changes on the private preview page (Option A)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site publish "note"</code></td>
+      <td>Saves and publishes your changes (Option A)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site backup</code></td>
+      <td>Saves the site’s full history to one file</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site https</code></td>
+      <td>Sends visitors to the secure address, once the certificate works</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site live</code></td>
+      <td>Starts publishing for real, if you stopped at a dry run</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>If a page has a mistake that stops the build, the live site stays as it was. Fix the page and publish again.</p>
+
+<h2 id="back-it-up">Back It Up</h2>
+
+<p>Without GitHub, the server may hold the only copy of your site. Run this after any change you’d hate to lose:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>site backup
+</code></pre></div></div>
+
+<p>It saves one file in <code class="language-plaintext highlighter-rouge">site-backups</code> and tests that it can be restored. <strong>Download that file</strong> with File Manager, so there’s a copy somewhere else.</p>
+
+<p>To restore it, run the setup script on the new account, upload the backup file, and then run this with your own file and site names:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+git clone <span class="nt">-b</span> main ~/example-2026-12-22.bundle ~/restored
+git <span class="nt">-C</span> ~/restored push <span class="nt">--force</span> ~/repos/example.git main
+</code></pre></div></div>
+
+<p>If you use Option A, bring your editing folder up to date as well. This discards any unpublished edits in it:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git <span class="nt">-C</span> ~/sites/example fetch <span class="o">&amp;&amp;</span> git <span class="nt">-C</span> ~/sites/example reset <span class="nt">--hard</span> origin/main
+</code></pre></div></div>
+
+<h2 id="remove-it-or-start-over">Remove It or Start Over</h2>
+
+<p>This script undoes the setup and takes the account back to where it started. Run it in cPanel’s Terminal or over SSH:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+curl <span class="nt">-fsSL</span> https://www.highserv.com/assets/scripts/remove-jekyll-cpanel.sh <span class="nt">-o</span> ~/remove-jekyll-cpanel.sh
+bash ~/remove-jekyll-cpanel.sh
+</code></pre></div></div>
+
+<p>It lists everything it’s about to delete, and does nothing unless you type <code class="language-plaintext highlighter-rouge">DELETE</code> in capitals.</p>
+
+<p class="notice--warning"><strong>This can’t be undone.</strong> It deletes the live website, the Git repo with the site’s whole history, your editing folder, Jekyll and all the gems. If you might want the site back, run <code class="language-plaintext highlighter-rouge">site backup</code> and download the file first.</p>
+
+<p>It leaves these alone: your SSH keys, <code class="language-plaintext highlighter-rouge">.well-known</code>, <code class="language-plaintext highlighter-rouge">cgi-bin</code>, folders that belong to your other domains, and anything in <code class="language-plaintext highlighter-rouge">site-backups</code>.</p>
+
+<p>To start over, run the <a href="#set-it-up">setup script</a> again. If you use Option B, rename or delete the old copy on your PC first, because it won’t match the new repo.</p>
+
+<h2 id="what-the-script-sets-up">What the Script Sets Up</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Where</th>
+      <th>What</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/.jekyll-env</code></td>
+      <td>Settings that select Ruby 3 and a private gem folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/.gems33</code> (or similar)</td>
+      <td>Jekyll, the theme and everything they need</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/repos/</code></td>
+      <td>The private Git repo, outside the web folder, with the script that builds and publishes</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/sites/</code></td>
+      <td>Your editing folder (Option A)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/bin/site</code></td>
+      <td>The everyday commands</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/.jekyll-setup/</code></td>
+      <td>Your answers and the setup log</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Three things are never touched when it publishes: <code class="language-plaintext highlighter-rouge">.well-known</code>, which your security certificate uses, <code class="language-plaintext highlighter-rouge">cgi-bin</code>, and folders inside the web folder that belong to your other domains.</p>
+
+<h2 id="snags-on-older-servers">Snags on Older Servers</h2>
+
+<p>I worked this out step by step on a server running 2014-era system software (glibc 2.17 and gcc 4.8). If you’d rather install by hand, or something goes wrong, this is what I ran into. The script handles all of it.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Snag</th>
+      <th>Why</th>
+      <th>Fix</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">ruby -v</code> says 2.0</td>
+      <td>The server’s default Ruby is very old</td>
+      <td>Use the newer one, often in <code class="language-plaintext highlighter-rouge">/opt/alt/ruby33/bin</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">bundle: command not found</code></td>
+      <td>This Ruby doesn’t include Bundler</td>
+      <td>The server doesn’t need it; only the PC does</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">cannot load such file -- bigdecimal</code></td>
+      <td>The host’s Ruby leaves it out</td>
+      <td>Install it. Version 4.1.4 wouldn’t compile; 3.1.9 did</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">eventmachine</code> won’t compile</td>
+      <td>The old compiler uses 1998 C++ rules</td>
+      <td>Tell it to use the 2011 rules</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">GLIBC_2.18 not found</code> from <code class="language-plaintext highlighter-rouge">sass-embedded</code></td>
+      <td>Jekyll’s newer style compiler needs a newer system</td>
+      <td>Use <code class="language-plaintext highlighter-rouge">jekyll-sass-converter</code> 2.2.0, which uses <code class="language-plaintext highlighter-rouge">sassc</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">GLIBC_2.27 not found</code> from <code class="language-plaintext highlighter-rouge">ffi</code></td>
+      <td>The ready-made copy is for newer systems</td>
+      <td>Build it on the server</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Could not open library libsass.so</code></td>
+      <td>It was filed where <code class="language-plaintext highlighter-rouge">sassc</code> doesn’t look</td>
+      <td>Link it into place</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>These are the commands that worked, in order:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+<span class="nb">cat</span> <span class="o">&gt;</span> ~/.jekyll-env <span class="o">&lt;&lt;</span><span class="sh">'</span><span class="no">END</span><span class="sh">'
+export GEM_HOME="</span><span class="nv">$HOME</span><span class="sh">/.gems33"
+export PATH="</span><span class="nv">$GEM_HOME</span><span class="sh">/bin:/opt/alt/ruby33/bin:</span><span class="nv">$HOME</span><span class="sh">/bin:</span><span class="nv">$PATH</span><span class="sh">"
+export LANG=en_US.UTF-8
+</span><span class="no">END
+</span><span class="nb">.</span> ~/.jekyll-env
+gem <span class="nb">install </span>bigdecimal <span class="nt">-v</span> 3.1.9 <span class="nt">--no-document</span>
+gem <span class="nb">install </span>ffi <span class="nt">-v</span> 1.17.4 <span class="nt">--platform</span> ruby <span class="nt">--no-document</span>
+gem <span class="nb">install </span>eventmachine <span class="nt">-v</span> 1.2.7 <span class="nt">--no-document</span> <span class="nt">--</span> <span class="nt">--with-cxxflags</span><span class="o">=</span><span class="s2">"-O2 -std=gnu++11 -fpermissive"</span>
+gem <span class="nb">install </span>sassc <span class="nt">-v</span> 2.4.0 <span class="nt">--no-document</span> <span class="nt">--minimal-deps</span>
+gem <span class="nb">install </span>jekyll-sass-converter <span class="nt">-v</span> 2.2.0 <span class="nt">--no-document</span> <span class="nt">--minimal-deps</span>
+<span class="nb">ln</span> <span class="nt">-s</span> <span class="s2">"</span><span class="si">$(</span>find <span class="s2">"</span><span class="nv">$GEM_HOME</span><span class="s2">/extensions"</span> <span class="nt">-name</span> libsass.so | <span class="nb">head</span> <span class="nt">-1</span><span class="si">)</span><span class="s2">"</span> <span class="s2">"</span><span class="nv">$GEM_HOME</span><span class="s2">/gems/sassc-2.4.0/lib/sassc/libsass.so"</span>
+gem <span class="nb">install </span>jekyll <span class="nt">-v</span> 4.4.1 <span class="nt">--no-document</span> <span class="nt">--minimal-deps</span>
+gem <span class="nb">install </span>minimal-mistakes-jekyll <span class="nt">-v</span> 4.28.1 <span class="nt">--no-document</span> <span class="nt">--minimal-deps</span>
+jekyll <span class="nt">-v</span>
+</code></pre></div></div>
+
+<p>Load the settings with <code class="language-plaintext highlighter-rouge">. ~/.jekyll-env</code> whenever you run <code class="language-plaintext highlighter-rouge">gem</code> or <code class="language-plaintext highlighter-rouge">jekyll</code> yourself. Otherwise you’ll get the old Ruby and the wrong gem folder.</p>
+
+<p class="notice--info"><strong>Ask your host about a newer server.</strong> The older style compiler still handles the Minimal Mistakes theme, but it no longer gets new features. On a newer server, the script skips these workarounds.</p>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Coding &amp; Automation" /><category term="jekyll" /><category term="minimal-mistakes" /><category term="cpanel" /><category term="git" /><category term="ssh" /><category term="ruby" /><category term="automation" /><summary type="html"><![CDATA[One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on your PC. No GitHub account needed.]]></summary></entry><entry><title type="html">Launching a Website on Your Own Host: Two Ways to Do It</title><link href="https://pspowell.github.io/2026/12/22/launching-a-client-website-in-20-steps.html" rel="alternate" type="text/html" title="Launching a Website on Your Own Host: Two Ways to Do It" /><published>2026-12-22T17:30:00+00:00</published><updated>2026-12-22T00:00:00+00:00</updated><id>https://pspowell.github.io/2026/12/22/launching-a-client-website-in-20-steps</id><content type="html" xml:base="https://pspowell.github.io/2026/12/22/launching-a-client-website-in-20-steps.html"><![CDATA[<p>These are two checklists for replacing an old website with a fast, simple Jekyll site on your own web host. Both end in the same place: you save a change, and the live site updates itself.</p>
+
+<h2 id="two-options">Two Options</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>Option A: No local copy</th>
+      <th>Option B: Local test bench</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Where the work happens</td>
+      <td>In your web browser</td>
+      <td>On a Windows PC, plus the browser</td>
+    </tr>
+    <tr>
+      <td>What you install</td>
+      <td>Nothing</td>
+      <td>WSL, Jekyll and, if you like, VS Code</td>
+    </tr>
+    <tr>
+      <td>How you check a change</td>
+      <td>On a preview site, after you save it</td>
+      <td>On your own PC, before anyone else can see it</td>
+    </tr>
+    <tr>
+      <td>Steps</td>
+      <td>15</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Best for</td>
+      <td>Most sites, and anyone who just wants to update pages</td>
+      <td>Frequent or larger changes, and people who like to test first</td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="notice--info"><strong>Start with Option A.</strong> You can add a local test bench later without redoing anything, because the site itself lives on GitHub either way.</p>
+
+<h2 id="who-does-what">Who Does What</h2>
+
+<ul>
+  <li><strong>Site owner:</strong> the person or business the website belongs to. The GitHub account, the web hosting and the domain are theirs.</li>
+  <li><strong>Site builder:</strong> whoever connects the pieces and builds the site. That can be the owner, a friend or someone they hire.</li>
+</ul>
+
+<p>If the owner is also the builder, skip the two steps about inviting a collaborator (A3 and A4).</p>
+
+<h2 id="how-to-use-the-checklists">How to Use the Checklists</h2>
+
+<p>Each step has up to four parts:</p>
+
+<ul>
+  <li><strong>Deliverable:</strong> what you can point to when the step is done. If you can’t, don’t move on.</li>
+  <li><strong>Location:</strong> where to do it, or where to find the script.</li>
+  <li><strong>Helper:</strong> a request you can paste into Claude or another AI assistant to be guided through the step.</li>
+  <li><strong>Snag:</strong> what tends to go wrong.</li>
+</ul>
+
+<p>Replace the words in capitals with your own:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Word</th>
+      <th>Means</th>
+      <th>Example</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">OWNER</code></td>
+      <td>The site owner’s GitHub username</td>
+      <td><code class="language-plaintext highlighter-rouge">janesmith</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">REPO</code></td>
+      <td>The site’s repo on GitHub</td>
+      <td><code class="language-plaintext highlighter-rouge">janesmith.github.io</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DOMAIN</code></td>
+      <td>The site’s web address</td>
+      <td><code class="language-plaintext highlighter-rouge">www.example.com</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HOST</code> and <code class="language-plaintext highlighter-rouge">PORT</code></td>
+      <td>Your server’s name and SSH port, from your web host</td>
+      <td><code class="language-plaintext highlighter-rouge">server.example.net</code>, <code class="language-plaintext highlighter-rouge">22</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">SITE</code></td>
+      <td>A short SSH nickname for the server (Option B only)</td>
+      <td><code class="language-plaintext highlighter-rouge">example</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="notice--warning"><strong>Never paste a password or a private key into an AI chat.</strong> A helper can guide you without seeing either one.</p>
+
+<h2 id="option-a-no-local-copy">Option A: No Local Copy</h2>
+
+<p>Everything here happens in a web browser. The five milestones are in bold.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Who</th>
+      <th>What</th>
+      <th>Deliverable</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A1</td>
+      <td>Site owner</td>
+      <td>Create a GitHub account</td>
+      <td>Working GitHub login</td>
+    </tr>
+    <tr>
+      <td>A2</td>
+      <td>Site owner</td>
+      <td>Create a public repo</td>
+      <td>Empty repo at github.com/OWNER/REPO</td>
+    </tr>
+    <tr>
+      <td>A3</td>
+      <td>Site owner</td>
+      <td>Add the site builder as a collaborator</td>
+      <td>Invitation sent</td>
+    </tr>
+    <tr>
+      <td>A4</td>
+      <td>Site builder</td>
+      <td>Accept the invitation</td>
+      <td>Builder can change the repo</td>
+    </tr>
+    <tr>
+      <td>A5</td>
+      <td>Site builder</td>
+      <td>Confirm hosting access</td>
+      <td><strong>Milestone 1, Access ready:</strong> cPanel login and Terminal both work</td>
+    </tr>
+    <tr>
+      <td>A6</td>
+      <td>Site builder</td>
+      <td>Back up the old site</td>
+      <td><strong>Milestone 2, Old site safe:</strong> backup downloaded, including any database</td>
+    </tr>
+    <tr>
+      <td>A7</td>
+      <td>Site builder</td>
+      <td>Build the site</td>
+      <td>Pages and <code class="language-plaintext highlighter-rouge">_config.yml</code> in the repo</td>
+    </tr>
+    <tr>
+      <td>A8</td>
+      <td>Both</td>
+      <td>Review the preview site</td>
+      <td><strong>Milestone 3, Site approved:</strong> the owner is happy with the preview</td>
+    </tr>
+    <tr>
+      <td>A9</td>
+      <td>Site builder</td>
+      <td>Create the publishing key</td>
+      <td>Deploy-only key authorized on the server</td>
+    </tr>
+    <tr>
+      <td>A10</td>
+      <td>Site builder</td>
+      <td>Save the secrets in GitHub</td>
+      <td>Five secrets listed in the repo’s settings</td>
+    </tr>
+    <tr>
+      <td>A11</td>
+      <td>Site builder</td>
+      <td>Add the auto-publish action</td>
+      <td>Clean dry run in the Actions tab</td>
+    </tr>
+    <tr>
+      <td>A12</td>
+      <td>Site builder</td>
+      <td>Prepare for production</td>
+      <td>Real address set, search engines allowed, <code class="language-plaintext highlighter-rouge">.htaccess</code> in the repo</td>
+    </tr>
+    <tr>
+      <td>A13</td>
+      <td>Site builder</td>
+      <td>Check the dry run</td>
+      <td>A deletion list you’ve read</td>
+    </tr>
+    <tr>
+      <td>A14</td>
+      <td>Site builder</td>
+      <td>Go live</td>
+      <td><strong>Milestone 4, Site live:</strong> new site at DOMAIN, with HTTPS and the 404 page working</td>
+    </tr>
+    <tr>
+      <td>A15</td>
+      <td>Both</td>
+      <td>Make a test change</td>
+      <td><strong>Milestone 5, Hands-off publishing:</strong> an edit made in the browser reaches DOMAIN on its own</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="get-access">Get Access</h3>
+
+<h4 id="step-a1-create-a-github-account">Step A1: Create a GitHub account</h4>
+
+<p><strong>Location:</strong> <a href="https://github.com/signup">github.com/signup</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me step by step on creating a GitHub account.</p>
+</blockquote>
+
+<h4 id="step-a2-create-a-public-repo">Step A2: Create a public repo</h4>
+
+<p><strong>Location:</strong> <a href="https://github.com/new">github.com/new</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me step by step on creating a public GitHub repo named OWNER.github.io.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> anyone can read a public repo, so never put passwords or private files in it. Use the exact name <code class="language-plaintext highlighter-rouge">OWNER.github.io</code>; that’s what gives you the free preview site in Step A8.</p>
+
+<h4 id="step-a3-add-the-site-builder-as-a-collaborator">Step A3: Add the site builder as a collaborator</h4>
+
+<p>You’ll need the builder’s GitHub username.</p>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/access</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Show me how to add a collaborator to my GitHub repo.</p>
+</blockquote>
+
+<h4 id="step-a4-accept-the-invitation">Step A4: Accept the invitation</h4>
+
+<p><strong>Location:</strong> your email, or <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/invitations</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me accept a GitHub collaborator invitation.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> you can’t change the repo until you’ve accepted.</p>
+
+<h4 id="step-a5-confirm-hosting-access">Step A5: Confirm hosting access</h4>
+
+<p><strong>Location:</strong> the site’s cPanel</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me check that I can log in to cPanel, that SSH is turned on, that the Terminal icon is there, and that DOMAIN points to this server.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> if cPanel has no <strong>Terminal</strong> icon, ask the web host to turn on SSH and Terminal for the account. Ask for the server’s name and SSH port at the same time.</p>
+
+<p class="notice--success"><strong>Milestone 1:</strong> access is ready.</p>
+
+<h3 id="protect-the-old-site">Protect the Old Site</h3>
+
+<h4 id="step-a6-back-up-the-old-site">Step A6: Back up the old site</h4>
+
+<p><strong>Location:</strong> cPanel, under <strong>Files → Backup</strong> (some hosts use a different backup tool)</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me download a full backup of my site from cPanel, including any database.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> a WordPress site keeps its pages in a database, not just in files. Download both, and keep the copy somewhere other than the server.</p>
+
+<p class="notice--success"><strong>Milestone 2:</strong> the old site is safe.</p>
+
+<h3 id="build-the-new-site">Build the New Site</h3>
+
+<h4 id="step-a7-build-the-site">Step A7: Build the site</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Build a Minimal Mistakes site in OWNER/REPO based on the current site at DOMAIN. Make it work with GitHub Pages, and keep it hidden from search engines until launch.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> check first that your AI assistant can reach the repo. Use only text and pictures the owner has the right to use.</p>
+
+<h4 id="step-a8-review-the-preview-site">Step A8: Review the preview site</h4>
+
+<p>GitHub builds a free copy of the site that you can open on any computer or phone.</p>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">https://OWNER.github.io</code>. If nothing’s there, look at <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/pages</code>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me check that GitHub Pages is on for OWNER/REPO, and give me a review checklist to go through with the owner.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> the preview is public. It’s hidden from search engines, but anyone with the address can open it. Allow a couple of minutes for each change to appear.</p>
+
+<p class="notice--success"><strong>Milestone 3:</strong> the site is approved.</p>
+
+<h3 id="connect-github-to-your-web-host">Connect GitHub to Your Web Host</h3>
+
+<h4 id="step-a9-create-the-publishing-key">Step A9: Create the publishing key</h4>
+
+<p>This key lets GitHub, and nothing else, upload to your server.</p>
+
+<p><strong>Location:</strong> cPanel, under <strong>Advanced → Terminal</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">mkdir</span> <span class="nt">-p</span> ~/.ssh <span class="o">&amp;&amp;</span> <span class="nb">chmod </span>700 ~/.ssh
+ssh-keygen <span class="nt">-t</span> ed25519 <span class="nt">-N</span> <span class="s2">""</span> <span class="nt">-C</span> <span class="s2">"github-actions"</span> <span class="nt">-f</span> ~/.ssh/github_deploy
+<span class="nb">printf</span> <span class="s1">'\nrestrict %s\n'</span> <span class="s2">"</span><span class="si">$(</span><span class="nb">cat</span> ~/.ssh/github_deploy.pub<span class="si">)</span><span class="s2">"</span> <span class="o">&gt;&gt;</span> ~/.ssh/authorized_keys
+<span class="nb">chmod </span>600 ~/.ssh/authorized_keys
+</code></pre></div></div>
+
+<p>Keep the Terminal open for the next step.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Explain what each of these commands does before I run them in cPanel’s Terminal.</p>
+</blockquote>
+
+<h4 id="step-a10-save-the-secrets-in-github">Step A10: Save the secrets in GitHub</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/secrets/actions</code></p>
+
+<p>Choose <strong>New repository secret</strong> for each of these:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Secret</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_SSH_KEY</code></td>
+      <td>Everything printed by <code class="language-plaintext highlighter-rouge">cat ~/.ssh/github_deploy</code> in Terminal, including the first and last lines</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_KNOWN_HOSTS</code></td>
+      <td>Everything printed by <code class="language-plaintext highlighter-rouge">ssh-keyscan -p PORT HOST</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_HOST</code></td>
+      <td>Your server’s name</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_PORT</code></td>
+      <td>Your SSH port</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_USER</code></td>
+      <td>Your cPanel username</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Once the dry run in Step A11 works, remove the private key from the server. GitHub has the only copy it needs:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">rm</span> ~/.ssh/github_deploy
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me through adding five repository secrets in GitHub. I’ll paste the values into GitHub myself, not into this chat.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> the private key is the file <strong>without</strong> <code class="language-plaintext highlighter-rouge">.pub</code>. It goes straight from Terminal into GitHub, and nowhere else.</p>
+
+<h4 id="step-a11-add-the-auto-publish-action">Step A11: Add the auto-publish action</h4>
+
+<p><strong>Location:</strong> a new file in the repo named <code class="language-plaintext highlighter-rouge">.github/workflows/deploy.yml</code>. There’s a working example in <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#the-workflow">How I migrated to Minimal Mistakes</a>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Write a GitHub Action for OWNER/REPO that builds the Jekyll site and uploads it to public_html with rsync on every push to main. Use the secrets DEPLOY_SSH_KEY, DEPLOY_KNOWN_HOSTS, DEPLOY_HOST, DEPLOY_PORT and DEPLOY_USER. Only do a dry run unless the repository variable DEPLOY_LIVE is set to true. Leave .well-known and cgi-bin alone.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> without dry-run mode, adding the action uploads right away.</p>
+
+<h3 id="go-live">Go Live</h3>
+
+<h4 id="step-a12-prepare-for-production">Step A12: Prepare for production</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">_config.yml</code> and <code class="language-plaintext highlighter-rouge">.htaccess</code> in the repo. There’s a sample <code class="language-plaintext highlighter-rouge">.htaccess</code> in <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#domain-specific-build-settings">How I migrated to Minimal Mistakes</a>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> In OWNER/REPO, set the production address to DOMAIN, remove the setting that hides the site from search engines, and add an .htaccess that sends visitors to HTTPS and shows the 404 page. Make sure Jekyll includes the .htaccess when it builds.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> make sure the domain has a working SSL certificate before you redirect visitors to HTTPS.</p>
+
+<h4 id="step-a13-check-the-dry-run">Step A13: Check the dry run</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/actions</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me read the dry-run log and check what would be deleted.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> a real upload deletes anything in <code class="language-plaintext highlighter-rouge">public_html</code> that isn’t in the new site. Read every <code class="language-plaintext highlighter-rouge">deleting</code> line, and have the action skip anything you want to keep.</p>
+
+<h4 id="step-a14-go-live">Step A14: Go live</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/variables/actions</code>, then the <strong>Actions</strong> tab</p>
+
+<p>Add a repository variable named <code class="language-plaintext highlighter-rouge">DEPLOY_LIVE</code> with the value <code class="language-plaintext highlighter-rouge">true</code>, then run the action again.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through switching the action to live, running it, and checking the live site.</p>
+</blockquote>
+
+<p class="notice--success"><strong>Milestone 4:</strong> the site is live.</p>
+
+<h4 id="step-a15-make-a-test-change">Step A15: Make a test change</h4>
+
+<p><strong>Location:</strong> any page’s file on GitHub. Click the pencil icon, change a word, then click <strong>Commit changes</strong>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me make a small edit on GitHub and confirm it reaches DOMAIN.</p>
+</blockquote>
+
+<p class="notice--success"><strong>Milestone 5:</strong> publishing is hands-off.</p>
+
+<p>From here on, every update works like Step A15: edit the page on GitHub, commit it, and the live site follows a minute or two later. With no local test bench, a mistake goes live just as quickly. For bigger changes, commit to a new branch and look them over before you merge them into <code class="language-plaintext highlighter-rouge">main</code>.</p>
+
+<h2 id="option-b-local-test-bench">Option B: Local Test Bench</h2>
+
+<p>This option adds a copy of the site on a Windows PC, so you can see every change before it goes anywhere. The PC can belong to the site builder or to the site owner; whoever has it does the site builder’s steps.</p>
+
+<p>Steps marked * are only needed once per computer.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Who</th>
+      <th>What</th>
+      <th>Deliverable</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>B1</td>
+      <td>Site owner</td>
+      <td>Create a GitHub account</td>
+      <td>Working GitHub login</td>
+    </tr>
+    <tr>
+      <td>B2</td>
+      <td>Site owner</td>
+      <td>Create a public repo</td>
+      <td>Empty repo at github.com/OWNER/REPO</td>
+    </tr>
+    <tr>
+      <td>B3</td>
+      <td>Site owner</td>
+      <td>Add the site builder as a collaborator</td>
+      <td>Invitation sent</td>
+    </tr>
+    <tr>
+      <td>B4</td>
+      <td>Site builder</td>
+      <td>Accept the invitation</td>
+      <td>Builder can push to the repo</td>
+    </tr>
+    <tr>
+      <td>B5</td>
+      <td>Site builder</td>
+      <td>Confirm hosting access</td>
+      <td>cPanel login works, SSH is on, domain points to the right server</td>
+    </tr>
+    <tr>
+      <td>B6*</td>
+      <td>Site builder</td>
+      <td>Install WSL and create an SSH key</td>
+      <td>Ubuntu running, key on GitHub</td>
+    </tr>
+    <tr>
+      <td>B7*</td>
+      <td>Site builder</td>
+      <td>Set up Jekyll and your main site</td>
+      <td>Your main site previews on your computer</td>
+    </tr>
+    <tr>
+      <td>B8*</td>
+      <td>Site builder</td>
+      <td>Install VS Code (optional)</td>
+      <td>VS Code opens your site in Ubuntu</td>
+    </tr>
+    <tr>
+      <td>B9</td>
+      <td>Site builder</td>
+      <td>Authorize your SSH key</td>
+      <td>Key shows as authorized in cPanel</td>
+    </tr>
+    <tr>
+      <td>B10</td>
+      <td>Site builder</td>
+      <td>Add the SSH nickname and test it</td>
+      <td><strong>Milestone 1, Access ready:</strong> <code class="language-plaintext highlighter-rouge">ssh SITE</code> connects</td>
+    </tr>
+    <tr>
+      <td>B11</td>
+      <td>Site builder</td>
+      <td>Back up the old site</td>
+      <td><strong>Milestone 2, Old site safe:</strong> backup on your computer, plus any database</td>
+    </tr>
+    <tr>
+      <td>B12</td>
+      <td>Site builder</td>
+      <td>Build the site</td>
+      <td>Pages and <code class="language-plaintext highlighter-rouge">_config.yml</code> in the repo</td>
+    </tr>
+    <tr>
+      <td>B13</td>
+      <td>Site builder</td>
+      <td>Clone the repo to your PC</td>
+      <td>Site folder in <code class="language-plaintext highlighter-rouge">~/dev</code></td>
+    </tr>
+    <tr>
+      <td>B14</td>
+      <td>Both</td>
+      <td>Review it on the test bench</td>
+      <td><strong>Milestone 3, Site approved:</strong> the owner is happy with the preview</td>
+    </tr>
+    <tr>
+      <td>B15</td>
+      <td>Site builder</td>
+      <td>Prepare for production</td>
+      <td>Real address set, search engines allowed, <code class="language-plaintext highlighter-rouge">.htaccess</code> in the repo</td>
+    </tr>
+    <tr>
+      <td>B16</td>
+      <td>Site builder</td>
+      <td>Do a dry run</td>
+      <td><code class="language-plaintext highlighter-rouge">.deploy</code> file, and a deletion list you’ve checked</td>
+    </tr>
+    <tr>
+      <td>B17</td>
+      <td>Site builder</td>
+      <td>Go live</td>
+      <td><strong>Milestone 4, Site live:</strong> new site at DOMAIN, with HTTPS and the 404 page working</td>
+    </tr>
+    <tr>
+      <td>B18</td>
+      <td>Site builder</td>
+      <td>Create the auto-publish key and secrets</td>
+      <td>Deploy-only key in cPanel, secrets saved in GitHub</td>
+    </tr>
+    <tr>
+      <td>B19</td>
+      <td>Site builder</td>
+      <td>Add the auto-publish action</td>
+      <td>Clean dry run in the Actions tab</td>
+    </tr>
+    <tr>
+      <td>B20</td>
+      <td>Site builder</td>
+      <td>Turn on live publishing and test it</td>
+      <td><strong>Milestone 5, Hands-off publishing:</strong> a test change reaches DOMAIN on its own</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="get-access-and-set-up-the-pc">Get Access and Set Up the PC</h3>
+
+<h4 id="steps-b1-to-b5-accounts-and-access">Steps B1 to B5: Accounts and access</h4>
+
+<p>These are the same as <a href="#get-access">Steps A1 to A5</a>. You don’t need cPanel’s Terminal for this option.</p>
+
+<h4 id="step-b6-install-wsl-and-create-an-ssh-key-new-computer-only">Step B6: Install WSL and create an SSH key (new computer only)</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/14/power-user-wsl-setup-from-scratch.html">Power-user WSL setup from scratch</a>, which includes <code class="language-plaintext highlighter-rouge">setup-wsl.ps1</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through running setup-wsl.ps1 with the -GitHub option.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> Windows may ask for a reboot partway through. Reboot, then run the same command again. If you set a passphrase on the key, expect to be asked for it when you connect.</p>
+
+<h4 id="step-b7-set-up-jekyll-and-your-main-site-new-computer-only">Step B7: Set up Jekyll and your main site (new computer only)</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/14/installing-jekyll-on-wsl.html">Installing Jekyll on WSL</a>, which includes <code class="language-plaintext highlighter-rouge">setup-jekyll-wsl.sh</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through running setup-jekyll-wsl.sh on a new computer for my own site.</p>
+</blockquote>
+
+<p>This also installs the <code class="language-plaintext highlighter-rouge">jserve</code>, <code class="language-plaintext highlighter-rouge">jpull</code>, <code class="language-plaintext highlighter-rouge">jpub</code>, <code class="language-plaintext highlighter-rouge">jsite</code> and <code class="language-plaintext highlighter-rouge">deploy</code> commands used below.</p>
+
+<p><strong>Snag:</strong> the first site you set up becomes your main site, so do your own before anyone else’s. If the site you’re launching is your only one, its repo is still empty, so save this step for B13.</p>
+
+<h4 id="step-b8-install-vs-code-new-computer-only-optional">Step B8: Install VS Code (new computer only, optional)</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/16/installing-vscode-for-wsl.html">Installing VS Code for WSL</a>, which includes <code class="language-plaintext highlighter-rouge">Install-VSCodeWSL.ps1</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through running Install-VSCodeWSL.ps1.</p>
+</blockquote>
+
+<h4 id="step-b9-authorize-your-ssh-key">Step B9: Authorize your SSH key</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/14/installing-jekyll-on-wsl.html#authorize-your-ssh-key-in-cpanel">Authorize your SSH key in cPanel</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me through importing and authorizing my SSH public key in cPanel.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> importing the key isn’t enough. It doesn’t work until you also click <strong>Authorize</strong>.</p>
+
+<h4 id="step-b10-add-the-ssh-nickname-and-test-it">Step B10: Add the SSH nickname and test it</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/14/installing-jekyll-on-wsl.html#add-a-nickname-and-a-deploy-file">Add a nickname and a .deploy file</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me add an SSH nickname for SITE to my SSH config and test the connection.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> many hosts don’t use the standard SSH port, 22. Ask yours which one to use.</p>
+
+<p class="notice--success"><strong>Milestone 1:</strong> access is ready.</p>
+
+<h3 id="protect-the-old-site-1">Protect the Old Site</h3>
+
+<h4 id="step-b11-back-up-the-old-site">Step B11: Back up the old site</h4>
+
+<p><strong>Location:</strong> the Ubuntu terminal</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ssh SITE <span class="s1">'tar czf ~/site-backup.tgz public_html'</span>   <span class="c"># make the backup on the server</span>
+scp SITE:site-backup.tgz ~/                         <span class="c"># copy it to your computer</span>
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me back up SITE, including any database, and confirm the backup is good.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> this saves files only. A WordPress site also keeps its pages in a database, which you export separately in cPanel.</p>
+
+<p class="notice--success"><strong>Milestone 2:</strong> the old site is safe.</p>
+
+<h3 id="build-the-new-site-1">Build the New Site</h3>
+
+<h4 id="step-b12-build-the-site">Step B12: Build the site</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Build a Minimal Mistakes site in OWNER/REPO based on the current site at DOMAIN. Keep it hidden from search engines until launch.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> check first that your AI assistant can reach the owner’s repo. Use only text and pictures the owner has the right to use.</p>
+
+<h4 id="step-b13-clone-the-repo-to-your-pc">Step B13: Clone the repo to your PC</h4>
+
+<p><strong>Location:</strong> the same script as Step B7</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bash ~/setup-jekyll-wsl.sh OWNER/REPO
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through running setup-jekyll-wsl.sh for OWNER/REPO.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> do this after the site is built, not before. In an empty repo, <code class="language-plaintext highlighter-rouge">jserve</code> and <code class="language-plaintext highlighter-rouge">jpub</code> act on your main site instead.</p>
+
+<h4 id="step-b14-review-it-on-the-test-bench">Step B14: Review it on the test bench</h4>
+
+<p><strong>Location:</strong> the site’s folder in Ubuntu</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>jsite REPO    <span class="c"># go to the site's folder</span>
+jpull         <span class="c"># get the latest changes</span>
+jserve        <span class="c"># preview it in your browser</span>
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me preview the site and give me a review checklist to go through with the owner.</p>
+</blockquote>
+
+<p class="notice--success"><strong>Milestone 3:</strong> the site is approved.</p>
+
+<h3 id="go-live-1">Go Live</h3>
+
+<h4 id="step-b15-prepare-for-production">Step B15: Prepare for production</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">_config.yml</code> and <code class="language-plaintext highlighter-rouge">.htaccess</code> in the repo. There’s a sample <code class="language-plaintext highlighter-rouge">.htaccess</code> in <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#domain-specific-build-settings">How I migrated to Minimal Mistakes</a>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Set the production address to DOMAIN, remove the setting that hides the site from search engines, and create an .htaccess that sends visitors to HTTPS and shows the 404 page.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> make sure the domain has a working SSL certificate before you redirect visitors to HTTPS.</p>
+
+<h4 id="step-b16-do-a-dry-run">Step B16: Do a dry run</h4>
+
+<p><strong>Location:</strong> the site’s folder in Ubuntu</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>jpull
+<span class="nb">echo</span> <span class="s1">'SITE:public_html/'</span> <span class="o">&gt;</span> .deploy
+deploy <span class="nt">-n</span>
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me read the deploy -n output and check what would be deleted.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> a real upload deletes anything on the server that isn’t in the new site. Read every <code class="language-plaintext highlighter-rouge">deleting</code> line.</p>
+
+<h4 id="step-b17-go-live">Step B17: Go live</h4>
+
+<p><strong>Location:</strong> the site’s folder in Ubuntu</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>deploy
+scp .htaccess SITE:public_html/
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through the first deploy and checking the live site.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> <code class="language-plaintext highlighter-rouge">deploy</code> leaves the server’s <code class="language-plaintext highlighter-rouge">.htaccess</code> alone, so you copy the new one yourself. That replaces the old one, which is one more reason to finish Step B11 first.</p>
+
+<p class="notice--success"><strong>Milestone 4:</strong> the site is live.</p>
+
+<h3 id="make-publishing-automatic">Make Publishing Automatic</h3>
+
+<h4 id="step-b18-create-the-auto-publish-key-and-secrets">Step B18: Create the auto-publish key and secrets</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#a-deploy-only-ssh-key">A deploy-only SSH key</a>, and <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/secrets/actions</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me through making a deploy-only SSH key, authorizing it in cPanel, and adding the GitHub secrets.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> the private half goes in GitHub’s secrets, and the <code class="language-plaintext highlighter-rouge">.pub</code> half goes in cPanel. Don’t reuse your personal key.</p>
+
+<h4 id="step-b19-add-the-auto-publish-action">Step B19: Add the auto-publish action</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#the-workflow">The workflow</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Write a GitHub Action that builds OWNER/REPO and publishes it to DOMAIN on every push to main, starting in dry-run mode.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> without dry-run mode, adding the action uploads right away.</p>
+
+<h4 id="step-b20-turn-on-live-publishing-and-test-it">Step B20: Turn on live publishing and test it</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/actions</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me check the dry run, switch to live publishing, and confirm a small test change reaches DOMAIN.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> look for deletions in the dry-run log before you switch.</p>
+
+<p class="notice--success"><strong>Milestone 5:</strong> publishing is hands-off.</p>
+
+<p>From here on, use <code class="language-plaintext highlighter-rouge">jpub "what changed"</code> for everyday updates. Save <code class="language-plaintext highlighter-rouge">deploy</code> for emergencies: it uploads whatever is on your computer, so an out-of-date copy could undo newer changes on the live site.</p>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Coding &amp; Automation" /><category term="jekyll" /><category term="minimal-mistakes" /><category term="github-actions" /><category term="cpanel" /><category term="wsl" /><category term="ssh" /><category term="checklist" /><summary type="html"><![CDATA[Two checklists for replacing an old website with a fast Jekyll site that publishes itself: an easy way that runs entirely in your browser, and one with a local test bench on your PC.]]></summary></entry><entry><title type="html">Is This the Best You Can Do? A Kissinger Lesson for Using AI</title><link href="https://pspowell.github.io/2026/12/22/is-this-the-best-you-can-do.html" rel="alternate" type="text/html" title="Is This the Best You Can Do? A Kissinger Lesson for Using AI" /><published>2026-12-22T16:45:00+00:00</published><updated>2026-12-22T16:45:00+00:00</updated><id>https://pspowell.github.io/2026/12/22/is-this-the-best-you-can-do</id><content type="html" xml:base="https://pspowell.github.io/2026/12/22/is-this-the-best-you-can-do.html"><![CDATA[<p>Most people ask an AI chat a question, take the first answer, and move on. That first answer is only a first draft. An old story about Henry Kissinger shows what to do with it.</p>
+
+<h2 id="the-story">The story</h2>
+
+<p>Winston Lord worked for Kissinger during the Nixon years. One of his jobs was drafting a presidential report on foreign policy.</p>
+
+<p>Lord turned in his draft. Kissinger’s response was a question: was this the best he could do? Lord said he would try again. He reworked it, turned it in, and got the same question.</p>
+
+<p>This went on for eight drafts. When he brought in the ninth, Lord had had enough. He told Kissinger he had beaten his brains out and could not improve it one bit more.</p>
+
+<p>“In that case,” Kissinger said, “now I’ll read it.”</p>
+
+<p>Lord has told this one on himself, and he admits it is “slightly apocryphal.” In other words, it may have improved with the telling. The lesson holds up either way.</p>
+
+<h2 id="your-ai-chat-is-that-aide">Your AI chat is that aide</h2>
+
+<p>There is one big difference: the AI never gets tired and never gets its feelings hurt. You can send the work back as many times as you like, and each round takes minutes instead of days.</p>
+
+<h2 id="what-happened-with-a-client">What happened with a client</h2>
+
+<p>A client of mine had two technical articles on their website. They were clear, careful and well organized. Most people would have called them finished.</p>
+
+<p>I asked my AI for a peer review, which is a polite way of asking, “Is this the best we can do?” It said the arithmetic was right and the tone was careful. Then it listed what was weak:</p>
+
+<ul>
+  <li><strong>The timeline worked against the argument.</strong> A study the article proposed would have finished after the decision it was meant to influence.</li>
+  <li><strong>One cost figure looked too low.</strong> It was a single number, and a comparable real project was running about twice as high.</li>
+  <li><strong>There were no real citations.</strong> Readers had no way to check the claims.</li>
+</ul>
+
+<p>Then I sent it back: correct both articles, but don’t touch the website. The new drafts had a workable timeline, a range of costs instead of one number, and footnoted sources.</p>
+
+<p>The AI also listed what the client should check before publishing. Some of the fixes changed the argument, not just the wording, and only the author can approve that.</p>
+
+<p>It took two short requests: one to find the problems and one to fix them.</p>
+
+<h2 id="how-to-do-it-yourself">How to do it yourself</h2>
+
+<ol>
+  <li><strong>Ask what’s weak.</strong> Try: <em>“Review this as a tough but fair expert. What are the biggest problems, and which would you fix first?”</em> This works better than “make it better,” because you see the reasons.</li>
+  <li><strong>Send it back.</strong> Try: <em>“Fix those problems and show me the new version.”</em></li>
+  <li><strong>Be specific about what you don’t like.</strong> “Too long,” “too stiff” or “my customers don’t talk that way” gives it something to work with.</li>
+  <li><strong>Give it the background.</strong> Say who will read it, what you want them to do, and what you already know.</li>
+  <li><strong>Set limits.</strong> Tell it what not to touch. “Give me a draft, but don’t publish anything” is a good habit.</li>
+</ol>
+
+<p>Stop when the changes stop mattering. If you keep pushing, an AI will keep changing things just to please you, and the later drafts can be worse than the earlier ones.</p>
+
+<h2 id="dont-skip-the-last-step">Don’t skip the last step</h2>
+
+<p>Remember how the story ends: Kissinger read it.</p>
+
+<p>An AI can sound sure of itself and still be wrong, and a polished ninth draft can hide a mistake better than a rough first one. Check the facts, the numbers and the sources yourself. If your name is on it, it has to be something you have read and can stand behind.</p>
+
+<h2 id="source">Source</h2>
+
+<p>Winston Lord tells the story in his <a href="https://nsarchive2.gwu.edu/coldwar/interviews/episode-15/lord1.html">interview for the National Security Archive</a> at George Washington University. It is retold here in my own words, apart from the short quotes.</p>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="AI &amp; Chat Tools" /><category term="prompting" /><category term="ai-chat" /><category term="writing" /><category term="editing" /><category term="fact-checking" /><summary type="html"><![CDATA[Henry Kissinger sent a report back again and again before he would read it. The same habit gets much better work out of an AI chat, as a recent client job showed.]]></summary></entry><entry><title type="html">13 Estate Gotchas That Lock Families Out</title><link href="https://pspowell.github.io/2026/12/20/13-estate-gotchas-that-lock-families-out.html" rel="alternate" type="text/html" title="13 Estate Gotchas That Lock Families Out" /><published>2026-12-20T23:30:00+00:00</published><updated>2026-12-20T23:30:00+00:00</updated><id>https://pspowell.github.io/2026/12/20/13-estate-gotchas-that-lock-families-out</id><content type="html" xml:base="https://pspowell.github.io/2026/12/20/13-estate-gotchas-that-lock-families-out.html"><![CDATA[<p>Most estate messes aren’t about money. They’re about missing instructions: the will nobody can find, the account with no beneficiary, the phone nobody can unlock. None of the 13 problems below needs a lawyer to prevent. Each one needs somebody to write things down in a place the family can actually reach.</p>
+
+<p>It’s a common problem. In Trust &amp; Will’s 2026 national survey, only 26% of U.S. adults had a will, and 42% said they wouldn’t know what to do if a family member died today (<a href="https://trustandwill.com/learn/estate-planning-report-2026">Trust &amp; Will 2026 Estate Planning Report</a>).</p>
+
+<h2 id="where-the-papers-are">Where the papers are</h2>
+
+<p><strong>1. Instructions locked in the safe deposit box.</strong> Funeral wishes, the list of accounts, even the will itself often go in the box for safekeeping. After a death, the family may not be able to open it until an executor is appointed. Keep the box for things like coins and titles, and keep instructions somewhere your family can get to.</p>
+
+<p><strong>2. Nobody can find the original will.</strong> A copy often won’t do; the probate court usually wants the original. Tell your executor exactly where it is. Your attorney’s office or a fire safe at home both work.</p>
+
+<p><strong>3. Funeral wishes found too late.</strong> The instructions turn up a week after the funeral. Put them with the papers your family will look at first, and tell someone they exist.</p>
+
+<h2 id="who-gets-what">Who gets what</h2>
+
+<p><strong>4. No beneficiary on the account.</strong> A bank or brokerage account with no named beneficiary can end up in probate instead of going straight to family. Most banks will add a payable-on-death beneficiary with a short form.</p>
+
+<p><strong>5. Old beneficiary forms.</strong> The 401(k) still names an ex-spouse, or someone who died years ago. The form on file usually wins, even over the will. Check every form after a marriage, divorce or death in the family.</p>
+
+<p><strong>6. The house goes through probate.</strong> In Ohio, a transfer-on-death designation affidavit, filed with the county recorder, lets real estate pass to the people you name without waiting on the court.</p>
+
+<p><strong>7. The “convenience” joint account.</strong> Adding one child to an account so they can help pay bills can make that child the owner when you die, cutting the other heirs out. Ask your bank about a payable-on-death beneficiary or a power of attorney instead.</p>
+
+<p><strong>8. Forgotten accounts.</strong> An old 401(k), a small life insurance policy through a former job, or a pension nobody knew about goes unclaimed. List every account and policy, even the small ones.</p>
+
+<h2 id="when-the-money-stops">When the money stops</h2>
+
+<p><strong>9. The power of attorney ends at death.</strong> The person who handled the bills for years suddenly can’t act at all. From that moment, only the executor can, and only after the court appoints them.</p>
+
+<p><strong>10. Accounts frozen, bills still due.</strong> Accounts in one person’s name can freeze, while the mortgage, utilities and insurance keep coming. Make sure someone can cover a few months of bills in the meantime.</p>
+
+<p><strong>11. Autopays hit a frozen account.</strong> Subscriptions and automatic drafts keep pulling, bouncing and piling up fees. Keep a list of every autopay so the executor can stop or move them.</p>
+
+<h2 id="access-and-people">Access and people</h2>
+
+<p><strong>12. A locked phone.</strong> Every bank’s security code goes to a phone nobody can unlock. Never write passwords in a will. Do leave a plan for access with someone you trust.</p>
+
+<p><strong>13. Nobody knows who to call.</strong> The family doesn’t have names for the lawyer, accountant, insurance agent or financial adviser. One page with names and phone numbers saves days.</p>
+
+<h2 id="one-more-how-many-death-certificates">One more: how many death certificates?</h2>
+
+<p>Families rarely know how many certified copies to order. Count the places that will want an original: each bank, each insurance policy, the brokerage, the pension, the car titles and the deed. Most families need somewhere between five and ten. Ask before you hand one over; some places will make a copy and give the original back.</p>
+
+<h2 id="fix-them-in-an-afternoon">Fix them in an afternoon</h2>
+
+<p>Go down the list and mark each one that applies to you. Most take a phone call or a short form.</p>
+
+<p>If you’d like a free place to write everything down, The Ohio State University Foundation offers a <a href="https://ohiostate.mylegacygift.org/personal-estate-planning-kit">Personal Estate Planning Kit</a>. It comes as two PDF booklets: a Lesson Book on planning your estate, and a Record Book for keeping your important information in one place. The form asks for your name and email, and the Record Book is a separate choice, so be sure to select it. The kit comes from the university’s estate and gift planning office, so you may hear from them about charitable giving.</p>
+
+<p>I’m building a guided version of this checklist at <a href="https://ohioestatekit.com">ohioestatekit.com</a>, where your answers stay on your own computer. Partners can try the <a href="https://ohioestatekit.com/partners/mockup.html">working mock-up</a> (login required).</p>
+
+<p><em>This is general information, not legal advice. For wills, trusts and deeds, talk to an Ohio estate attorney.</em></p>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Money &amp; Retirement" /><category term="estate-planning" /><category term="wills" /><category term="beneficiaries" /><category term="probate" /><category term="ohio" /><category term="death-certificates" /><summary type="html"><![CDATA[Most estate messes aren't about money. They're about the will nobody can find, the account with no beneficiary and the phone nobody can unlock. Here are 13 to fix now.]]></summary></entry><entry><title type="html">Chris Titus’s Windows Utility: Tune Up Windows With One Command</title><link href="https://pspowell.github.io/2026/12/20/chris-tituss-windows-utility.html" rel="alternate" type="text/html" title="Chris Titus’s Windows Utility: Tune Up Windows With One Command" /><published>2026-12-20T16:45:00+00:00</published><updated>2026-12-20T16:45:00+00:00</updated><id>https://pspowell.github.io/2026/12/20/chris-tituss-windows-utility</id><content type="html" xml:base="https://pspowell.github.io/2026/12/20/chris-tituss-windows-utility.html"><![CDATA[<p>Every new Windows PC arrives with things you didn’t ask for: trial programs, ads in the Start menu, background “telemetry” that reports back to Microsoft, and settings buried six menus deep. Chris Titus, a long-time Windows and Linux YouTuber, built a free tool that pulls all of that into one window. Its official name is <strong>Chris Titus Tech’s Windows Utility</strong>, and most people just call it <strong>WinUtil</strong>.</p>
+
+<p>You don’t download or install it like a normal program. You type one short line into PowerShell, and the toolbox opens.</p>
+
+<h2 id="step-1-open-powershell-as-administrator">Step 1: Open PowerShell as Administrator</h2>
+
+<p>WinUtil changes system-wide settings, so it needs administrator rights. It won’t work in a normal PowerShell window.</p>
+
+<p>Either of these works:</p>
+
+<ul>
+  <li><strong>Right-click the Start button</strong> and choose <strong>Terminal (Admin)</strong> (or <strong>Windows PowerShell (Admin)</strong> on some PCs).</li>
+  <li>Or press the <strong>Windows key</strong>, type <code class="language-plaintext highlighter-rouge">PowerShell</code>, then press <strong>Ctrl + Shift + Enter</strong> instead of plain Enter.</li>
+</ul>
+
+<p>Windows will ask “Do you want to allow this app to make changes?” Click <strong>Yes</strong>. The window’s title bar should now say <strong>Administrator</strong>.</p>
+
+<h2 id="step-2-type-the-command">Step 2: Type the command</h2>
+
+<p>Type this exactly and press <strong>Enter</strong>:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">irm</span><span class="w"> </span><span class="nx">christitus.com/win</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">iex</span><span class="w">
+</span></code></pre></div></div>
+
+<p>After a few seconds the WinUtil window opens. You can leave the blue PowerShell window open behind it, because it shows what the tool is doing.</p>
+
+<h3 id="what-that-line-means-in-plain-english">What that line means, in plain English</h3>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">irm</code> is short for <strong>Invoke-RestMethod</strong>. It means “go fetch this from the internet.”</li>
+  <li><code class="language-plaintext highlighter-rouge">christitus.com/win</code> is the address of the WinUtil script.</li>
+  <li>The <code class="language-plaintext highlighter-rouge">|</code> (a “pipe,” Shift + backslash) hands what was fetched to the next command.</li>
+  <li><code class="language-plaintext highlighter-rouge">iex</code> is short for <strong>Invoke-Expression</strong>. It means “run it.”</li>
+</ul>
+
+<p>So the whole line says: <em>download Chris Titus’s script and run it right now.</em> Nothing is installed permanently. When you close the window, the tool is gone until you run the line again, and each time you get the newest version.</p>
+
+<h2 id="a-word-of-caution-first">A word of caution first</h2>
+
+<p>“Download and run” is powerful, and it’s exactly how bad actors trick people too. A few rules keep you safe:</p>
+
+<ul>
+  <li><strong>Type the address yourself.</strong> Only use <code class="language-plaintext highlighter-rouge">christitus.com/win</code>. Never paste a “WinUtil” command from a comment, an email or a stranger’s video. A look-alike address could run anything.</li>
+  <li><strong>Make a restore point or a backup first.</strong> WinUtil offers a restore point before it applies tweaks, and that’s your undo button. A full image backup (Macrium Reflect, for example) is even better.</li>
+  <li><strong>Change a little at a time.</strong> Don’t tick every box. If something breaks, you’ll know which change did it.</li>
+  <li><strong>The tool is free.</strong> Chris sells an optional <code class="language-plaintext highlighter-rouge">.exe</code> version at cttstore.com to fund the project, but you don’t need to buy anything to use the command.</li>
+</ul>
+
+<h2 id="whats-inside-the-tabs">What’s inside: the tabs</h2>
+
+<h3 id="install">Install</h3>
+
+<p>A long checklist of popular free programs: browsers, 7-Zip, VLC, Zoom, password managers, utilities and more. Tick what you want and click <strong>Install</strong>, and WinUtil installs them all in one go using Microsoft’s own installer service (<code class="language-plaintext highlighter-rouge">winget</code>). There’s also an <strong>Upgrade All</strong> button that updates every program it knows about at once. This is the single most useful tab for setting up a new PC.</p>
+
+<h3 id="tweaks">Tweaks</h3>
+
+<p>This is where you turn Windows down a notch. It has ready-made groups at the top:</p>
+
+<ul>
+  <li><strong>Standard:</strong> the safe set most people should pick. It turns off telemetry (data sent to Microsoft), trims background services and removes some clutter.</li>
+  <li><strong>Minimal:</strong> even lighter changes.</li>
+  <li><strong>Advanced:</strong> stronger changes for people who know what each one does. Read the description before ticking any of these.</li>
+</ul>
+
+<p>Hover over any item to see what it does. Click <strong>Run Tweaks</strong> when you’re ready. If you change your mind, there’s an <strong>Undo Selected Tweaks</strong> button.</p>
+
+<h3 id="config">Config</h3>
+
+<p>Two handy things live here:</p>
+
+<ul>
+  <li><strong>Windows Features:</strong> checkboxes for optional parts of Windows, such as older .NET versions that some programs still need, Hyper-V, or Windows Subsystem for Linux.</li>
+  <li><strong>Fixes and Legacy Panels:</strong> one-click repairs (resetting the network, repairing Windows Update, checking system files) and quick buttons that open the old-style Control Panel screens many of us still find easier to use.</li>
+</ul>
+
+<h3 id="updates">Updates</h3>
+
+<p>This tab decides how Windows Update behaves. The <strong>Default</strong> setting keeps Microsoft’s normal behavior. <strong>Security</strong> keeps security fixes coming but holds back big feature updates for a while, which is a good middle ground. <strong>Disable</strong> turns updates off entirely, which most home users should <em>not</em> do, because security fixes matter.</p>
+
+<h3 id="win11-creator-formerly-microwin">Win11 Creator (formerly MicroWin)</h3>
+
+<p>This is an advanced tool that builds a slimmed-down Windows 11 installer USB from Microsoft’s ISO file. It’s useful for reinstalling an old PC, but you can safely ignore it if you’re just tuning up the computer you have.</p>
+
+<h2 id="if-something-goes-wrong">If something goes wrong</h2>
+
+<ul>
+  <li><strong>“Running scripts is disabled on this system”:</strong> you’re probably not in an Administrator window. Close it and open PowerShell with <strong>Ctrl + Shift + Enter</strong>.</li>
+  <li>
+    <p><strong>The command can’t reach christitus.com:</strong> some networks or countries block it. This alternate line fetches the same script straight from GitHub:</p>
+
+    <div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">irm</span><span class="w"> </span><span class="nx">https://raw.githubusercontent.com/ChrisTitusTech/winutil/main/winutil.ps1</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">iex</span><span class="w">
+</span></code></pre></div>    </div>
+  </li>
+  <li><strong>A tweak caused trouble:</strong> open WinUtil again and use <strong>Undo Selected Tweaks</strong>, or roll back with <strong>System Restore</strong> (press the Windows key, type <code class="language-plaintext highlighter-rouge">restore</code>, and choose <strong>Create a restore point</strong>, then <strong>System Restore</strong>).</li>
+  <li><strong>Your antivirus complains:</strong> some antivirus programs are suspicious of any script that changes system settings. WinUtil is open source and widely used, but only allow it if you typed the command yourself from the official address.</li>
+</ul>
+
+<h2 id="quick-reference">Quick reference</h2>
+
+<p>All of these go in an <strong>Administrator</strong> PowerShell window.</p>
+
+<ul>
+  <li><strong>Run WinUtil (normal version):</strong> <code class="language-plaintext highlighter-rouge">irm christitus.com/win | iex</code></li>
+  <li><strong>Run the test (“dev”) version:</strong> <code class="language-plaintext highlighter-rouge">irm christitus.com/windev | iex</code></li>
+  <li><strong>Run from GitHub if the site is blocked:</strong> <code class="language-plaintext highlighter-rouge">irm https://raw.githubusercontent.com/ChrisTitusTech/winutil/main/winutil.ps1 | iex</code></li>
+</ul>
+
+<p>Official documentation: <a href="https://winutil.christitus.com">winutil.christitus.com</a> · Source code: <a href="https://github.com/ChrisTitusTech/winutil">github.com/ChrisTitusTech/winutil</a></p>
+
+<hr />
+
+<p><strong>Technical footnote:</strong> Curious how WinUtil is built? It’s a single PowerShell script that draws a full WPF window, and it’s put together by a small build system from many separate pieces. Our code walk-through is here: <a href="/2025/11/07/WinUtil_Technical_Analysis.html">WinUtil Technical Analysis: GUI Framework &amp; Development Tools</a>.</p>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Windows &amp; PC Help" /><category term="windows-11" /><category term="winutil" /><category term="chris-titus" /><category term="powershell" /><category term="debloat" /><category term="winget" /><summary type="html"><![CDATA[One line typed into an administrator PowerShell window opens a free toolbox for installing programs, turning off clutter and fixing Windows Update. Here's how to run it safely.]]></summary></entry><entry><title type="html">How to Solve a Rubik’s Cube: A Layer-by-Layer Beginner’s Method</title><link href="https://pspowell.github.io/2026/12/20/how-to-solve-a-rubiks-cube.html" rel="alternate" type="text/html" title="How to Solve a Rubik’s Cube: A Layer-by-Layer Beginner’s Method" /><published>2026-12-20T16:30:00+00:00</published><updated>2026-12-20T16:30:00+00:00</updated><id>https://pspowell.github.io/2026/12/20/how-to-solve-a-rubiks-cube</id><content type="html" xml:base="https://pspowell.github.io/2026/12/20/how-to-solve-a-rubiks-cube.html"><![CDATA[<p>You can solve a standard 3×3 Rubik’s Cube in seven steps by building it one layer at a time, with just eight short move sequences to memorize.</p>
+
+<p>This method trades speed for simplicity. A first solve usually takes 10 to 20 minutes, and with practice most people get under two minutes. You build the first layer, then the middle layer, then the last layer, and each step leaves the earlier work intact once its sequence is finished.</p>
+
+<p>Pick one color for your first layer and stick with it. This guide uses <strong>white</strong> first and <strong>yellow</strong> last, since they are opposite each other on a standard cube.</p>
+
+<h2 id="reading-the-notation">Reading the notation</h2>
+
+<p>Each letter names a face, and a letter by itself means a quarter turn of that face clockwise, as seen when you look straight at that face.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Letter</th>
+      <th>Face</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>U</td>
+      <td>Up (top)</td>
+    </tr>
+    <tr>
+      <td>D</td>
+      <td>Down (bottom)</td>
+    </tr>
+    <tr>
+      <td>F</td>
+      <td>Front (facing you)</td>
+    </tr>
+    <tr>
+      <td>B</td>
+      <td>Back</td>
+    </tr>
+    <tr>
+      <td>R</td>
+      <td>Right</td>
+    </tr>
+    <tr>
+      <td>L</td>
+      <td>Left</td>
+    </tr>
+  </tbody>
+</table>
+
+<ul>
+  <li>A prime mark means counterclockwise: <strong>R’</strong> is “R prime.”</li>
+  <li>A 2 means a half turn: <strong>U2</strong> is two quarter turns, in either direction.</li>
+  <li>Read a sequence left to right and keep the cube in the same position the whole time. Only the named face moves.</li>
+</ul>
+
+<p>The two that trip people up are B and D. Clockwise for B means clockwise as seen from behind the cube, so it looks counterclockwise from where you sit. D works the same way, viewed from below.</p>
+
+<p>The center pieces never move relative to each other, so each center tells you the color its face will be when the cube is solved.</p>
+
+<h2 id="step-1-make-the-white-cross">Step 1: Make the white cross</h2>
+
+<p>Hold the cube with the <strong>white center on top</strong>, and get the four white edge pieces around it so each one also matches the center of the side it touches.</p>
+
+<p>This step is mostly intuitive, so no sequence is needed for most edges. Find a white edge, turn its side face to bring it up next to the white center, and then turn the top so its other color sits above the matching side center. Take your time: a cross with the side colors lined up is the foundation for everything after.</p>
+
+<p>Sometimes an edge lands in the right spot but flipped, with white facing the side instead of up. Turn the top so that edge is at the front, then do:</p>
+
+<p><strong>F’ U L’ U’</strong></p>
+
+<p>This flips the front edge in place and leaves the other three cross edges where they were.</p>
+
+<h2 id="step-2-finish-the-white-layer-with-the-corners">Step 2: Finish the white layer with the corners</h2>
+
+<p>Keep white on top, and place the four white corner pieces one at a time with a single repeated sequence.</p>
+
+<ol>
+  <li>Find a white corner in the bottom layer. Turn the bottom (D) until the corner sits directly below the spot where it belongs. Its three colors tell you where: a white-red-green corner goes between the white, red and green centers.</li>
+  <li>Turn the whole cube so that spot is at the <strong>front right</strong> of the top layer.</li>
+  <li>Repeat <strong>R’ D’ R D</strong> until the corner drops into place with white facing up. It takes 2, 4 or 6 times, depending on how the corner is twisted.</li>
+  <li>Do the same for the other three corners.</li>
+</ol>
+
+<p>If a white corner is stuck in the top layer in the wrong spot or twisted wrong, hold it at front right and do R’ D’ R D once. That moves it down to the bottom layer, where step 1 picks it up.</p>
+
+<p>When you finish, the whole white face is done, and each side shows a matching row of three across its top.</p>
+
+<h2 id="step-3-fill-in-the-middle-layer">Step 3: Fill in the middle layer</h2>
+
+<p>Turn the cube over so <strong>white is on the bottom and yellow is on top</strong>, and keep it that way for the rest of the solve. Now place the four middle-layer edges, which are the edges with no yellow on them.</p>
+
+<ol>
+  <li>Find an edge in the top layer with no yellow.</li>
+  <li>Turn the top (U) until that edge’s front color matches the front center below it. Turn the whole cube if needed so this is the face toward you. The edge and center now form an upside-down T.</li>
+  <li>Look at the edge’s top color. It tells you which way the edge needs to go.
+    <ul>
+      <li>It matches the <strong>right</strong> center: do <strong>U R U’ R’ U’ F’ U F</strong></li>
+      <li>It matches the <strong>left</strong> center: do <strong>U’ L’ U L U F U’ F’</strong></li>
+    </ul>
+  </li>
+  <li>Repeat for the remaining edges.</li>
+</ol>
+
+<p>If an edge is already in the middle layer but in the wrong slot or flipped, hold that slot at front right and do the right-hand sequence once with any yellow edge. That pops the stuck edge up to the top layer, where you can place it properly.</p>
+
+<h2 id="step-4-make-the-yellow-cross">Step 4: Make the yellow cross</h2>
+
+<p>Use <strong>F R U R’ U’ F’</strong> to get all four yellow edges facing up. Ignore the yellow corners for now.</p>
+
+<p>Look at the top face and see which shape the yellow edges make. Hold the cube as shown, do the sequence, and you move to the next shape:</p>
+
+<ol>
+  <li><strong>Dot</strong> (only the center is yellow): do it from any angle. You get an L.</li>
+  <li><strong>L shape</strong>: turn the top so the L’s two arms point to the <strong>back and left</strong>, so it looks like ┘ in the top-left of the face. Do the sequence. You get a line.</li>
+  <li><strong>Line</strong>: turn the top so the line runs <strong>left to right</strong>. Do the sequence. You get the cross.</li>
+</ol>
+
+<p>If you already see a cross, skip ahead.</p>
+
+<h2 id="step-5-line-up-the-yellow-edges-with-their-sides">Step 5: Line up the yellow edges with their sides</h2>
+
+<p>Now match each yellow edge’s side color to the center below it, using <strong>R U R’ U R U2 R’ U</strong>. Speedcubers call this sequence the Sune.</p>
+
+<ol>
+  <li>Turn the top (U) until at least two edges match their side centers.</li>
+  <li>If the two matching edges are <strong>next to each other</strong>, hold the cube so they are at the <strong>back and right</strong>. Do the sequence once, and all four edges match.</li>
+  <li>If the two matching edges are <strong>across from each other</strong>, do the sequence once from any angle. Then go back to step 1, and you will find an adjacent pair.</li>
+</ol>
+
+<p>If all four already match after turning the top, skip ahead.</p>
+
+<h2 id="step-6-move-the-yellow-corners-to-their-spots">Step 6: Move the yellow corners to their spots</h2>
+
+<p>Get each yellow corner into its correct position using <strong>U R U’ L’ U R’ U’ L</strong>. At this stage a corner can still be twisted. It only has to sit between the three centers that match its colors.</p>
+
+<ol>
+  <li>Look for a corner that is already in its correct spot, even if it is twisted.</li>
+  <li>Hold the cube so that corner is at the <strong>front right</strong> of the top layer, and do the sequence. The other three corners rotate around among themselves, and the front-right one stays put.</li>
+  <li>Repeat until all four corners are in their spots. It usually takes one or two times.</li>
+</ol>
+
+<p>If no corner is in its correct spot, do the sequence once from any angle. After that, one corner will be, and you can continue from step 2.</p>
+
+<h2 id="step-7-twist-the-yellow-corners-to-finish">Step 7: Twist the yellow corners to finish</h2>
+
+<p>The last step reuses <strong>R’ D’ R D</strong> from Step 2 to twist each corner until yellow faces up.</p>
+
+<ol>
+  <li>Hold the cube with yellow on top and a twisted corner at the <strong>front right</strong>.</li>
+  <li>Repeat <strong>R’ D’ R D</strong> until that corner’s yellow faces up. It takes 2 or 4 times.</li>
+  <li>Turn <strong>only the top layer (U)</strong> to bring the next twisted corner to the front right. Do not turn the whole cube.</li>
+  <li>Repeat steps 2 and 3 until every corner shows yellow on top.</li>
+  <li>Turn the top layer to line it up with the sides. The cube is solved.</li>
+</ol>
+
+<p>Partway through, the bottom two layers will look badly scrambled. That is normal. They come back on their own once the last corner is twisted, as long as you only turned the top layer between corners.</p>
+
+<h2 id="cheat-sheet">Cheat sheet</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Goal</th>
+      <th>Hold the cube</th>
+      <th>Sequence</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Flip a cross edge</td>
+      <td>White on top, flipped edge at front</td>
+      <td>F’ U L’ U’</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Place a white corner</td>
+      <td>White on top, target spot at front right</td>
+      <td>R’ D’ R D (repeat)</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Middle edge to the right</td>
+      <td>Yellow on top, edge matched to front center</td>
+      <td>U R U’ R’ U’ F’ U F</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Middle edge to the left</td>
+      <td>Yellow on top, edge matched to front center</td>
+      <td>U’ L’ U L U F U’ F’</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Yellow cross</td>
+      <td>L at back and left, or line left to right</td>
+      <td>F R U R’ U’ F’</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Line up yellow edges</td>
+      <td>Matching pair at back and right</td>
+      <td>R U R’ U R U2 R’ U</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Place yellow corners</td>
+      <td>Correct corner at front right</td>
+      <td>U R U’ L’ U R’ U’ L</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Twist yellow corners</td>
+      <td>Twisted corner at front right; turn only U between corners</td>
+      <td>R’ D’ R D (repeat)</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="tips">Tips</h2>
+
+<ul>
+  <li><strong>Go slowly and say the moves out loud.</strong> A single wrong turn mid-sequence is the most common reason a step “stops working.”</li>
+  <li><strong>If a sequence makes a mess</strong>, finish it anyway. Most of these sequences undo their own side effects by the last move.</li>
+  <li><strong>Learn one step at a time.</strong> Get comfortable with Steps 1 to 3 before you memorize the last-layer sequences.</li>
+  <li><strong>Every sequence here is verified.</strong> If a result surprises you, check how you are holding the cube against the table above before you doubt the moves.</li>
+</ul>
+
+<h2 id="bonus-the-superflip">Bonus: the superflip</h2>
+
+<p>The superflip is a cube pattern in which every piece sits in its correct spot but all 12 edges are flipped, and it was the first position proven to need 20 moves, the most any position can need.</p>
+
+<h3 id="what-it-looks-like">What it looks like</h3>
+
+<p>On each face, the center and the four corners match, forming a colored X. Each of the four edge stickers between them shows the color of a neighboring face instead. Nothing is out of place, yet nothing on the edges is right.</p>
+
+<h3 id="the-story">The story</h3>
+
+<p>For decades the big open question about the cube was <strong>God’s Number</strong>: the fewest moves that solve every possible position, counting any turn of a face (including a half turn) as one move. By 1980, mathematicians knew it had to be at least 18, simply because sequences of 17 or fewer moves cannot reach all 43 quintillion positions. That counting argument proved some position needed 18 moves, but it could not point to which one.</p>
+
+<p>The superflip was long suspected to be one of the hardest positions. In 1992, Dik Winter found a way to reach it in 20 moves. Then in January 1995, Michael Reid ran an exhaustive computer search and announced on the Cube Lovers mailing list that no shorter solution exists. That raised the proven minimum for God’s Number from 18 to 20, the first improvement in about 15 years.</p>
+
+<p>Meanwhile, the proven maximum kept falling: 52 moves from Morwen Thistlethwaite in 1981, 29 from Reid in 1995, and 22 by 2008. In July 2010, Tomas Rokicki, Herbert Kociemba, Morley Davidson and John Dethridge closed the gap. Using about 35 CPU-years of idle computer time donated by Google, they showed every position can be solved in 20 moves or fewer. God’s Number is 20, and the superflip was the first proof that it could not be any lower.</p>
+
+<h3 id="make-one-yourself">Make one yourself</h3>
+
+<p>Start with a solved cube, hold it with yellow on top and any color in front, and apply these 20 moves:</p>
+
+<p><strong>U F2 L R F R2 F U2 B R2 F U’ D’ F2 L F’ B R2 U2 L2</strong></p>
+
+<p>This version puts most of the turns on the front face, where you can see what you are doing. Only two turns use the back. It is the well-known superflip sequence with the whole cube turned to a different starting angle, so it gives exactly the same result.</p>
+
+<h4 id="saying-the-moves-out-loud">Saying the moves out loud</h4>
+
+<p>Twenty moves is a lot to keep straight, and saying them out loud helps. Three simple rules cover every move:</p>
+
+<ol>
+  <li><strong>A letter by itself</strong> means turn that face a quarter turn clockwise. “U” means turn the top face clockwise.</li>
+  <li><strong>A prime mark</strong> means counterclockwise: R’ is “R prime.”</li>
+  <li><strong>Add a “2”</strong> for a half turn. R2 means turn the right face twice. Just say “R-two.”</li>
+</ol>
+
+<p>Read the moves in five chunks, one line at a time. If you lose your place, you only have to find your line again.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>U, F2, L, R
+F, R2, F, U2
+B, R2, F, U'
+D', F2, L, F'
+B, R2, U2, L2
+</code></pre></div></div>
+
+<p>This is the same sequence as above, just split into lines.</p>
+
+<p>Two things make the superflip special:</p>
+
+<ul>
+  <li><strong>It is its own reverse.</strong> Do the same 20 moves again and the cube returns to solved, which also makes it an easy way to check your work.</li>
+  <li><strong>It looks the same from every angle.</strong> Turn the whole cube any way you like and you still see the superflip. Mathematicians describe this by saying it commutes with every other position.</li>
+</ul>
+
+<p>After learning the seven steps above, try solving a superflip with the beginner’s method. It takes far more than 20 moves, which shows just how efficient the optimal solution is.</p>
+
+<h2 id="sources">Sources</h2>
+
+<ul>
+  <li><a href="https://en.wikipedia.org/wiki/Optimal_solutions_for_Rubik%27s_Cube">Optimal solutions for the Rubik’s Cube</a>, Wikipedia</li>
+  <li><a href="https://www.math.rwth-aachen.de/~Martin.Schoenert/Cube-Lovers/michael_reid__superflip_requires_20_face_turns.html">Superflip requires 20 face turns</a>, Michael Reid, Cube Lovers, 18 January 1995</li>
+  <li><a href="https://cube20.org/">God’s Number is 20</a>, cube20.org</li>
+</ul>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Life &amp; Leisure" /><category term="rubiks-cube" /><category term="puzzles" /><category term="games" /><category term="how-to" /><category term="superflip" /><summary type="html"><![CDATA[Solve a standard 3x3 Rubik's Cube in seven steps with eight short move sequences, plus the story of the superflip, the first position proven to need 20 moves.]]></summary></entry><entry><title type="html">Windows Shell Shortcuts: Every shell: Folder Alias in One Place</title><link href="https://pspowell.github.io/2026/12/20/windows-shell-folder-shortcuts.html" rel="alternate" type="text/html" title="Windows Shell Shortcuts: Every shell: Folder Alias in One Place" /><published>2026-12-20T16:30:00+00:00</published><updated>2026-12-20T16:30:00+00:00</updated><id>https://pspowell.github.io/2026/12/20/windows-shell-folder-shortcuts</id><content type="html" xml:base="https://pspowell.github.io/2026/12/20/windows-shell-folder-shortcuts.html"><![CDATA[<p>Windows hides a lot of useful folders several layers deep, under names like <code class="language-plaintext highlighter-rouge">C:\Users\You\AppData\Roaming\Microsoft\Windows\Start Menu\Programs</code>. Nobody wants to type that.</p>
+
+<p>Microsoft gave most of these folders a short nickname that starts with <code class="language-plaintext highlighter-rouge">shell:</code>. If you type <code class="language-plaintext highlighter-rouge">shell:startup</code>, Windows opens the folder of programs that start when you sign in, wherever that folder happens to be on your PC. The nickname always lands in the right place, even if your Documents folder lives in OneDrive or on another drive.</p>
+
+<h2 id="how-to-use-them">How to use them</h2>
+
+<p>There are three easy ways:</p>
+
+<ol>
+  <li><strong>Run box:</strong> press <strong>Windows key + R</strong>, type the shortcut (for example <code class="language-plaintext highlighter-rouge">shell:downloads</code>) and press <strong>Enter</strong>.</li>
+  <li><strong>File Explorer:</strong> click in the address bar at the top, type the shortcut and press <strong>Enter</strong>.</li>
+  <li><strong>A desktop shortcut:</strong> right-click the desktop, choose <strong>New &gt; Shortcut</strong>, and for the location type <code class="language-plaintext highlighter-rouge">explorer.exe shell:startup</code> (or any other one). Now it’s one double-click away.</li>
+</ol>
+
+<p>Capital letters don’t matter, so <code class="language-plaintext highlighter-rouge">shell:Startup</code> and <code class="language-plaintext highlighter-rouge">shell:startup</code> both work. Names that have spaces in them, like <code class="language-plaintext highlighter-rouge">shell:my pictures</code>, are typed with the space included.</p>
+
+<h2 id="the-ones-most-people-actually-need">The ones most people actually need</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>What it opens</th>
+      <th>Why you’d use it</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:startup</code></td>
+      <td>Programs that start when <strong>you</strong> sign in</td>
+      <td>Stop or add a program at startup</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common startup</code></td>
+      <td>Programs that start for <strong>every</strong> user</td>
+      <td>Same, for everyone on the PC</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:programs</code></td>
+      <td>Your Start menu programs folder</td>
+      <td>Add, rename or remove a Start menu item</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common programs</code></td>
+      <td>Start menu programs for all users</td>
+      <td>Same, for everyone</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:appsfolder</code></td>
+      <td>Every installed app, Store apps included</td>
+      <td>Make a desktop shortcut for any app</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:downloads</code></td>
+      <td>Downloads</td>
+      <td>Find what you just downloaded</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:sendto</code></td>
+      <td>The right-click <strong>Send to</strong> menu</td>
+      <td>Add your own Send to destinations</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:fonts</code></td>
+      <td>Installed fonts</td>
+      <td>Install or remove a font</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:recyclebinfolder</code></td>
+      <td>Recycle Bin</td>
+      <td>Open it without the desktop icon</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:recent</code></td>
+      <td>Recently opened files</td>
+      <td>Find a file you had open yesterday</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:appdata</code></td>
+      <td>AppData\Roaming</td>
+      <td>Where many programs keep their settings</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:local appdata</code></td>
+      <td>AppData\Local</td>
+      <td>Larger program data and caches</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="your-personal-folders">Your personal folders</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>Opens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:profile</code></td>
+      <td>Your user folder (C:\Users\YourName)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:desktop</code></td>
+      <td>Desktop</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:personal</code></td>
+      <td>Documents (the odd name is left over from “My Documents”)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:downloads</code></td>
+      <td>Downloads</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:my pictures</code></td>
+      <td>Pictures</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:my music</code></td>
+      <td>Music</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:my video</code></td>
+      <td>Videos</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:camera roll</code></td>
+      <td>Camera Roll (photos from the Camera app)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:screenshots</code></td>
+      <td>Screenshots (Windows key + Print Screen saves here)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:captures</code></td>
+      <td>Game Bar and Snipping Tool video captures</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:saved pictures</code></td>
+      <td>Saved Pictures</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:favorites</code></td>
+      <td>Internet Explorer–style favorites</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:links</code></td>
+      <td>The Links folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:contacts</code></td>
+      <td>Contacts</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:searches</code></td>
+      <td>Saved searches</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:savedgames</code></td>
+      <td>Saved Games</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:accountpictures</code></td>
+      <td>Your account pictures</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="onedrive">OneDrive</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>Opens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:onedrive</code></td>
+      <td>Your OneDrive folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:onedrivedocuments</code></td>
+      <td>OneDrive\Documents</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:onedrivepictures</code></td>
+      <td>OneDrive\Pictures</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:onedrivemusic</code></td>
+      <td>OneDrive\Music</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:onedrivecameraroll</code></td>
+      <td>OneDrive camera roll</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="shared-public-folders">Shared (Public) folders</h2>
+
+<p>These are visible to everyone who uses the PC.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>Opens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:public</code></td>
+      <td>C:\Users\Public</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common desktop</code></td>
+      <td>Public Desktop (icons every user sees)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common documents</code></td>
+      <td>Public Documents</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:commondownloads</code></td>
+      <td>Public Downloads</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:commonpictures</code></td>
+      <td>Public Pictures</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:commonmusic</code></td>
+      <td>Public Music</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:commonvideo</code></td>
+      <td>Public Videos</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:publicaccountpictures</code></td>
+      <td>Public account pictures</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:publiclibraries</code></td>
+      <td>Public libraries</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="libraries">Libraries</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>Opens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:libraries</code></td>
+      <td>All libraries</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:documentslibrary</code></td>
+      <td>Documents library</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:pictureslibrary</code></td>
+      <td>Pictures library</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:musiclibrary</code></td>
+      <td>Music library</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:videoslibrary</code></td>
+      <td>Videos library</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:camerarolllibrary</code></td>
+      <td>Camera Roll library</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:savedpictureslibrary</code></td>
+      <td>Saved Pictures library</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="start-menu-taskbar-and-app-folders">Start menu, taskbar and app folders</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>Opens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:start menu</code></td>
+      <td>Your Start menu root</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common start menu</code></td>
+      <td>Start menu root for all users</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:programs</code></td>
+      <td>Your Start menu programs</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common programs</code></td>
+      <td>All-users Start menu programs</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:startup</code></td>
+      <td>Your startup programs</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common startup</code></td>
+      <td>All-users startup programs</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:administrative tools</code></td>
+      <td>Your Windows Tools shortcuts</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common administrative tools</code></td>
+      <td>Windows Tools for all users</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:appsfolder</code></td>
+      <td>Applications (every installed app)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:quick launch</code></td>
+      <td>Quick Launch folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:user pinned</code></td>
+      <td>Pinned taskbar and Start items</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:implicitappshortcuts</code></td>
+      <td>Shortcuts Windows creates for apps</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:application shortcuts</code></td>
+      <td>Store app shortcut data</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:sendto</code></td>
+      <td>Send to menu</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:templates</code></td>
+      <td>Your “New” file templates</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common templates</code></td>
+      <td>Templates for all users</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:nethood</code></td>
+      <td>Network shortcuts</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:printhood</code></td>
+      <td>Printer shortcuts</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="windows-and-program-folders">Windows and program folders</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>Opens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:windows</code></td>
+      <td>C:\Windows</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:system</code></td>
+      <td>C:\Windows\System32</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:systemx86</code></td>
+      <td>C:\Windows\SysWOW64 (32-bit system files)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:fonts</code></td>
+      <td>C:\Windows\Fonts</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:resourcedir</code></td>
+      <td>C:\Windows\Resources (themes)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:programfiles</code></td>
+      <td>C:\Program Files</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:programfilesx86</code></td>
+      <td>C:\Program Files (x86)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:programfilescommon</code></td>
+      <td>Program Files\Common Files</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:programfilescommonx86</code></td>
+      <td>Program Files (x86)\Common Files</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:userprogramfiles</code></td>
+      <td>Programs installed just for you (AppData\Local\Programs)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:appdata</code></td>
+      <td>AppData\Roaming</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:local appdata</code></td>
+      <td>AppData\Local</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:localappdatalow</code></td>
+      <td>AppData\LocalLow</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:common appdata</code></td>
+      <td>C:\ProgramData</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:cache</code></td>
+      <td>Internet cache files</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:cookies</code></td>
+      <td>Cookies</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:history</code></td>
+      <td>Browsing history folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:cd burning</code></td>
+      <td>Files waiting to be burned to disc</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:credentialmanager</code></td>
+      <td>Saved credential files</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:cryptokeys</code></td>
+      <td>Encryption keys</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:systemcertificates</code></td>
+      <td>Certificates</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="virtual-folders-places-that-arent-real-folders">“Virtual” folders: places that aren’t real folders</h2>
+
+<p>These open Windows windows rather than folders on the disk.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>Opens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:mycomputerfolder</code></td>
+      <td>This PC</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:networkplacesfolder</code></td>
+      <td>Network</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:controlpanelfolder</code></td>
+      <td>Control Panel</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:printersfolder</code></td>
+      <td>Printers</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:recyclebinfolder</code></td>
+      <td>Recycle Bin</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:connectionsfolder</code></td>
+      <td>Network Connections (adapters)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:changeremoveprogramsfolder</code></td>
+      <td>Programs and Features (uninstall)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:appupdatesfolder</code></td>
+      <td>Installed Updates</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:synccenterfolder</code></td>
+      <td>Sync Center</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:usersfilesfolder</code></td>
+      <td>Your user folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:userslibrariesfolder</code></td>
+      <td>Libraries</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">shell:searchhomefolder</code></td>
+      <td>Search results window</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="bonus-god-mode">Bonus: “God Mode”</h2>
+
+<p>This one uses a long code instead of a name, but it’s worth knowing. Type it into the Run box:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>shell:::{ED7BA470-8E54-465E-825C-99712043E01C}
+</code></pre></div></div>
+
+<p>It opens a single window listing <strong>every</strong> Control Panel setting, about 200 of them, grouped by topic. It’s handy when you know a setting exists but can’t remember where Microsoft put it.</p>
+
+<h2 id="get-the-exact-list-for-your-own-pc">Get the exact list for your own PC</h2>
+
+<p>The list changes a little between Windows versions and depends on what’s installed. For example, older ones like <code class="language-plaintext highlighter-rouge">shell:homegroupfolder</code> are gone in Windows 11. To see every name your PC actually has, open <strong>PowerShell</strong> and paste this:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">Get-ChildItem</span><span class="w"> </span><span class="s1">'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\FolderDescriptions'</span><span class="w"> </span><span class="o">|</span><span class="w">
+  </span><span class="n">ForEach-Object</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="p">(</span><span class="n">Get-ItemProperty</span><span class="w"> </span><span class="bp">$_</span><span class="o">.</span><span class="nf">PSPath</span><span class="p">)</span><span class="o">.</span><span class="nf">Name</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">Sort-Object</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Every name it prints works after <code class="language-plaintext highlighter-rouge">shell:</code>. If one of the shortcuts above doesn’t open on your PC, it isn’t on your version of Windows. That’s harmless: Windows just shows a “can’t find” message.</p>]]></content><author><name>Preston Powell</name><email>pspowell@gmail.com</email></author><category term="Windows &amp; PC Help" /><category term="windows-11" /><category term="file-explorer" /><category term="shell-commands" /><category term="shortcuts" /><category term="run-dialog" /><summary type="html"><![CDATA[Windows has a hidden set of nicknames that jump straight to folders like Startup, Fonts or your Start menu. Here's the full list, and how to use them.]]></summary></entry></feed>

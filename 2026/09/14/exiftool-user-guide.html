@@ -1,0 +1,1080 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>ExifTool User Guide | Highland Services</title>
+<meta name="description" content="ExifTool by Phil Harvey is the standard command-line tool for reading, writing, and editing metadata (EXIF, IPTC, XMP, and more) in image, video, PDF, and audio files. As of this writing, the current production release…">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="ExifTool User Guide">
+<meta property="og:url" content="https://pspowell.github.io/2026/09/14/exiftool-user-guide.html">
+
+
+  <meta property="og:description" content="ExifTool by Phil Harvey is the standard command-line tool for reading, writing, and editing metadata (EXIF, IPTC, XMP, and more) in image, video, PDF, and audio files. As of this writing, the current production release…">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="ExifTool User Guide">
+  <meta name="twitter:description" content="ExifTool by Phil Harvey is the standard command-line tool for reading, writing, and editing metadata (EXIF, IPTC, XMP, and more) in image, video, PDF, and audio files. As of this writing, the current production release…">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/09/14/exiftool-user-guide.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-09-14T13:13:27+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/09/14/exiftool-user-guide.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="ExifTool User Guide">
+    <meta itemprop="description" content="ExifTool by Phil Harvey is the standard command-line tool for reading, writing, and editing metadata (EXIF, IPTC, XMP, and more) in image, video, PDF, and audio files. As of this writing, the current production release…">
+    <meta itemprop="datePublished" content="2026-09-14T13:13:27+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/09/14/exiftool-user-guide.html" itemprop="url">ExifTool User Guide
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-09-14T13:13:27+00:00">September 14, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          3 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#overview">Overview</a></li><li><a href="#installation">Installation</a><ul><li><a href="#windows">Windows</a></li><li><a href="#macos">macOS</a></li><li><a href="#linux">Linux</a></li></ul></li><li><a href="#basic-usage">Basic Usage</a><ul><li><a href="#read-all-metadata-from-a-file">Read all metadata from a file</a></li><li><a href="#read-specific-tags">Read specific tags</a></li><li><a href="#read-metadata-for-every-file-in-a-directory">Read metadata for every file in a directory</a></li></ul></li><li><a href="#output-formatting">Output Formatting</a></li><li><a href="#writing-and-editing-tags">Writing and Editing Tags</a><ul><li><a href="#set-a-single-tag">Set a single tag</a></li><li><a href="#set-multiple-tags-at-once">Set multiple tags at once</a></li><li><a href="#copy-metadata-from-one-file-to-another">Copy metadata from one file to another</a></li><li><a href="#remove-all-metadata">Remove all metadata</a></li><li><a href="#remove-metadata-but-keep-a-few-tags">Remove metadata but keep a few tags</a></li><li><a href="#apply-changes-to-every-file-in-a-folder">Apply changes to every file in a folder</a></li></ul></li><li><a href="#working-with-dates-and-times">Working with Dates and Times</a><ul><li><a href="#view-all-datetime-tags">View all date/time tags</a></li><li><a href="#shift-all-dates-by-a-fixed-offset-eg-camera-clock-was-wrong">Shift all dates by a fixed offset (e.g., camera clock was wrong)</a></li><li><a href="#set-the-files-modification-date-from-exif-datetimeoriginal">Set the file’s modification date from EXIF DateTimeOriginal</a></li></ul></li><li><a href="#batch-renaming-files-by-date-taken">Batch Renaming Files by Date Taken</a></li><li><a href="#gps-and-location-data">GPS and Location Data</a><ul><li><a href="#view-gps-coordinates">View GPS coordinates</a></li><li><a href="#remove-gps-data-useful-before-sharing-photos-publicly">Remove GPS data (useful before sharing photos publicly)</a></li><li><a href="#geotag-photos-from-a-gpx-track-log">Geotag photos from a GPX track log</a></li></ul></li><li><a href="#common-tag-groups">Common Tag Groups</a></li><li><a href="#useful-one-liners">Useful One-Liners</a></li><li><a href="#config-files">Config Files</a></li><li><a href="#reference">Reference</a></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="overview">Overview</h2>
+
+<p><a href="https://exiftool.org">ExifTool</a> by Phil Harvey is the standard command-line tool for reading, writing, and editing metadata (EXIF, IPTC, XMP, and more) in image, video, PDF, and audio files. As of this writing, the current production release is <strong>13.55</strong>, with newer point releases (up through 13.59) available as they roll out — check <a href="https://exiftool.org/history.html">exiftool.org/history.html</a> for the latest before installing.</p>
+
+<h2 id="installation">Installation</h2>
+
+<h3 id="windows">Windows</h3>
+
+<ol>
+  <li>Download the Windows Executable zip from <a href="https://exiftool.org">exiftool.org</a>.</li>
+  <li>Extract it, and rename <code class="language-plaintext highlighter-rouge">exiftool(-k).exe</code> to <code class="language-plaintext highlighter-rouge">exiftool.exe</code>.</li>
+  <li>Move <code class="language-plaintext highlighter-rouge">exiftool.exe</code> into a folder on your <code class="language-plaintext highlighter-rouge">PATH</code> (e.g., <code class="language-plaintext highlighter-rouge">C:\Windows</code> or a dedicated <code class="language-plaintext highlighter-rouge">C:\Tools</code> folder added to <code class="language-plaintext highlighter-rouge">PATH</code>).</li>
+  <li>
+    <p>Confirm it works:</p>
+
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool -ver
+</code></pre></div>    </div>
+  </li>
+</ol>
+
+<h3 id="macos">macOS</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>brew <span class="nb">install </span>exiftool
+</code></pre></div></div>
+
+<p>Or download the macOS <code class="language-plaintext highlighter-rouge">.pkg</code> installer from exiftool.org.</p>
+
+<h3 id="linux">Linux</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Debian/Ubuntu</span>
+<span class="nb">sudo </span>apt <span class="nb">install </span>libimage-exiftool-perl
+
+<span class="c"># Fedora</span>
+<span class="nb">sudo </span>dnf <span class="nb">install </span>perl-Image-ExifTool
+</code></pre></div></div>
+
+<p>To get the latest version directly from source instead of a distro package:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl <span class="nt">-LO</span> https://exiftool.org/Image-ExifTool-13.55.tar.gz
+<span class="nb">tar</span> <span class="nt">-xzf</span> Image-ExifTool-13.55.tar.gz
+<span class="nb">cd </span>Image-ExifTool-13.55
+perl Makefile.PL
+make <span class="nb">test
+sudo </span>make <span class="nb">install</span>
+</code></pre></div></div>
+
+<h2 id="basic-usage">Basic Usage</h2>
+
+<h3 id="read-all-metadata-from-a-file">Read all metadata from a file</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool photo.jpg
+</code></pre></div></div>
+
+<h3 id="read-specific-tags">Read specific tags</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-DateTimeOriginal</span> <span class="nt">-Model</span> <span class="nt">-LensModel</span> photo.jpg
+</code></pre></div></div>
+
+<h3 id="read-metadata-for-every-file-in-a-directory">Read metadata for every file in a directory</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool /path/to/folder
+</code></pre></div></div>
+
+<p>Add <code class="language-plaintext highlighter-rouge">-r</code> to recurse into subfolders:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-r</span> /path/to/folder
+</code></pre></div></div>
+
+<h2 id="output-formatting">Output Formatting</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Flag</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-s</code></td>
+      <td>Short tag names (no descriptions)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-s3</code></td>
+      <td>Values only, no tag names</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-j</code></td>
+      <td>Output as JSON</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-csv</code></td>
+      <td>Output as CSV (good for batch exports)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-X</code></td>
+      <td>Output as XML</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-G</code></td>
+      <td>Show group names (e.g., <code class="language-plaintext highlighter-rouge">EXIF</code>, <code class="language-plaintext highlighter-rouge">XMP</code>, <code class="language-plaintext highlighter-rouge">IPTC</code>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-a</code></td>
+      <td>Allow duplicate tags</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-u</code></td>
+      <td>Show unknown/undefined tags too</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Example — export a folder’s metadata to CSV:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-csv</span> <span class="nt">-r</span> /path/to/folder <span class="o">&gt;</span> metadata.csv
+</code></pre></div></div>
+
+<p>Example — get JSON for scripting:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-j</span> photo.jpg
+</code></pre></div></div>
+
+<h2 id="writing-and-editing-tags">Writing and Editing Tags</h2>
+
+<h3 id="set-a-single-tag">Set a single tag</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-Artist</span><span class="o">=</span><span class="s2">"Preston Powell"</span> photo.jpg
+</code></pre></div></div>
+
+<h3 id="set-multiple-tags-at-once">Set multiple tags at once</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-Artist</span><span class="o">=</span><span class="s2">"Preston Powell"</span> <span class="nt">-Copyright</span><span class="o">=</span><span class="s2">"© 2026 Preston Powell"</span> photo.jpg
+</code></pre></div></div>
+
+<h3 id="copy-metadata-from-one-file-to-another">Copy metadata from one file to another</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-TagsFromFile</span> source.jpg target.jpg
+</code></pre></div></div>
+
+<h3 id="remove-all-metadata">Remove all metadata</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-all</span><span class="o">=</span> photo.jpg
+</code></pre></div></div>
+
+<h3 id="remove-metadata-but-keep-a-few-tags">Remove metadata but keep a few tags</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-all</span><span class="o">=</span> <span class="nt">--DateTimeOriginal</span> <span class="nt">--GPS</span>:all photo.jpg
+</code></pre></div></div>
+
+<h3 id="apply-changes-to-every-file-in-a-folder">Apply changes to every file in a folder</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-Artist</span><span class="o">=</span><span class="s2">"Preston Powell"</span> <span class="nt">-r</span> /path/to/folder
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Note:</strong> By default, ExifTool keeps a backup of the original file (e.g., <code class="language-plaintext highlighter-rouge">photo.jpg_original</code>). Add <code class="language-plaintext highlighter-rouge">-overwrite_original</code> to skip creating backups once you’re confident in your command.</p>
+</blockquote>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-overwrite_original</span> <span class="nt">-Artist</span><span class="o">=</span><span class="s2">"Preston Powell"</span> photo.jpg
+</code></pre></div></div>
+
+<h2 id="working-with-dates-and-times">Working with Dates and Times</h2>
+
+<h3 id="view-all-datetime-tags">View all date/time tags</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-time</span>:all <span class="nt">-a</span> <span class="nt">-G0</span>:1 photo.jpg
+</code></pre></div></div>
+
+<h3 id="shift-all-dates-by-a-fixed-offset-eg-camera-clock-was-wrong">Shift all dates by a fixed offset (e.g., camera clock was wrong)</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="s2">"-AllDates+=1:0:0 0:15:0"</span> photo.jpg
+</code></pre></div></div>
+
+<p>This shifts by 1 hour, 0 minutes for the date and 15 minutes for the time — adjust as needed.</p>
+
+<h3 id="set-the-files-modification-date-from-exif-datetimeoriginal">Set the file’s modification date from EXIF DateTimeOriginal</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="s2">"-FileModifyDate&lt;DateTimeOriginal"</span> photo.jpg
+</code></pre></div></div>
+
+<h2 id="batch-renaming-files-by-date-taken">Batch Renaming Files by Date Taken</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="s2">"-FileName&lt;DateTimeOriginal"</span> <span class="nt">-d</span> <span class="s2">"%Y-%m-%d_%H%M%S.%%e"</span> /path/to/folder
+</code></pre></div></div>
+
+<p>This renames files like <code class="language-plaintext highlighter-rouge">2026-09-14_143022.jpg</code> based on when the photo was actually taken.</p>
+
+<h2 id="gps-and-location-data">GPS and Location Data</h2>
+
+<h3 id="view-gps-coordinates">View GPS coordinates</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-gpslatitude</span> <span class="nt">-gpslongitude</span> photo.jpg
+</code></pre></div></div>
+
+<h3 id="remove-gps-data-useful-before-sharing-photos-publicly">Remove GPS data (useful before sharing photos publicly)</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-gps</span>:all<span class="o">=</span> photo.jpg
+</code></pre></div></div>
+
+<h3 id="geotag-photos-from-a-gpx-track-log">Geotag photos from a GPX track log</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-geotag</span> track.gpx photo.jpg
+</code></pre></div></div>
+
+<h2 id="common-tag-groups">Common Tag Groups</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Group</th>
+      <th>Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">EXIF</code></td>
+      <td>Camera settings, date/time, lens info</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">IPTC</code></td>
+      <td>Captions, keywords, copyright (news/stock photo standard)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">XMP</code></td>
+      <td>Adobe’s extensible metadata (ratings, keywords, edit history)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">GPS</code></td>
+      <td>Location coordinates and altitude</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Composite</code></td>
+      <td>Calculated tags derived from multiple sources</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">File</code></td>
+      <td>Filesystem-level info (size, permissions, dates)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">MakerNotes</code></td>
+      <td>Manufacturer-specific proprietary data</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>List all tags in a group:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-G1</span> <span class="nt">-a</span> <span class="nt">-s</span> photo.jpg | <span class="nb">grep </span>IPTC
+</code></pre></div></div>
+
+<h2 id="useful-one-liners">Useful One-Liners</h2>
+
+<p><strong>Find all files missing GPS data:</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-if</span> <span class="s1">'not $gpslatitude'</span> <span class="nt">-filename</span> <span class="nt">-r</span> /path/to/folder
+</code></pre></div></div>
+
+<p><strong>List camera models used across a photo library:</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-Model</span> <span class="nt">-r</span> <span class="nt">-csv</span> /path/to/folder | <span class="nb">cut</span> <span class="nt">-d</span>, <span class="nt">-f1</span> | <span class="nb">sort</span> <span class="nt">-u</span>
+</code></pre></div></div>
+
+<p><strong>Extract embedded thumbnail:</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-b</span> <span class="nt">-ThumbnailImage</span> photo.jpg <span class="o">&gt;</span> thumb.jpg
+</code></pre></div></div>
+
+<p><strong>Compare two files’ metadata:</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-a</span> <span class="nt">-G1</span> <span class="nt">-s</span> file1.jpg file2.jpg
+</code></pre></div></div>
+
+<p><strong>Batch add copyright to an entire folder, recursively, no backups:</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-overwrite_original</span> <span class="nt">-r</span> <span class="nt">-Copyright</span><span class="o">=</span><span class="s2">"© 2026 Preston Powell"</span> /path/to/folder
+</code></pre></div></div>
+
+<h2 id="config-files">Config Files</h2>
+
+<p>ExifTool supports a <code class="language-plaintext highlighter-rouge">.ExifTool_config</code> file (placed in your home directory or specified with <code class="language-plaintext highlighter-rouge">-config</code>) to define custom tags, shortcuts, and print conversions. Useful for repeatable workflows — e.g., a shortcut tag that pulls your most-used fields in one command.</p>
+
+<p>Example shortcut definition:</p>
+
+<div class="language-perl highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">%</span><span class="nn">Image::ExifTool::UserDefined::</span><span class="nv">Shortcuts</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="s">MyShoot</span> <span class="o">=&gt;</span> <span class="p">['</span><span class="s1">Model</span><span class="p">',</span> <span class="p">'</span><span class="s1">LensModel</span><span class="p">',</span> <span class="p">'</span><span class="s1">DateTimeOriginal</span><span class="p">',</span> <span class="p">'</span><span class="s1">GPSLatitude</span><span class="p">',</span> <span class="p">'</span><span class="s1">GPSLongitude</span><span class="p">'],</span>
+<span class="p">);</span>
+</code></pre></div></div>
+
+<p>Then run:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>exiftool <span class="nt">-MyShoot</span> photo.jpg
+</code></pre></div></div>
+
+<h2 id="reference">Reference</h2>
+
+<ul>
+  <li>Official site: <a href="https://exiftool.org">https://exiftool.org</a></li>
+  <li>Full tag name reference: <a href="https://exiftool.org/TagNames/">https://exiftool.org/TagNames/</a></li>
+  <li>FAQ: <a href="https://exiftool.org/faq.html">https://exiftool.org/faq.html</a></li>
+  <li>Version history / changelog: <a href="https://exiftool.org/history.html">https://exiftool.org/history.html</a></li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#command-line" class="page__taxonomy-item p-category" rel="tag">command-line</a><span class="sep">, </span>
+    
+      <a href="/tags/#metadata" class="page__taxonomy-item p-category" rel="tag">metadata</a><span class="sep">, </span>
+    
+      <a href="/tags/#photography" class="page__taxonomy-item p-category" rel="tag">photography</a><span class="sep">, </span>
+    
+      <a href="/tags/#tools" class="page__taxonomy-item p-category" rel="tag">tools</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#windows-pc-help" class="page__taxonomy-item p-category" rel="tag">Windows & PC Help</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-09-14T13:13:27+00:00">September 14, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=ExifTool+User+Guide%20https%3A%2F%2Fpspowell.github.io%2F2026%2F09%2F14%2Fexiftool-user-guide.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F09%2F14%2Fexiftool-user-guide.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/09/14/exiftool-user-guide.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=ExifTool+User+Guide%20https%3A%2F%2Fpspowell.github.io%2F2026%2F09%2F14%2Fexiftool-user-guide.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/09/14/fix-google-takeout-photo-dates.html" class="pagination--pager" title="Fixing Date Taken/Modified on Google Takeout Photos with ExifTool">Previous</a>
+    
+    
+      <a href="/2026/09/25/bringing-an-old-tractor-back-into-service.html" class="pagination--pager" title="Bringing an Old Tractor Back Into Service">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

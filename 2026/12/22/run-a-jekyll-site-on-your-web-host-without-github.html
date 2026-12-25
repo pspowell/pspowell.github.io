@@ -1,0 +1,1098 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Run a Jekyll Site on Your Web Host, Without GitHub | Highland Services</title>
+<meta name="description" content="One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on your PC. No GitHub account needed.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Run a Jekyll Site on Your Web Host, Without GitHub">
+<meta property="og:url" content="https://pspowell.github.io/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html">
+
+
+  <meta property="og:description" content="One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on your PC. No GitHub account needed.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Run a Jekyll Site on Your Web Host, Without GitHub">
+  <meta name="twitter:description" content="One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on your PC. No GitHub account needed.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-12-22T19:30:00+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Run a Jekyll Site on Your Web Host, Without GitHub">
+    <meta itemprop="description" content="One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on your PC. No GitHub account needed.">
+    <meta itemprop="datePublished" content="2026-12-22T19:30:00+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" itemprop="url">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#two-options">Two Options</a></li><li><a href="#what-you-need-first">What You Need First</a></li><li><a href="#set-it-up">Set It Up</a></li><li><a href="#option-a-server-only">Option A: Server Only</a></li><li><a href="#option-b-with-a-pc">Option B: With a PC</a></li><li><a href="#everyday-commands-on-the-server">Everyday Commands on the Server</a></li><li><a href="#back-it-up">Back It Up</a></li><li><a href="#remove-it-or-start-over">Remove It or Start Over</a></li><li><a href="#what-the-script-sets-up">What the Script Sets Up</a></li><li><a href="#snags-on-older-servers">Snags on Older Servers</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>Most Jekyll guides send your site through GitHub. You don’t have to. If your web host uses cPanel and offers SSH or Terminal, the hosting account can hold the site’s files and history, build the pages and publish them, all by itself.</p>
+
+<p>This guide has one setup script and two ways to work afterward: entirely in your browser, or with a copy on your PC.</p>
+
+<h2 id="two-options">Two Options</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>Option A: Server only</th>
+      <th>Option B: With a PC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>What you install</td>
+      <td>Nothing</td>
+      <td>WSL and Jekyll on the PC</td>
+    </tr>
+    <tr>
+      <td>Where you edit</td>
+      <td>cPanel’s File Manager</td>
+      <td>Your PC</td>
+    </tr>
+    <tr>
+      <td>How you check a change first</td>
+      <td>A private, password-protected preview page</td>
+      <td><code class="language-plaintext highlighter-rouge">jserve</code>, on your own PC</td>
+    </tr>
+    <tr>
+      <td>How you publish</td>
+      <td><code class="language-plaintext highlighter-rouge">site publish</code></td>
+      <td><code class="language-plaintext highlighter-rouge">jpub</code></td>
+    </tr>
+    <tr>
+      <td>Best for</td>
+      <td>Simple sites, and owners who just want a browser</td>
+      <td>Frequent or larger changes</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The setup script is the same for both. It asks which one you want.</p>
+
+<h2 id="what-you-need-first">What You Need First</h2>
+
+<ol>
+  <li><strong>A cPanel hosting account</strong> with the domain pointed at it.</li>
+  <li><strong>A way to type commands on the server.</strong> In cPanel, look under <strong>Advanced</strong> for <strong>Terminal</strong>. If it isn’t there, ask your host to turn on Terminal and SSH.</li>
+  <li><strong>Anything worth keeping from the old site.</strong> The script can save a copy of the old files, but not a WordPress database. Export that in cPanel first if you want it.</li>
+</ol>
+
+<h2 id="set-it-up">Set It Up</h2>
+
+<p>Open <strong>Terminal</strong> in cPanel and paste these lines:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+curl <span class="nt">-fsSL</span> https://www.highserv.com/assets/scripts/setup-jekyll-cpanel.sh <span class="nt">-o</span> ~/setup-jekyll-cpanel.sh
+bash ~/setup-jekyll-cpanel.sh
+</code></pre></div></div>
+
+<p>It asks about:</p>
+
+<ol>
+  <li>the domain</li>
+  <li>the site’s title</li>
+  <li>whether the main address has <code class="language-plaintext highlighter-rouge">www</code></li>
+  <li>where you’ll edit: on the server or on a PC</li>
+  <li>whether to go live when it’s finished, or stop at a dry run</li>
+  <li>what to do with any files already in the web folder: save a copy, delete them, or stop</li>
+</ol>
+
+<p>If you’ll edit on the server, it also asks you to choose a password for the private preview page.</p>
+
+<p>You then see a summary, and nothing changes until you type <code class="language-plaintext highlighter-rouge">yes</code>. After that it runs on its own. <strong>On an older server it can take 10 minutes or more</strong>, because some parts have to be built there. You can close the window and check on it later:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bash ~/.jekyll-setup/setup.sh <span class="nt">--status</span>
+</code></pre></div></div>
+
+<p>It finishes with a short report. <code class="language-plaintext highlighter-rouge">PASS</code> means that part was tested and works. <code class="language-plaintext highlighter-rouge">CHECK</code> means something needs a look, and says what to do.</p>
+
+<p class="notice--info"><strong>If it stops partway,</strong> it says which step failed. Fix the problem and run it again. Finished steps are skipped.</p>
+
+<h2 id="option-a-server-only">Option A: Server Only</h2>
+
+<p>Your site’s files are in <code class="language-plaintext highlighter-rouge">sites/</code>, in a folder named after the domain. For example.com, that’s <code class="language-plaintext highlighter-rouge">sites/example</code>.</p>
+
+<ol>
+  <li><strong>Edit</strong> a file in cPanel’s <strong>File Manager</strong>. The home page is <code class="language-plaintext highlighter-rouge">index.md</code>.</li>
+  <li>
+    <p><strong>Preview</strong> it. In Terminal, run:</p>
+
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>site preview
+</code></pre></div>    </div>
+
+    <p>Then open <code class="language-plaintext highlighter-rouge">https://YOUR-DOMAIN/preview/</code> and sign in with the user name <code class="language-plaintext highlighter-rouge">preview</code> and the password you chose.</p>
+  </li>
+  <li>
+    <p><strong>Publish</strong> it when you’re happy:</p>
+
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>site publish <span class="s2">"Changed the opening hours"</span>
+</code></pre></div>    </div>
+  </li>
+</ol>
+
+<h2 id="option-b-with-a-pc">Option B: With a PC</h2>
+
+<p>You need Jekyll on the PC (<a href="/2026/11/14/installing-jekyll-on-wsl.html">Installing Jekyll on WSL</a>), your <a href="/2026/11/14/installing-jekyll-on-wsl.html#authorize-your-ssh-key-in-cpanel">SSH key authorized in cPanel</a>, and an <a href="/2026/11/14/installing-jekyll-on-wsl.html#add-a-nickname-and-a-deploy-file">SSH nickname</a> for the server.</p>
+
+<p>Copy the site to your PC once. The setup report shows these lines with your site’s name filled in; <code class="language-plaintext highlighter-rouge">SITE</code> is your SSH nickname:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+git clone SITE:repos/example.git ~/dev/example <span class="o">&amp;&amp;</span> <span class="nb">cd</span> ~/dev/example
+bundle config <span class="nb">set</span> <span class="nt">--local</span> path vendor/bundle <span class="o">&amp;&amp;</span> bundle <span class="nb">install</span>
+</code></pre></div></div>
+
+<p>After that:</p>
+
+<ol>
+  <li><strong>Get the latest version:</strong> <code class="language-plaintext highlighter-rouge">jpull</code></li>
+  <li><strong>Edit</strong> the files on your PC.</li>
+  <li><strong>Preview:</strong> <code class="language-plaintext highlighter-rouge">jserve</code></li>
+  <li><strong>Publish:</strong> <code class="language-plaintext highlighter-rouge">jpub "Changed the opening hours"</code></li>
+</ol>
+
+<p>You’ll see lines starting with <code class="language-plaintext highlighter-rouge">remote:</code> as the server builds the site. The last one says it’s published.</p>
+
+<h2 id="everyday-commands-on-the-server">Everyday Commands on the Server</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Command</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site preview</code></td>
+      <td>Shows your changes on the private preview page (Option A)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site publish "note"</code></td>
+      <td>Saves and publishes your changes (Option A)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site backup</code></td>
+      <td>Saves the site’s full history to one file</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site https</code></td>
+      <td>Sends visitors to the secure address, once the certificate works</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">site live</code></td>
+      <td>Starts publishing for real, if you stopped at a dry run</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>If a page has a mistake that stops the build, the live site stays as it was. Fix the page and publish again.</p>
+
+<h2 id="back-it-up">Back It Up</h2>
+
+<p>Without GitHub, the server may hold the only copy of your site. Run this after any change you’d hate to lose:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>site backup
+</code></pre></div></div>
+
+<p>It saves one file in <code class="language-plaintext highlighter-rouge">site-backups</code> and tests that it can be restored. <strong>Download that file</strong> with File Manager, so there’s a copy somewhere else.</p>
+
+<p>To restore it, run the setup script on the new account, upload the backup file, and then run this with your own file and site names:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+git clone <span class="nt">-b</span> main ~/example-2026-12-22.bundle ~/restored
+git <span class="nt">-C</span> ~/restored push <span class="nt">--force</span> ~/repos/example.git main
+</code></pre></div></div>
+
+<p>If you use Option A, bring your editing folder up to date as well. This discards any unpublished edits in it:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git <span class="nt">-C</span> ~/sites/example fetch <span class="o">&amp;&amp;</span> git <span class="nt">-C</span> ~/sites/example reset <span class="nt">--hard</span> origin/main
+</code></pre></div></div>
+
+<h2 id="remove-it-or-start-over">Remove It or Start Over</h2>
+
+<p>This script undoes the setup and takes the account back to where it started. Run it in cPanel’s Terminal or over SSH:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+curl <span class="nt">-fsSL</span> https://www.highserv.com/assets/scripts/remove-jekyll-cpanel.sh <span class="nt">-o</span> ~/remove-jekyll-cpanel.sh
+bash ~/remove-jekyll-cpanel.sh
+</code></pre></div></div>
+
+<p>It lists everything it’s about to delete, and does nothing unless you type <code class="language-plaintext highlighter-rouge">DELETE</code> in capitals.</p>
+
+<p class="notice--warning"><strong>This can’t be undone.</strong> It deletes the live website, the Git repo with the site’s whole history, your editing folder, Jekyll and all the gems. If you might want the site back, run <code class="language-plaintext highlighter-rouge">site backup</code> and download the file first.</p>
+
+<p>It leaves these alone: your SSH keys, <code class="language-plaintext highlighter-rouge">.well-known</code>, <code class="language-plaintext highlighter-rouge">cgi-bin</code>, folders that belong to your other domains, and anything in <code class="language-plaintext highlighter-rouge">site-backups</code>.</p>
+
+<p>To start over, run the <a href="#set-it-up">setup script</a> again. If you use Option B, rename or delete the old copy on your PC first, because it won’t match the new repo.</p>
+
+<h2 id="what-the-script-sets-up">What the Script Sets Up</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Where</th>
+      <th>What</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/.jekyll-env</code></td>
+      <td>Settings that select Ruby 3 and a private gem folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/.gems33</code> (or similar)</td>
+      <td>Jekyll, the theme and everything they need</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/repos/</code></td>
+      <td>The private Git repo, outside the web folder, with the script that builds and publishes</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/sites/</code></td>
+      <td>Your editing folder (Option A)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/bin/site</code></td>
+      <td>The everyday commands</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/.jekyll-setup/</code></td>
+      <td>Your answers and the setup log</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Three things are never touched when it publishes: <code class="language-plaintext highlighter-rouge">.well-known</code>, which your security certificate uses, <code class="language-plaintext highlighter-rouge">cgi-bin</code>, and folders inside the web folder that belong to your other domains.</p>
+
+<h2 id="snags-on-older-servers">Snags on Older Servers</h2>
+
+<p>I worked this out step by step on a server running 2014-era system software (glibc 2.17 and gcc 4.8). If you’d rather install by hand, or something goes wrong, this is what I ran into. The script handles all of it.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Snag</th>
+      <th>Why</th>
+      <th>Fix</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">ruby -v</code> says 2.0</td>
+      <td>The server’s default Ruby is very old</td>
+      <td>Use the newer one, often in <code class="language-plaintext highlighter-rouge">/opt/alt/ruby33/bin</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">bundle: command not found</code></td>
+      <td>This Ruby doesn’t include Bundler</td>
+      <td>The server doesn’t need it; only the PC does</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">cannot load such file -- bigdecimal</code></td>
+      <td>The host’s Ruby leaves it out</td>
+      <td>Install it. Version 4.1.4 wouldn’t compile; 3.1.9 did</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">eventmachine</code> won’t compile</td>
+      <td>The old compiler uses 1998 C++ rules</td>
+      <td>Tell it to use the 2011 rules</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">GLIBC_2.18 not found</code> from <code class="language-plaintext highlighter-rouge">sass-embedded</code></td>
+      <td>Jekyll’s newer style compiler needs a newer system</td>
+      <td>Use <code class="language-plaintext highlighter-rouge">jekyll-sass-converter</code> 2.2.0, which uses <code class="language-plaintext highlighter-rouge">sassc</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">GLIBC_2.27 not found</code> from <code class="language-plaintext highlighter-rouge">ffi</code></td>
+      <td>The ready-made copy is for newer systems</td>
+      <td>Build it on the server</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Could not open library libsass.so</code></td>
+      <td>It was filed where <code class="language-plaintext highlighter-rouge">sassc</code> doesn’t look</td>
+      <td>Link it into place</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>These are the commands that worked, in order:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>clear
+<span class="nb">cat</span> <span class="o">&gt;</span> ~/.jekyll-env <span class="o">&lt;&lt;</span><span class="sh">'</span><span class="no">END</span><span class="sh">'
+export GEM_HOME="</span><span class="nv">$HOME</span><span class="sh">/.gems33"
+export PATH="</span><span class="nv">$GEM_HOME</span><span class="sh">/bin:/opt/alt/ruby33/bin:</span><span class="nv">$HOME</span><span class="sh">/bin:</span><span class="nv">$PATH</span><span class="sh">"
+export LANG=en_US.UTF-8
+</span><span class="no">END
+</span><span class="nb">.</span> ~/.jekyll-env
+gem <span class="nb">install </span>bigdecimal <span class="nt">-v</span> 3.1.9 <span class="nt">--no-document</span>
+gem <span class="nb">install </span>ffi <span class="nt">-v</span> 1.17.4 <span class="nt">--platform</span> ruby <span class="nt">--no-document</span>
+gem <span class="nb">install </span>eventmachine <span class="nt">-v</span> 1.2.7 <span class="nt">--no-document</span> <span class="nt">--</span> <span class="nt">--with-cxxflags</span><span class="o">=</span><span class="s2">"-O2 -std=gnu++11 -fpermissive"</span>
+gem <span class="nb">install </span>sassc <span class="nt">-v</span> 2.4.0 <span class="nt">--no-document</span> <span class="nt">--minimal-deps</span>
+gem <span class="nb">install </span>jekyll-sass-converter <span class="nt">-v</span> 2.2.0 <span class="nt">--no-document</span> <span class="nt">--minimal-deps</span>
+<span class="nb">ln</span> <span class="nt">-s</span> <span class="s2">"</span><span class="si">$(</span>find <span class="s2">"</span><span class="nv">$GEM_HOME</span><span class="s2">/extensions"</span> <span class="nt">-name</span> libsass.so | <span class="nb">head</span> <span class="nt">-1</span><span class="si">)</span><span class="s2">"</span> <span class="s2">"</span><span class="nv">$GEM_HOME</span><span class="s2">/gems/sassc-2.4.0/lib/sassc/libsass.so"</span>
+gem <span class="nb">install </span>jekyll <span class="nt">-v</span> 4.4.1 <span class="nt">--no-document</span> <span class="nt">--minimal-deps</span>
+gem <span class="nb">install </span>minimal-mistakes-jekyll <span class="nt">-v</span> 4.28.1 <span class="nt">--no-document</span> <span class="nt">--minimal-deps</span>
+jekyll <span class="nt">-v</span>
+</code></pre></div></div>
+
+<p>Load the settings with <code class="language-plaintext highlighter-rouge">. ~/.jekyll-env</code> whenever you run <code class="language-plaintext highlighter-rouge">gem</code> or <code class="language-plaintext highlighter-rouge">jekyll</code> yourself. Otherwise you’ll get the old Ruby and the wrong gem folder.</p>
+
+<p class="notice--info"><strong>Ask your host about a newer server.</strong> The older style compiler still handles the Minimal Mistakes theme, but it no longer gets new features. On a newer server, the script skips these workarounds.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#automation" class="page__taxonomy-item p-category" rel="tag">automation</a><span class="sep">, </span>
+    
+      <a href="/tags/#cpanel" class="page__taxonomy-item p-category" rel="tag">cpanel</a><span class="sep">, </span>
+    
+      <a href="/tags/#git" class="page__taxonomy-item p-category" rel="tag">git</a><span class="sep">, </span>
+    
+      <a href="/tags/#jekyll" class="page__taxonomy-item p-category" rel="tag">jekyll</a><span class="sep">, </span>
+    
+      <a href="/tags/#minimal-mistakes" class="page__taxonomy-item p-category" rel="tag">minimal-mistakes</a><span class="sep">, </span>
+    
+      <a href="/tags/#ruby" class="page__taxonomy-item p-category" rel="tag">ruby</a><span class="sep">, </span>
+    
+      <a href="/tags/#ssh" class="page__taxonomy-item p-category" rel="tag">ssh</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Run+a+Jekyll+Site+on+Your+Web+Host%2C+Without+GitHub%20https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F22%2Frun-a-jekyll-site-on-your-web-host-without-github.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F22%2Frun-a-jekyll-site-on-your-web-host-without-github.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Run+a+Jekyll+Site+on+Your+Web+Host%2C+Without+GitHub%20https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F22%2Frun-a-jekyll-site-on-your-web-host-without-github.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/12/22/launching-a-client-website-in-20-steps.html" class="pagination--pager" title="Launching a Website on Your Own Host: Two Ways to Do It">Previous</a>
+    
+    
+      <a href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" class="pagination--pager" title="All the World’s a Stage, in Modern Prose">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/launching-a-client-website-in-20-steps.html" rel="permalink">Launching a Website on Your Own Host: Two Ways to Do It
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T17:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          14 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Two checklists for replacing an old website with a fast Jekyll site that publishes itself: an easy way that runs entirely in your browser, and one with a loc...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

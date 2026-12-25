@@ -1,0 +1,1256 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>How I migrated to Minimal-Mistakes | Highland Services</title>
+<meta name="description" content="Start to finish: snapshotting a 150-post Jekyll blog, moving it from Minima to Minimal Mistakes without breaking a single link, sorting it into topics, and auto-publishing a second copy to my own cPanel host.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="How I migrated to Minimal-Mistakes">
+<meta property="og:url" content="https://pspowell.github.io/2026/11/15/how-i-migrated-to-minimal-mistakes.html">
+
+
+  <meta property="og:description" content="Start to finish: snapshotting a 150-post Jekyll blog, moving it from Minima to Minimal Mistakes without breaking a single link, sorting it into topics, and auto-publishing a second copy to my own cPanel host.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="How I migrated to Minimal-Mistakes">
+  <meta name="twitter:description" content="Start to finish: snapshotting a 150-post Jekyll blog, moving it from Minima to Minimal Mistakes without breaking a single link, sorting it into topics, and auto-publishing a second copy to my own cPanel host.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/11/15/how-i-migrated-to-minimal-mistakes.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-11-15T21:00:00+00:00">
+
+
+
+  <meta property="article:modified_time" content="2026-12-22T00:00:00+00:00">
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/11/15/how-i-migrated-to-minimal-mistakes.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="How I migrated to Minimal-Mistakes">
+    <meta itemprop="description" content="Start to finish: snapshotting a 150-post Jekyll blog, moving it from Minima to Minimal Mistakes without breaking a single link, sorting it into topics, and auto-publishing a second copy to my own cPanel host.">
+    <meta itemprop="datePublished" content="2026-11-15T21:00:00+00:00">
+    <meta itemprop="dateModified" content="2026-12-22T00:00:00+00:00">
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/11/15/how-i-migrated-to-minimal-mistakes.html" itemprop="url">How I migrated to Minimal-Mistakes
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-11-15T21:00:00+00:00">November 15, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          11 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#the-plan">The Plan</a></li><li><a href="#1-snapshot-the-current-site">1. Snapshot the Current Site</a></li><li><a href="#2-a-local-build-that-matches-github-pages">2. A Local Build That Matches GitHub Pages</a></li><li><a href="#3-work-on-a-branch-preview-side-by-side">3. Work on a Branch, Preview Side by Side</a></li><li><a href="#4-configure-minimal-mistakes">4. Configure Minimal Mistakes</a></li><li><a href="#5-sort-the-posts-into-topics">5. Sort the Posts into Topics</a></li><li><a href="#6-keep-every-old-link-working">6. Keep Every Old Link Working</a></li><li><a href="#7-clean-up-the-front-matter">7. Clean Up the Front Matter</a></li><li><a href="#8-merge-and-go-live">8. Merge and Go Live</a></li><li><a href="#9-auto-publish-a-copy-to-my-own-host">9. Auto-Publish a Copy to My Own Host</a><ul><li><a href="#domain-specific-build-settings">Domain-specific build settings</a></li><li><a href="#a-deploy-only-ssh-key">A deploy-only SSH key</a></li><li><a href="#secrets-and-a-safety-switch">Secrets and a safety switch</a></li><li><a href="#the-workflow">The workflow</a></li><li><a href="#going-live">Going live</a></li></ul></li><li><a href="#10-rules-for-future-posts">10. Rules for Future Posts</a></li><li><a href="#checklist">Checklist</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>This site ran on Jekyll’s default <strong>Minima</strong> theme for three years. It worked, but 150 posts in one long date-ordered list made it hard to find anything. Over a weekend I moved it to <strong><a href="https://mmistakes.github.io/minimal-mistakes/">Minimal Mistakes</a></strong>, sorted every post into topics, kept every old link working, and set it up so each push also publishes a copy to <strong>www.highserv.com</strong> on my VeeroTech hosting.</p>
+
+<p>This is the whole process, in the order I’d do it again.</p>
+
+<p class="notice--info"><strong>Updated December 2026:</strong> since writing this, I moved the site to <strong>Jekyll 4</strong>. GitHub Actions now builds both copies, and the source lives in its own repo, separate from the published pages. The steps below describe the original migration. The <code class="language-plaintext highlighter-rouge">github-pages</code> gem is still the right choice if GitHub Pages builds your site for you.</p>
+
+<h2 id="the-plan">The Plan</h2>
+
+<ol>
+  <li>Snapshot the existing site so rollback is one command.</li>
+  <li>Get a local Jekyll build that matches GitHub Pages exactly.</li>
+  <li>Do the migration on a branch, previewed locally, while the live site stays untouched.</li>
+  <li>Merge when it looks right.</li>
+  <li>Add automatic publishing to a second host.</li>
+</ol>
+
+<h2 id="1-snapshot-the-current-site">1. Snapshot the Current Site</h2>
+
+<p>Before touching anything, freeze the current state three ways: a tag, a branch, and a downloadable release.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cd</span> ~/dev/pspowell.github.io
+git pull
+git tag <span class="nt">-a</span> minima-final-2026-11-14 <span class="nt">-m</span> <span class="s2">"Site as-is before Minimal Mistakes"</span>
+git push origin minima-final-2026-11-14
+git branch archive/minima <span class="o">&amp;&amp;</span> git push origin archive/minima
+</code></pre></div></div>
+
+<p>Then on GitHub: <strong>Releases → Draft a new release</strong>, choose the tag, give it a title, and <strong>Publish release</strong>. GitHub attaches a zip of the whole site automatically, which makes a handy offline copy.</p>
+
+<p>If anything ever goes badly wrong:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout main <span class="o">&amp;&amp;</span> git reset <span class="nt">--hard</span> origin/archive/minima <span class="o">&amp;&amp;</span> git push <span class="nt">--force</span>
+</code></pre></div></div>
+
+<h2 id="2-a-local-build-that-matches-github-pages">2. A Local Build That Matches GitHub Pages</h2>
+
+<p>I build on Windows 11 under WSL2. The full setup is in <a href="/2026/11/14/installing-jekyll-on-wsl.html">Installing Jekyll on WSL</a>. The two things that matter most:</p>
+
+<ul>
+  <li><strong>Use GitHub’s Ruby version and the <code class="language-plaintext highlighter-rouge">github-pages</code> gem</strong>, not a global <code class="language-plaintext highlighter-rouge">gem install jekyll</code>. GitHub Pages runs Jekyll 3.10 on Ruby 3.3; a global install gives you Jekyll 4 and builds that don’t match. Current versions are listed at <a href="https://pages.github.com/versions/">pages.github.com/versions</a>.</li>
+  <li><strong>Keep the repo in the Linux filesystem</strong> (<code class="language-plaintext highlighter-rouge">~/dev</code>), not under <code class="language-plaintext highlighter-rouge">/mnt/c</code>. Builds are much faster and live reload actually notices your edits.</li>
+</ul>
+
+<p>My <code class="language-plaintext highlighter-rouge">Gemfile</code> is just:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="s2">"https://rubygems.org"</span>
+
+<span class="n">gem</span> <span class="s2">"github-pages"</span><span class="p">,</span> <span class="ss">group: :jekyll_plugins</span>
+<span class="n">gem</span> <span class="s2">"webrick"</span>   <span class="c1"># needed by `jekyll serve` on Ruby 3.x</span>
+</code></pre></div></div>
+
+<p>My old <code class="language-plaintext highlighter-rouge">Gemfile.lock</code> pinned Jekyll 4 from years ago and conflicted with <code class="language-plaintext highlighter-rouge">github-pages</code>, so I deleted it and let <code class="language-plaintext highlighter-rouge">bundle install</code> generate a fresh one.</p>
+
+<h2 id="3-work-on-a-branch-preview-side-by-side">3. Work on a Branch, Preview Side by Side</h2>
+
+<p>GitHub Pages builds only <code class="language-plaintext highlighter-rouge">main</code>, so I did all the theme work on a <code class="language-plaintext highlighter-rouge">minimal-mistakes</code> branch. To preview it without disturbing my normal working folder, I gave the branch its own folder with a <strong>git worktree</strong>, and added two shortcuts to <code class="language-plaintext highlighter-rouge">~/.bashrc</code>:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">MM_MAIN</span><span class="o">=</span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/dev/pspowell.github.io"</span>
+<span class="nv">MM_DIR</span><span class="o">=</span><span class="s2">"</span><span class="nv">$HOME</span><span class="s2">/dev/pspowell.github.io-mm"</span>
+<span class="nv">MM_BRANCH</span><span class="o">=</span><span class="s2">"minimal-mistakes"</span>
+
+<span class="c"># mpull: create/update the branch's preview folder</span>
+mpull<span class="o">()</span> <span class="o">{</span>
+  git <span class="nt">-C</span> <span class="s2">"</span><span class="nv">$MM_MAIN</span><span class="s2">"</span> fetch origin <span class="s2">"</span><span class="nv">$MM_BRANCH</span><span class="s2">"</span> <span class="o">||</span> <span class="k">return
+  if</span> <span class="o">[</span> <span class="o">!</span> <span class="nt">-d</span> <span class="s2">"</span><span class="nv">$MM_DIR</span><span class="s2">"</span> <span class="o">]</span><span class="p">;</span> <span class="k">then
+    if</span> <span class="o">[</span> <span class="s2">"</span><span class="si">$(</span>git <span class="nt">-C</span> <span class="s2">"</span><span class="nv">$MM_MAIN</span><span class="s2">"</span> branch <span class="nt">--show-current</span><span class="si">)</span><span class="s2">"</span> <span class="o">=</span> <span class="s2">"</span><span class="nv">$MM_BRANCH</span><span class="s2">"</span> <span class="o">]</span><span class="p">;</span> <span class="k">then
+      </span>git <span class="nt">-C</span> <span class="s2">"</span><span class="nv">$MM_MAIN</span><span class="s2">"</span> checkout main <span class="o">||</span> <span class="k">return
+    fi
+    if </span>git <span class="nt">-C</span> <span class="s2">"</span><span class="nv">$MM_MAIN</span><span class="s2">"</span> show-ref <span class="nt">--verify</span> <span class="nt">--quiet</span> <span class="s2">"refs/heads/</span><span class="nv">$MM_BRANCH</span><span class="s2">"</span><span class="p">;</span> <span class="k">then
+      </span>git <span class="nt">-C</span> <span class="s2">"</span><span class="nv">$MM_MAIN</span><span class="s2">"</span> worktree add <span class="s2">"</span><span class="nv">$MM_DIR</span><span class="s2">"</span> <span class="s2">"</span><span class="nv">$MM_BRANCH</span><span class="s2">"</span> <span class="o">||</span> <span class="k">return
+    else
+      </span>git <span class="nt">-C</span> <span class="s2">"</span><span class="nv">$MM_MAIN</span><span class="s2">"</span> worktree add <span class="nt">--track</span> <span class="nt">-b</span> <span class="s2">"</span><span class="nv">$MM_BRANCH</span><span class="s2">"</span> <span class="s2">"</span><span class="nv">$MM_DIR</span><span class="s2">"</span> <span class="s2">"origin/</span><span class="nv">$MM_BRANCH</span><span class="s2">"</span> <span class="o">||</span> <span class="k">return
+    fi
+  fi
+  </span><span class="nb">cd</span> <span class="s2">"</span><span class="nv">$MM_DIR</span><span class="s2">"</span> <span class="o">||</span> <span class="k">return
+  </span>git pull <span class="nt">--ff-only</span> origin <span class="s2">"</span><span class="nv">$MM_BRANCH</span><span class="s2">"</span> <span class="o">||</span> <span class="k">return
+  </span>bundle config <span class="nb">set</span> <span class="nt">--local</span> path <span class="s2">"</span><span class="nv">$MM_MAIN</span><span class="s2">/vendor/bundle"</span>   <span class="c"># share installed gems</span>
+  bundle check <span class="o">&gt;</span>/dev/null 2&gt;&amp;1 <span class="o">||</span> bundle <span class="nb">install</span>
+<span class="o">}</span>
+
+<span class="c"># mserve: preview the branch on port 4001</span>
+mserve<span class="o">()</span> <span class="o">{</span>
+  <span class="nb">cd</span> <span class="s2">"</span><span class="nv">$MM_DIR</span><span class="s2">"</span> 2&gt;/dev/null <span class="o">||</span> <span class="o">{</span> <span class="nb">echo</span> <span class="s2">"Run mpull first."</span><span class="p">;</span> <span class="k">return </span>1<span class="p">;</span> <span class="o">}</span>
+  <span class="o">(</span><span class="nb">sleep </span>8 <span class="o">&amp;&amp;</span> explorer.exe http://localhost:4001<span class="o">)</span> &amp;
+  bundle <span class="nb">exec </span>jekyll serve <span class="nt">--livereload</span> <span class="nt">--port</span> 4001 <span class="nt">--livereload-port</span> 35730 <span class="s2">"</span><span class="nv">$@</span><span class="s2">"</span>
+<span class="o">}</span>
+</code></pre></div></div>
+
+<p>With that, the live version runs on <code class="language-plaintext highlighter-rouge">localhost:4000</code> and the new theme on <code class="language-plaintext highlighter-rouge">localhost:4001</code>, side by side.</p>
+
+<h2 id="4-configure-minimal-mistakes">4. Configure Minimal Mistakes</h2>
+
+<p>Minimal Mistakes works on GitHub Pages as a <strong>remote theme</strong>, so there’s nothing to install. The key parts of my <code class="language-plaintext highlighter-rouge">_config.yml</code>:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">remote_theme</span><span class="pi">:</span> <span class="s2">"</span><span class="s">mmistakes/minimal-mistakes@4.28.1"</span>   <span class="c1"># pinned so theme updates can't break the site</span>
+<span class="na">minimal_mistakes_skin</span><span class="pi">:</span> <span class="s2">"</span><span class="s">default"</span>
+
+<span class="na">search</span><span class="pi">:</span> <span class="kc">true</span>
+<span class="na">breadcrumbs</span><span class="pi">:</span> <span class="kc">false</span>   <span class="c1"># post breadcrumbs link to /YYYY/ pages that don't exist</span>
+
+<span class="na">plugins</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="s">jekyll-remote-theme</span>
+  <span class="pi">-</span> <span class="s">jekyll-paginate</span>
+  <span class="pi">-</span> <span class="s">jekyll-sitemap</span>
+  <span class="pi">-</span> <span class="s">jekyll-gist</span>
+  <span class="pi">-</span> <span class="s">jekyll-feed</span>
+  <span class="pi">-</span> <span class="s">jekyll-include-cache</span>
+  <span class="pi">-</span> <span class="s">jekyll-redirect-from</span>
+
+<span class="na">paginate</span><span class="pi">:</span> <span class="m">10</span>
+<span class="na">paginate_path</span><span class="pi">:</span> <span class="s">/page:num/</span>
+
+<span class="na">category_archive</span><span class="pi">:</span>
+  <span class="na">type</span><span class="pi">:</span> <span class="s">liquid</span>
+  <span class="na">path</span><span class="pi">:</span> <span class="s">/categories/</span>
+<span class="na">tag_archive</span><span class="pi">:</span>
+  <span class="na">type</span><span class="pi">:</span> <span class="s">liquid</span>
+  <span class="na">path</span><span class="pi">:</span> <span class="s">/tags/</span>
+
+<span class="na">defaults</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="na">scope</span><span class="pi">:</span>
+      <span class="na">path</span><span class="pi">:</span> <span class="s2">"</span><span class="s">"</span>
+      <span class="na">type</span><span class="pi">:</span> <span class="s">posts</span>
+    <span class="na">values</span><span class="pi">:</span>
+      <span class="na">layout</span><span class="pi">:</span> <span class="s">single</span>
+      <span class="na">author_profile</span><span class="pi">:</span> <span class="kc">true</span>
+      <span class="na">read_time</span><span class="pi">:</span> <span class="kc">true</span>
+      <span class="na">share</span><span class="pi">:</span> <span class="kc">true</span>
+      <span class="na">related</span><span class="pi">:</span> <span class="kc">true</span>
+      <span class="na">toc</span><span class="pi">:</span> <span class="kc">true</span>
+      <span class="na">toc_sticky</span><span class="pi">:</span> <span class="kc">true</span>
+      <span class="na">toc_label</span><span class="pi">:</span> <span class="s2">"</span><span class="s">On</span><span class="nv"> </span><span class="s">this</span><span class="nv"> </span><span class="s">page"</span>
+</code></pre></div></div>
+
+<p>I also filled in the <code class="language-plaintext highlighter-rouge">author:</code> block (name, photo, bio, links), which becomes the sidebar on every post.</p>
+
+<p class="notice--info"><strong>Pin the theme version.</strong> <code class="language-plaintext highlighter-rouge">@4.28.1</code> means an upstream change can’t break the site overnight. Bump it on purpose when you want new features.</p>
+
+<h2 id="5-sort-the-posts-into-topics">5. Sort the Posts into Topics</h2>
+
+<p>The biggest improvement was organizing 146 posts into nine topics:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Topic</th>
+      <th>What’s in it</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Windows &amp; PC Help</td>
+      <td>Fixing, imaging, upgrading Windows</td>
+    </tr>
+    <tr>
+      <td>Coding &amp; Automation</td>
+      <td>PowerShell, Python, Docker, Excel, Jekyll</td>
+    </tr>
+    <tr>
+      <td>AI &amp; Chat Tools</td>
+      <td>ChatGPT, Claude, Gemini</td>
+    </tr>
+    <tr>
+      <td>Money &amp; Retirement</td>
+      <td>Social Security, Medicare, taxes, investing</td>
+    </tr>
+    <tr>
+      <td>Kitchen &amp; Recipes</td>
+      <td>Breads, barbecue, cocktails</td>
+    </tr>
+    <tr>
+      <td>Home, Shop &amp; DIY</td>
+      <td>Woodworking, welding, tractors</td>
+    </tr>
+    <tr>
+      <td>Health &amp; Safety</td>
+      <td>Health, privacy, rights</td>
+    </tr>
+    <tr>
+      <td>Local Interest</td>
+      <td>Champaign County topics</td>
+    </tr>
+    <tr>
+      <td>Life &amp; Leisure</td>
+      <td>Careers, games, sports, hobbies</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Each post gets exactly one category in its front matter:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">categories</span><span class="pi">:</span> <span class="pi">[</span><span class="s2">"</span><span class="s">Home,</span><span class="nv"> </span><span class="s">Shop</span><span class="nv"> </span><span class="s">&amp;</span><span class="nv"> </span><span class="s">DIY"</span><span class="pi">]</span>
+</code></pre></div></div>
+
+<p>Each topic also gets its own page in <code class="language-plaintext highlighter-rouge">_pages/</code>, using the theme’s <code class="language-plaintext highlighter-rouge">category</code> layout:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
+<span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Home,</span><span class="nv"> </span><span class="s">Shop</span><span class="nv"> </span><span class="s">&amp;</span><span class="nv"> </span><span class="s">DIY"</span>
+<span class="na">layout</span><span class="pi">:</span> <span class="s">category</span>
+<span class="na">permalink</span><span class="pi">:</span> <span class="s">/categories/home-shop-diy/</span>
+<span class="na">taxonomy</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Home,</span><span class="nv"> </span><span class="s">Shop</span><span class="nv"> </span><span class="s">&amp;</span><span class="nv"> </span><span class="s">DIY"</span>
+<span class="na">entries_layout</span><span class="pi">:</span> <span class="s">list</span>
+<span class="nn">---</span>
+</code></pre></div></div>
+
+<p>Then there’s an all-topics page (<code class="language-plaintext highlighter-rouge">layout: categories</code>, permalink <code class="language-plaintext highlighter-rouge">/categories/</code>), a tags page, a posts-by-year page, and a search page. The top menu lives in <code class="language-plaintext highlighter-rouge">_data/navigation.yml</code>.</p>
+
+<p>The home page (<code class="language-plaintext highlighter-rouge">index.html</code>, which must be HTML for pagination to work) uses <code class="language-plaintext highlighter-rouge">layout: home</code> with a <code class="language-plaintext highlighter-rouge">feature_row</code> of nine topic tiles, each with a <strong>Browse</strong> button, followed by the ten most recent posts.</p>
+
+<h2 id="6-keep-every-old-link-working">6. Keep Every Old Link Working</h2>
+
+<p>This was the part most worth getting right. Jekyll’s default URL pattern puts a post’s categories in its address:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>/:categories/:year/:month/:day/:title.html
+</code></pre></div></div>
+
+<p>Most of my posts had no categories, so their URLs were just <code class="language-plaintext highlighter-rouge">/2025/11/23/...</code>. A few older ones had categories like <code class="language-plaintext highlighter-rouge">tech</code> or <code class="language-plaintext highlighter-rouge">recipes</code>, giving <code class="language-plaintext highlighter-rouge">/tech/2023/11/23/...</code>. If I had added the new categories under the default pattern, <strong>every post’s URL would have changed</strong>.</p>
+
+<p>The fix:</p>
+
+<ol>
+  <li>
+    <p><strong>Drop categories from the URL pattern.</strong> Posts that never had categories keep exactly the same address.</p>
+
+    <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">permalink</span><span class="pi">:</span> <span class="s">/:year/:month/:day/:title:output_ext</span>
+</code></pre></div>    </div>
+  </li>
+  <li>
+    <p><strong>Redirect the posts that did have categories.</strong> For those 19 posts, add their old address with the <code class="language-plaintext highlighter-rouge">jekyll-redirect-from</code> plugin, which GitHub Pages supports:</p>
+
+    <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">redirect_from</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="s2">"</span><span class="s">/tech/2023/11/23/Activate-Windows-God-Mode.html"</span>
+</code></pre></div>    </div>
+  </li>
+  <li>
+    <p><strong>Pin the time zone.</strong> A post dated late in the evening Eastern time falls on the next day in UTC, which is what GitHub builds in. Setting <code class="language-plaintext highlighter-rouge">timezone: Etc/UTC</code> makes local builds produce the same dates, and the same URLs, as GitHub.</p>
+  </li>
+</ol>
+
+<p class="notice--warning"><strong>Check your old URLs against the live site before you merge.</strong> A post’s URL date comes from its front-matter <code class="language-plaintext highlighter-rouge">date:</code>, not the filename, and time zones can shift it by a day. I confirmed each redirect target against the live site.</p>
+
+<h2 id="7-clean-up-the-front-matter">7. Clean Up the Front Matter</h2>
+
+<p>A few things that worked in Minima break or look wrong in Minimal Mistakes:</p>
+
+<ul>
+  <li><strong>Remove <code class="language-plaintext highlighter-rouge">layout: post</code> and <code class="language-plaintext highlighter-rouge">layout: page</code>.</strong> Minimal Mistakes has neither layout, so those posts render without styling. With the <code class="language-plaintext highlighter-rouge">defaults:</code> block above, posts don’t need a <code class="language-plaintext highlighter-rouge">layout:</code> line at all.</li>
+  <li><strong>Don’t repeat the title as a <code class="language-plaintext highlighter-rouge">#</code> heading.</strong> The theme already shows the title, so a body that starts with <code class="language-plaintext highlighter-rouge"># Same Title</code> displays it twice. I removed those.</li>
+  <li><strong>Add an <code class="language-plaintext highlighter-rouge">excerpt:</code>.</strong> Post lists show the excerpt, and the default is the first paragraph. For posts that open with a heading or a code block, that’s useless, so I added a one- or two-sentence <code class="language-plaintext highlighter-rouge">excerpt:</code> to each post.</li>
+  <li>Fix leftovers such as <code class="language-plaintext highlighter-rouge">**</code> inside titles.</li>
+</ul>
+
+<p>With 146 posts, I scripted these edits rather than doing them by hand, then reviewed the diff before committing.</p>
+
+<h2 id="8-merge-and-go-live">8. Merge and Go Live</h2>
+
+<p>After previewing with <code class="language-plaintext highlighter-rouge">mserve</code>, merging is a normal pull request:</p>
+
+<ol>
+  <li>On GitHub, click <strong>Compare &amp; pull request</strong> for the branch (or <strong>Pull requests → New pull request</strong> with base <code class="language-plaintext highlighter-rouge">main</code> and compare <code class="language-plaintext highlighter-rouge">minimal-mistakes</code>).</li>
+  <li>Click <strong>Create pull request</strong>, then <strong>Merge pull request</strong>, then <strong>Confirm merge</strong>.</li>
+  <li>Watch <strong>Actions</strong> (or <strong>Deployments → github-pages</strong>) for the build to go green, about 1–2 minutes.</li>
+  <li>Press <strong>Ctrl+F5</strong> on the live site, because browsers and the CDN cache the old pages for a few minutes.</li>
+</ol>
+
+<h2 id="9-auto-publish-a-copy-to-my-own-host">9. Auto-Publish a Copy to My Own Host</h2>
+
+<p>I also wanted the same site at <strong>www.highserv.com</strong>, hosted on VeeroTech (cPanel, LiteSpeed). Instead of uploading by hand, a GitHub Actions workflow builds the site with that domain’s settings and syncs it over SSH every time <code class="language-plaintext highlighter-rouge">main</code> changes. GitHub Pages keeps building separately, as before.</p>
+
+<h3 id="domain-specific-build-settings">Domain-specific build settings</h3>
+
+<p>A second config file overrides only the URL, so canonical links, the sitemap and redirects point to the right domain:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># _config.highserv.yml</span>
+<span class="na">url</span><span class="pi">:</span> <span class="s2">"</span><span class="s">https://www.highserv.com"</span>
+</code></pre></div></div>
+
+<p>It’s used by building with <code class="language-plaintext highlighter-rouge">--config _config.yml,_config.highserv.yml</code>, and listed under <code class="language-plaintext highlighter-rouge">exclude:</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code> so it isn’t published.</p>
+
+<p>An <code class="language-plaintext highlighter-rouge">.htaccess</code> (added to <code class="language-plaintext highlighter-rouge">include:</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>, since Jekyll skips dotfiles) handles the server side:</p>
+
+<div class="language-apache highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nc">ErrorDocument</span> 404 /404.html
+
+<span class="p">&lt;</span><span class="nl">IfModule</span><span class="sr"> mod_rewrite.c</span><span class="p">&gt;
+</span>  <span class="nc">RewriteEngine</span> <span class="ss">On</span>
+  <span class="nc">RewriteCond</span> %{REQUEST_URI} !^/\.well-known/
+  <span class="nc">RewriteCond</span> %{HTTPS} <span class="ss">off</span> [OR]
+  <span class="nc">RewriteCond</span> %{HTTP_HOST} !^www\. [NC]
+  <span class="nc">RewriteRule</span> ^ https://www.highserv.com%{REQUEST_URI} [L,R=301]
+<span class="p">&lt;/</span><span class="nl">IfModule</span><span class="p">&gt;
+</span></code></pre></div></div>
+
+<p>The <code class="language-plaintext highlighter-rouge">.well-known</code> exception keeps cPanel’s free SSL certificates renewing. GitHub Pages ignores the file.</p>
+
+<h3 id="a-deploy-only-ssh-key">A deploy-only SSH key</h3>
+
+<p>Use a key just for GitHub, never your personal one. In WSL:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ssh-keygen <span class="nt">-t</span> ed25519 <span class="nt">-f</span> ~/.ssh/highserv_deploy <span class="nt">-N</span> <span class="s2">""</span> <span class="nt">-C</span> <span class="s2">"github-actions-highserv"</span>
+<span class="nb">cat</span> ~/.ssh/highserv_deploy.pub
+</code></pre></div></div>
+
+<p>In cPanel, go to <strong>SSH Access → Manage SSH Keys → Import Key</strong>, paste the public key, then <strong>Manage → Authorize</strong>. Then capture the server’s host key so the workflow can verify it’s talking to the right machine:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ssh-keyscan <span class="nt">-p</span> PORT your.server.name
+</code></pre></div></div>
+
+<h3 id="secrets-and-a-safety-switch">Secrets and a safety switch</h3>
+
+<p>In the repo, under <strong>Settings → Secrets and variables → Actions</strong>:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Secrets tab</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HIGHSERV_SSH_KEY</code></td>
+      <td>the private key (<code class="language-plaintext highlighter-rouge">cat ~/.ssh/highserv_deploy</code>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HIGHSERV_KNOWN_HOSTS</code></td>
+      <td>the <code class="language-plaintext highlighter-rouge">ssh-keyscan</code> output</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HIGHSERV_HOST</code></td>
+      <td>server name</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HIGHSERV_PORT</code></td>
+      <td>SSH port</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HIGHSERV_USER</code></td>
+      <td>cPanel username</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>On the <strong>Variables</strong> tab, <code class="language-plaintext highlighter-rouge">HIGHSERV_LIVE</code> controls whether the workflow really uploads. Anything other than <code class="language-plaintext highlighter-rouge">true</code>, or no variable at all, means <strong>dry run</strong>: the workflow shows what it would change and uploads nothing.</p>
+
+<h3 id="the-workflow">The workflow</h3>
+
+<p><code class="language-plaintext highlighter-rouge">.github/workflows/deploy-highserv.yml</code>:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">name</span><span class="pi">:</span> <span class="s">Deploy to highserv.com</span>
+
+<span class="na">on</span><span class="pi">:</span>
+  <span class="na">push</span><span class="pi">:</span>
+    <span class="na">branches</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">main</span><span class="pi">]</span>
+  <span class="na">workflow_dispatch</span><span class="pi">:</span>
+    <span class="na">inputs</span><span class="pi">:</span>
+      <span class="na">dry_run</span><span class="pi">:</span>
+        <span class="na">description</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Dry</span><span class="nv"> </span><span class="s">run</span><span class="nv"> </span><span class="s">(show</span><span class="nv"> </span><span class="s">changes,</span><span class="nv"> </span><span class="s">upload</span><span class="nv"> </span><span class="s">nothing)"</span>
+        <span class="na">type</span><span class="pi">:</span> <span class="s">boolean</span>
+        <span class="na">default</span><span class="pi">:</span> <span class="kc">true</span>
+
+<span class="na">concurrency</span><span class="pi">:</span>
+  <span class="na">group</span><span class="pi">:</span> <span class="s">deploy-highserv</span>
+  <span class="na">cancel-in-progress</span><span class="pi">:</span> <span class="kc">false</span>
+
+<span class="na">permissions</span><span class="pi">:</span>
+  <span class="na">contents</span><span class="pi">:</span> <span class="s">read</span>
+
+<span class="na">jobs</span><span class="pi">:</span>
+  <span class="na">deploy</span><span class="pi">:</span>
+    <span class="na">runs-on</span><span class="pi">:</span> <span class="s">ubuntu-24.04</span>
+    <span class="na">timeout-minutes</span><span class="pi">:</span> <span class="m">20</span>
+    <span class="na">steps</span><span class="pi">:</span>
+      <span class="pi">-</span> <span class="na">uses</span><span class="pi">:</span> <span class="s">actions/checkout@v4</span>
+
+      <span class="pi">-</span> <span class="na">uses</span><span class="pi">:</span> <span class="s">ruby/setup-ruby@v1</span>
+        <span class="na">with</span><span class="pi">:</span>
+          <span class="na">ruby-version</span><span class="pi">:</span> <span class="s2">"</span><span class="s">3.3"</span>
+          <span class="na">bundler-cache</span><span class="pi">:</span> <span class="kc">true</span>
+
+      <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Build for www.highserv.com</span>
+        <span class="na">env</span><span class="pi">:</span>
+          <span class="na">JEKYLL_ENV</span><span class="pi">:</span> <span class="s">production</span>
+        <span class="na">run</span><span class="pi">:</span> <span class="s">bundle exec jekyll build --config _config.yml,_config.highserv.yml</span>
+
+      <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Set up SSH key</span>
+        <span class="na">env</span><span class="pi">:</span>
+          <span class="na">SSH_KEY</span><span class="pi">:</span> <span class="s">${{ secrets.HIGHSERV_SSH_KEY }}</span>
+          <span class="na">KNOWN_HOSTS</span><span class="pi">:</span> <span class="s">${{ secrets.HIGHSERV_KNOWN_HOSTS }}</span>
+        <span class="na">run</span><span class="pi">:</span> <span class="pi">|</span>
+          <span class="s">install -m 700 -d ~/.ssh</span>
+          <span class="s">printf '%s\n' "$SSH_KEY" &gt; ~/.ssh/highserv</span>
+          <span class="s">chmod 600 ~/.ssh/highserv</span>
+          <span class="s">printf '%s\n' "$KNOWN_HOSTS" &gt; ~/.ssh/known_hosts</span>
+
+      <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Sync to server</span>
+        <span class="na">env</span><span class="pi">:</span>
+          <span class="na">HOST</span><span class="pi">:</span> <span class="s">${{ secrets.HIGHSERV_HOST }}</span>
+          <span class="na">PORT</span><span class="pi">:</span> <span class="s">${{ secrets.HIGHSERV_PORT }}</span>
+          <span class="na">USER</span><span class="pi">:</span> <span class="s">${{ secrets.HIGHSERV_USER }}</span>
+          <span class="na">LIVE</span><span class="pi">:</span> <span class="s">${{ vars.HIGHSERV_LIVE }}</span>
+          <span class="na">MANUAL_DRY_RUN</span><span class="pi">:</span> <span class="s">${{ github.event_name == 'workflow_dispatch' &amp;&amp; inputs.dry_run }}</span>
+        <span class="na">run</span><span class="pi">:</span> <span class="pi">|</span>
+          <span class="s">DRY="--dry-run"</span>
+          <span class="s">if [ "$LIVE" = "true" ] &amp;&amp; [ "$MANUAL_DRY_RUN" != "true" ]; then DRY=""; fi</span>
+          <span class="s">echo "Mode: ${DRY:-LIVE UPLOAD}"</span>
+          <span class="s">rsync -az --delete --itemize-changes $DRY \</span>
+            <span class="s">--exclude '.well-known' --exclude 'cgi-bin' \</span>
+            <span class="s">-e "ssh -i ~/.ssh/highserv -p $PORT -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \</span>
+            <span class="s">_site/ "$USER@$HOST:public_html/"</span>
+
+      <span class="pi">-</span> <span class="na">name</span><span class="pi">:</span> <span class="s">Remove SSH key</span>
+        <span class="na">if</span><span class="pi">:</span> <span class="s">always()</span>
+        <span class="na">run</span><span class="pi">:</span> <span class="s">rm -f ~/.ssh/highserv</span>
+</code></pre></div></div>
+
+<p>Two details that matter:</p>
+
+<ul>
+  <li><strong>Pin the runner.</strong> <code class="language-plaintext highlighter-rouge">ubuntu-latest</code> moved to a release where <code class="language-plaintext highlighter-rouge">setup-ruby</code> didn’t have Ruby 3.3.x yet, so the build failed at the Ruby step. <code class="language-plaintext highlighter-rouge">ubuntu-24.04</code> with <code class="language-plaintext highlighter-rouge">ruby-version: "3.3"</code> is stable.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">--delete</code> makes <code class="language-plaintext highlighter-rouge">public_html</code> an exact copy of the site.</strong> Anything else in that folder gets removed. Run a dry run first and read every <code class="language-plaintext highlighter-rouge">*deleting</code> line in the log. Anything you want to keep (other scripts, an FTP account’s folder, server config files) gets its own <code class="language-plaintext highlighter-rouge">--exclude</code>.</li>
+</ul>
+
+<h3 id="going-live">Going live</h3>
+
+<ol>
+  <li>Push the workflow. The first run is a dry run. Open <strong>Actions → Deploy to highserv.com → Sync to server</strong> and review the changes.</li>
+  <li>Add <code class="language-plaintext highlighter-rouge">--exclude</code> entries until the dry run shows <strong>0 deletions</strong> of anything you care about.</li>
+  <li>Back up <code class="language-plaintext highlighter-rouge">public_html</code> from the server:
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ssh highserv <span class="s1">'tar czf ~/public_html-backup-$(date +%F).tgz public_html'</span>
+</code></pre></div>    </div>
+  </li>
+  <li>Create the variable <code class="language-plaintext highlighter-rouge">HIGHSERV_LIVE</code> = <code class="language-plaintext highlighter-rouge">true</code>.</li>
+  <li><strong>Actions → Deploy to highserv.com → Run workflow</strong>, untick <strong>Dry run</strong>, and run it.</li>
+</ol>
+
+<p>From then on, every push updates both sites within a couple of minutes.</p>
+
+<h2 id="10-rules-for-future-posts">10. Rules for Future Posts</h2>
+
+<p>To keep new posts consistent, I added a <code class="language-plaintext highlighter-rouge">CLAUDE.md</code> to the repo root (and to <code class="language-plaintext highlighter-rouge">exclude:</code> so it isn’t published). It records the conventions: filename format, front matter with exactly one of the nine categories, no <code class="language-plaintext highlighter-rouge">layout:</code> line, no repeated title heading, and the settings that must not change because URLs depend on them (<code class="language-plaintext highlighter-rouge">permalink</code>, <code class="language-plaintext highlighter-rouge">timezone</code>, category names). It’s written for my AI assistant, but it’s just as useful as a checklist for me.</p>
+
+<p>A new post now looks like this:</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
+<span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Post</span><span class="nv"> </span><span class="s">Title"</span>
+<span class="na">date</span><span class="pi">:</span> <span class="s">2026-11-15 16:00:00 -0500</span>
+<span class="na">categories</span><span class="pi">:</span> <span class="pi">[</span><span class="s2">"</span><span class="s">Coding</span><span class="nv"> </span><span class="s">&amp;</span><span class="nv"> </span><span class="s">Automation"</span><span class="pi">]</span>
+<span class="na">tags</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">jekyll</span><span class="pi">,</span> <span class="nv">github-pages</span><span class="pi">]</span>
+<span class="na">excerpt</span><span class="pi">:</span> <span class="s2">"</span><span class="s">One</span><span class="nv"> </span><span class="s">or</span><span class="nv"> </span><span class="s">two</span><span class="nv"> </span><span class="s">sentences</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">post</span><span class="nv"> </span><span class="s">lists</span><span class="nv"> </span><span class="s">and</span><span class="nv"> </span><span class="s">search</span><span class="nv"> </span><span class="s">results."</span>
+<span class="nn">---</span>
+
+<span class="s">Intro paragraph...</span>
+
+<span class="c1">## First Section</span>
+</code></pre></div></div>
+
+<h2 id="checklist">Checklist</h2>
+
+<ul class="task-list">
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Tag, branch and release snapshot of the old site</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Local build that matches what builds the live site (the <code class="language-plaintext highlighter-rouge">github-pages</code> gem, or Jekyll 4 with GitHub Actions)</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Theme work on a branch, previewed with a worktree</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" /><code class="language-plaintext highlighter-rouge">remote_theme</code> pinned to a version</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />One category per post, with category pages and navigation</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" /><code class="language-plaintext highlighter-rouge">permalink</code> without <code class="language-plaintext highlighter-rouge">:categories</code>, plus <code class="language-plaintext highlighter-rouge">redirect_from</code> for posts whose URLs changed</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" /><code class="language-plaintext highlighter-rouge">timezone: Etc/UTC</code> so local and GitHub dates agree</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" /><code class="language-plaintext highlighter-rouge">layout: post</code> / <code class="language-plaintext highlighter-rouge">layout: page</code> removed; excerpts added</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Old URLs spot-checked on the live site after merging</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Second host: separate config, deploy-only key, secrets, dry run, excludes, then live</li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#cpanel" class="page__taxonomy-item p-category" rel="tag">cpanel</a><span class="sep">, </span>
+    
+      <a href="/tags/#github-actions" class="page__taxonomy-item p-category" rel="tag">github-actions</a><span class="sep">, </span>
+    
+      <a href="/tags/#github-pages" class="page__taxonomy-item p-category" rel="tag">github-pages</a><span class="sep">, </span>
+    
+      <a href="/tags/#jekyll" class="page__taxonomy-item p-category" rel="tag">jekyll</a><span class="sep">, </span>
+    
+      <a href="/tags/#minimal-mistakes" class="page__taxonomy-item p-category" rel="tag">minimal-mistakes</a><span class="sep">, </span>
+    
+      <a href="/tags/#rsync" class="page__taxonomy-item p-category" rel="tag">rsync</a><span class="sep">, </span>
+    
+      <a href="/tags/#wsl" class="page__taxonomy-item p-category" rel="tag">wsl</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-updated" datetime="2026-12-22">December 22, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=How+I+migrated+to+Minimal-Mistakes%20https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F15%2Fhow-i-migrated-to-minimal-mistakes.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F15%2Fhow-i-migrated-to-minimal-mistakes.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/11/15/how-i-migrated-to-minimal-mistakes.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=How+I+migrated+to+Minimal-Mistakes%20https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F15%2Fhow-i-migrated-to-minimal-mistakes.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/11/15/link-shell-extension-junctions-windows-11.html" class="pagination--pager" title="Link Shell Extension on Windows 11: Install, Use, and Troubleshoot Junctions and Links">Previous</a>
+    
+    
+      <a href="/2026/11/16/installing-vscode-for-wsl.html" class="pagination--pager" title="Installing VS Code for WSL">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

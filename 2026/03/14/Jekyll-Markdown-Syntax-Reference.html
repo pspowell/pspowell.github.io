@@ -1,0 +1,1656 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Jekyll Markdown Syntax Reference | Highland Services</title>
+<meta name="description" content="This page is a single-file reference for writing Markdown in a typical Jekyll site.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Jekyll Markdown Syntax Reference">
+<meta property="og:url" content="https://pspowell.github.io/2026/03/14/Jekyll-Markdown-Syntax-Reference.html">
+
+
+  <meta property="og:description" content="This page is a single-file reference for writing Markdown in a typical Jekyll site.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Jekyll Markdown Syntax Reference">
+  <meta name="twitter:description" content="This page is a single-file reference for writing Markdown in a typical Jekyll site.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/03/14/Jekyll-Markdown-Syntax-Reference.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-03-14T19:27:13+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/03/14/Jekyll-Markdown-Syntax-Reference.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Jekyll Markdown Syntax Reference">
+    <meta itemprop="description" content="This page is a single-file reference for writing Markdown in a typical Jekyll site.">
+    <meta itemprop="datePublished" content="2026-03-14T19:27:13+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/03/14/Jekyll-Markdown-Syntax-Reference.html" itemprop="url">Jekyll Markdown Syntax Reference
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-03-14T19:27:13+00:00">March 14, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          8 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#quick-start">Quick start</a></li><li><a href="#yaml-front-matter">1. YAML front matter</a><ul><li><a href="#example">Example</a></li><li><a href="#common-fields">Common fields</a></li></ul></li><li><a href="#paragraphs-and-line-breaks">2. Paragraphs and line breaks</a><ul><li><a href="#paragraph">Paragraph</a></li><li><a href="#hard-line-break">Hard line break</a></li></ul></li><li><a href="#headings">3. Headings</a><ul><li><a href="#heading-ids-in-kramdown">Heading IDs in kramdown</a></li></ul></li><li><a href="#emphasis">4. Emphasis</a><ul><li><a href="#italic">Italic</a></li><li><a href="#bold">Bold</a></li><li><a href="#bold--italic">Bold + italic</a></li><li><a href="#strikethrough">Strikethrough</a></li></ul></li><li><a href="#blockquotes">5. Blockquotes</a></li><li><a href="#lists">6. Lists</a><ul><li><a href="#unordered-list">Unordered list</a></li><li><a href="#ordered-list">Ordered list</a></li><li><a href="#nested-list">Nested list</a></li><li><a href="#task-list">Task list</a></li></ul></li><li><a href="#links">7. Links</a><ul><li><a href="#inline-link">Inline link</a></li><li><a href="#link-with-title">Link with title</a></li><li><a href="#reference-style-link">Reference-style link</a></li><li><a href="#link-to-local-page-or-file">Link to local page or file</a></li><li><a href="#link-to-heading-anchor">Link to heading anchor</a></li></ul></li><li><a href="#images">8. Images</a><ul><li><a href="#inline-image">Inline image</a></li><li><a href="#image-with-title">Image with title</a></li><li><a href="#linked-image">Linked image</a></li><li><a href="#reference-style-image">Reference-style image</a></li></ul></li><li><a href="#inline-code-and-code-blocks">9. Inline code and code blocks</a><ul><li><a href="#inline-code">Inline code</a></li><li><a href="#fenced-code-block">Fenced code block</a></li><li><a href="#fenced-code-block-with-language">Fenced code block with language</a></li><li><a href="#indented-code-block">Indented code block</a></li><li><a href="#escaping-backticks-in-inline-code">Escaping backticks in inline code</a></li></ul></li><li><a href="#horizontal-rules">10. Horizontal rules</a></li><li><a href="#tables">11. Tables</a></li><li><a href="#escaping-special-characters">12. Escaping special characters</a></li><li><a href="#html-inside-markdown">13. HTML inside Markdown</a></li><li><a href="#automatic-ids-and-manual-ids">14. Automatic IDs and manual IDs</a><ul><li><a href="#manual-block-id">Manual block ID</a></li><li><a href="#manual-class">Manual class</a></li><li><a href="#multiple-attributes">Multiple attributes</a></li></ul></li><li><a href="#attribute-lists-ial">15. Attribute lists (IAL)</a><ul><li><a href="#paragraph-1">Paragraph</a></li><li><a href="#heading">Heading</a></li><li><a href="#list">List</a></li><li><a href="#image-with-attributes">Image with attributes</a></li></ul></li><li><a href="#definition-lists">16. Definition lists</a></li><li><a href="#footnotes">17. Footnotes</a></li><li><a href="#abbreviations">18. Abbreviations</a></li><li><a href="#typographic-symbols-and-smart-quotes">19. Typographic symbols and smart quotes</a></li><li><a href="#math-support">20. Math support</a></li><li><a href="#liquid-in-markdown-files">21. Liquid in Markdown files</a><ul><li><a href="#output-a-variable">Output a variable</a></li><li><a href="#use-a-filter">Use a filter</a></li><li><a href="#conditional-example">Conditional example</a></li><li><a href="#loop-example">Loop example</a></li><li><a href="#warning-about-liquid-and-code-examples">Warning about Liquid and code examples</a></li></ul></li><li><a href="#comments">22. Comments</a><ul><li><a href="#html-comment">HTML comment</a></li><li><a href="#liquid-comment">Liquid comment</a></li></ul></li><li><a href="#auto-linking-and-bare-urls">23. Auto-linking and bare URLs</a></li><li><a href="#mixed-markdown-html-examples">24. Mixed Markdown + HTML examples</a><ul><li><a href="#collapsible-section">Collapsible section</a></li><li><a href="#keyboard-shortcut">Keyboard shortcut</a></li><li><a href="#superscript--subscript">Superscript / subscript</a></li></ul></li><li><a href="#common-block-attribute-patterns">25. Common block attribute patterns</a><ul><li><a href="#add-an-id-to-a-paragraph">Add an ID to a paragraph</a></li><li><a href="#add-classes-for-styling">Add classes for styling</a></li><li><a href="#add-attributes-to-a-blockquote">Add attributes to a blockquote</a></li></ul></li><li><a href="#syntax-you-may-expect-but-should-verify">26. Syntax you may expect but should verify</a><ul><li><a href="#task-lists">Task lists</a></li><li><a href="#strikethrough-1">Strikethrough</a></li><li><a href="#tables">Tables</a></li><li><a href="#emoji">Emoji</a></li><li><a href="#math">Math</a></li></ul></li><li><a href="#things-that-are-not-really-markdown-tokens-but-matter-in-jekyll">27. Things that are not really “Markdown tokens” but matter in Jekyll</a><ul><li><a href="#front-matter-separators">Front matter separators</a></li><li><a href="#liquid-delimiters">Liquid delimiters</a></li><li><a href="#html-tags">HTML tags</a></li></ul></li><li><a href="#copy-ready-examples-by-task">28. Copy-ready examples by task</a><ul><li><a href="#create-a-note-box">Create a note box</a></li><li><a href="#create-a-section-with-a-stable-anchor">Create a section with a stable anchor</a></li><li><a href="#link-to-a-local-asset">Link to a local asset</a></li><li><a href="#show-a-shell-command">Show a shell command</a></li><li><a href="#show-powershell">Show PowerShell</a></li><li><a href="#create-a-glossary-entry">Create a glossary entry</a></li><li><a href="#add-a-footnote">Add a footnote</a></li></ul></li><li><a href="#recommended-habits-for-jekyll-writing">29. Recommended habits for Jekyll writing</a></li><li><a href="#one-page-syntax-index">30. One-page syntax index</a></li><li><a href="#liquid-examples">Liquid examples</a><ul><li><a href="#raw-liquid-escape">Raw Liquid escape</a></li></ul></li><li><a href="#final-note">31. Final note</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>This page is a single-file reference for writing Markdown in a typical Jekyll site.</p>
+
+<p>Jekyll supports Markdown, and the default Markdown engine is <strong>kramdown</strong>. In practice, that means you usually have access to:</p>
+
+<ul>
+  <li>standard Markdown</li>
+  <li>many <strong>kramdown</strong> extensions</li>
+  <li>YAML front matter at the top of the file</li>
+  <li>optional Liquid templating inside Markdown files</li>
+</ul>
+
+<p>Use this document as a practical cheat sheet when you forget how to format something.</p>
+
+<blockquote>
+  <p><strong>Important:</strong> exact behavior can vary based on your <code class="language-plaintext highlighter-rouge">_config.yml</code>, theme, plugins, and whether your site uses plain kramdown input or GFM-style input through kramdown. This reference covers the syntax you are most likely to use in normal Jekyll posts and pages.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="quick-start">Quick start</h2>
+
+<p>A minimal Jekyll post looks like this:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
+<span class="na">layout</span><span class="pi">:</span> <span class="s">post</span>
+<span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">My</span><span class="nv"> </span><span class="s">Post</span><span class="nv"> </span><span class="s">Title"</span>
+<span class="na">date</span><span class="pi">:</span> <span class="s">2026-03-10</span>
+<span class="na">tags</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="s">jekyll</span>
+  <span class="pi">-</span> <span class="s">markdown</span>
+<span class="nn">---</span>
+
+<span class="gh"># My Heading</span>
+
+This is a paragraph with <span class="gs">**bold**</span>, <span class="ge">*italic*</span>, and a <span class="p">[</span><span class="nv">link</span><span class="p">](</span><span class="sx">https://example.com</span><span class="p">)</span>.
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="yaml-front-matter">1. YAML front matter</h2>
+
+<p>Jekyll uses <strong>YAML front matter</strong> at the top of a file to define metadata.</p>
+
+<h3 id="example">Example</h3>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
+<span class="na">layout</span><span class="pi">:</span> <span class="s">post</span>
+<span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Example</span><span class="nv"> </span><span class="s">Post"</span>
+<span class="na">date</span><span class="pi">:</span> <span class="s">2026-03-10</span>
+<span class="na">permalink</span><span class="pi">:</span> <span class="s">/example-post/</span>
+<span class="na">tags</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="s">jekyll</span>
+  <span class="pi">-</span> <span class="s">markdown</span>
+<span class="na">categories</span><span class="pi">:</span>
+  <span class="pi">-</span> <span class="s">docs</span>
+<span class="na">published</span><span class="pi">:</span> <span class="kc">true</span>
+<span class="nn">---</span>
+</code></pre></div></div>
+
+<h3 id="common-fields">Common fields</h3>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">layout</code> - layout file to use</li>
+  <li><code class="language-plaintext highlighter-rouge">title</code> - page or post title</li>
+  <li><code class="language-plaintext highlighter-rouge">date</code> - publication date</li>
+  <li><code class="language-plaintext highlighter-rouge">tags</code> - tag list</li>
+  <li><code class="language-plaintext highlighter-rouge">categories</code> - category list</li>
+  <li><code class="language-plaintext highlighter-rouge">permalink</code> - custom output URL</li>
+  <li><code class="language-plaintext highlighter-rouge">published</code> - whether the page/post should be published</li>
+</ul>
+
+<hr />
+
+<h2 id="paragraphs-and-line-breaks">2. Paragraphs and line breaks</h2>
+
+<h3 id="paragraph">Paragraph</h3>
+
+<p>Leave a blank line between paragraphs.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>This is the first paragraph.
+
+This is the second paragraph.
+</code></pre></div></div>
+
+<h3 id="hard-line-break">Hard line break</h3>
+
+<p>End a line with two trailing spaces, or use the HTML break tag.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>First line.  
+Second line.
+</code></pre></div></div>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>First line.<span class="nt">&lt;br&gt;</span>
+Second line.
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="headings">3. Headings</h2>
+
+<p>Markdown supports headings from level 1 to level 6.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gh"># H1</span>
+<span class="gu">## H2</span>
+<span class="gu">### H3</span>
+<span class="gu">#### H4</span>
+<span class="gu">##### H5</span>
+<span class="gu">###### H6</span>
+</code></pre></div></div>
+
+<h3 id="heading-ids-in-kramdown">Heading IDs in kramdown</h3>
+
+<p>kramdown lets you assign explicit IDs to headings, which is useful for stable anchor links.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gu">## Installation {#installation}</span>
+</code></pre></div></div>
+
+<p>You can then link to it with:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">Jump to Installation</span><span class="p">](</span><span class="sx">#installation</span><span class="p">)</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="emphasis">4. Emphasis</h2>
+
+<h3 id="italic">Italic</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="ge">*italic*</span>
+<span class="ge">_italic_</span>
+</code></pre></div></div>
+
+<h3 id="bold">Bold</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gs">**bold**</span>
+<span class="gs">__bold__</span>
+</code></pre></div></div>
+
+<h3 id="bold--italic">Bold + italic</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="ges">***bold italic***</span>
+<span class="gs">___bold italic__</span>_
+</code></pre></div></div>
+
+<h3 id="strikethrough">Strikethrough</h3>
+
+<p>This is commonly available when using GFM-style parsing.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>~~strikethrough~~
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="blockquotes">5. Blockquotes</h2>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gt">&gt; This is a blockquote.</span>
+</code></pre></div></div>
+
+<p>Nested blockquotes:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gt">&gt; Outer quote</span>
+<span class="gt">&gt;&gt; Inner quote</span>
+</code></pre></div></div>
+
+<p>Blockquote with multiple paragraphs:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gt">&gt; First paragraph.</span>
+<span class="gt">&gt;</span>
+<span class="gt">&gt; Second paragraph.</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="lists">6. Lists</h2>
+
+<h3 id="unordered-list">Unordered list</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">-</span> Item one
+<span class="p">-</span> Item two
+<span class="p">-</span> Item three
+</code></pre></div></div>
+
+<p>You can also use <code class="language-plaintext highlighter-rouge">*</code> or <code class="language-plaintext highlighter-rouge">+</code>:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">*</span> Item one
+<span class="p">*</span> Item two
+</code></pre></div></div>
+
+<h3 id="ordered-list">Ordered list</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">1.</span> First
+<span class="p">2.</span> Second
+<span class="p">3.</span> Third
+</code></pre></div></div>
+
+<h3 id="nested-list">Nested list</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">-</span> Parent
+<span class="p">  -</span> Child
+<span class="p">  -</span> Child
+<span class="p">-</span> Parent
+</code></pre></div></div>
+
+<h3 id="task-list">Task list</h3>
+
+<p>Often available with GFM-style input.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">-</span> [x] Done
+<span class="p">-</span> [ ] Not done
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="links">7. Links</h2>
+
+<h3 id="inline-link">Inline link</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">OpenAI</span><span class="p">](</span><span class="sx">https://openai.com</span><span class="p">)</span>
+</code></pre></div></div>
+
+<h3 id="link-with-title">Link with title</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">OpenAI</span><span class="p">](</span><span class="sx">https://openai.com</span> <span class="nn">"OpenAI homepage"</span><span class="p">)</span>
+</code></pre></div></div>
+
+<h3 id="reference-style-link">Reference-style link</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">OpenAI</span><span class="p">][</span><span class="ss">openai</span><span class="p">]</span>
+
+<span class="p">[</span><span class="ss">openai</span><span class="p">]:</span> <span class="sx">[https://openai.com](https://openai.com)</span>
+</code></pre></div></div>
+
+<h3 id="link-to-local-page-or-file">Link to local page or file</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">About</span><span class="p">](</span><span class="sx">/about/</span><span class="p">)</span>
+<span class="p">[</span><span class="nv">My PDF</span><span class="p">](</span><span class="sx">/assets/files/example.pdf</span><span class="p">)</span>
+</code></pre></div></div>
+
+<h3 id="link-to-heading-anchor">Link to heading anchor</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">Go to Lists</span><span class="p">](</span><span class="sx">#lists</span><span class="p">)</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="images">8. Images</h2>
+
+<h3 id="inline-image">Inline image</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">![</span><span class="nv">Alt text</span><span class="p">](</span><span class="sx">/assets/images/example.png</span><span class="p">)</span>
+</code></pre></div></div>
+
+<h3 id="image-with-title">Image with title</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">![</span><span class="nv">Alt text</span><span class="p">](</span><span class="sx">/assets/images/example.png</span> <span class="nn">"Optional title"</span><span class="p">)</span>
+</code></pre></div></div>
+
+<h3 id="linked-image">Linked image</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">![Alt text</span><span class="p">](</span><span class="sx">/assets/images/example.png</span><span class="p">)</span>](https://example.com)
+</code></pre></div></div>
+
+<h3 id="reference-style-image">Reference-style image</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">![</span><span class="nv">Alt text</span><span class="p">][</span><span class="ss">logo</span><span class="p">]</span>
+
+<span class="p">[</span><span class="ss">logo</span><span class="p">]:</span> <span class="sx">/assets/images/example.png</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="inline-code-and-code-blocks">9. Inline code and code blocks</h2>
+
+<h3 id="inline-code">Inline code</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Use the <span class="sb">`bundle exec jekyll serve`</span> command.
+</code></pre></div></div>
+
+<h3 id="fenced-code-block">Fenced code block</h3>
+
+<pre><code>```bash
+bundle exec jekyll serve
+```</code></pre>
+
+<h3 id="fenced-code-block-with-language">Fenced code block with language</h3>
+
+<pre><code>```powershell
+Get-ChildItem -Path .
+```</code></pre>
+
+<h3 id="indented-code-block">Indented code block</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>    This is an indented code block.
+</code></pre></div></div>
+
+<h3 id="escaping-backticks-in-inline-code">Escaping backticks in inline code</h3>
+
+<p>Use double backticks when the code itself contains a backtick.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="sb">``code with a ` backtick``</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="horizontal-rules">10. Horizontal rules</h2>
+
+<p>Any of these usually works:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">---
+</span></code></pre></div></div>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">***
+</span></code></pre></div></div>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="ge">__</span>_
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="tables">11. Tables</h2>
+
+<p>Tables are widely used in Jekyll sites when supported by the active parser/input mode.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>| Name | Role | Status |
+|------|------|--------|
+| Sam  | Admin | Active |
+| Lee  | User  | Pending |
+</code></pre></div></div>
+
+<p>Alignment:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>| Left | Center | Right |
+|:-----|:------:|------:|
+| A    | B      | C     |
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="escaping-special-characters">12. Escaping special characters</h2>
+
+<p>Use a backslash to escape Markdown punctuation.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="se">\*</span>not italic<span class="se">\*</span>
+<span class="se">\#</span> not a heading
+<span class="se">\[</span>not a link<span class="se">\]</span>
+</code></pre></div></div>
+
+<p>Common characters you may escape include:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>\\ ` * _ { } [ ] ( ) # + - . ! &gt;
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="html-inside-markdown">13. HTML inside Markdown</h2>
+
+<p>Jekyll/kramdown allows raw HTML in Markdown files.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"note"</span><span class="nt">&gt;</span>
+  This is raw HTML inside Markdown.
+<span class="nt">&lt;/div&gt;</span>
+</code></pre></div></div>
+
+<p>Useful examples:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;kbd&gt;</span>Ctrl<span class="nt">&lt;/kbd&gt;</span>+<span class="nt">&lt;kbd&gt;</span>C<span class="nt">&lt;/kbd&gt;</span>
+<span class="nt">&lt;sup&gt;</span>2<span class="nt">&lt;/sup&gt;</span>
+<span class="nt">&lt;sub&gt;</span>2<span class="nt">&lt;/sub&gt;</span>
+<span class="nt">&lt;mark&gt;</span>highlighted<span class="nt">&lt;/mark&gt;</span>
+</code></pre></div></div>
+
+<p>Use raw HTML when Markdown syntax does not cover the formatting you need.</p>
+
+<hr />
+
+<h2 id="automatic-ids-and-manual-ids">14. Automatic IDs and manual IDs</h2>
+
+<p>kramdown can generate header IDs automatically, and it also supports manually assigned IDs.</p>
+
+<h3 id="manual-block-id">Manual block ID</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>A paragraph with an explicit ID.
+{: #my-paragraph}
+</code></pre></div></div>
+
+<h3 id="manual-class">Manual class</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>A paragraph with a CSS class.
+{: .note}
+</code></pre></div></div>
+
+<h3 id="multiple-attributes">Multiple attributes</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>A paragraph with both.
+{: #important-note .note .warning}
+</code></pre></div></div>
+
+<p>This syntax is one of the most useful kramdown extensions in Jekyll.</p>
+
+<hr />
+
+<h2 id="attribute-lists-ial">15. Attribute lists (IAL)</h2>
+
+<p>IAL stands for <strong>Inline Attribute List</strong> in kramdown.</p>
+
+<p>You can attach attributes to many block elements.</p>
+
+<h3 id="paragraph-1">Paragraph</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>This paragraph has a class.
+{: .callout}
+</code></pre></div></div>
+
+<h3 id="heading">Heading</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gu">## Warning {#warning .title}</span>
+</code></pre></div></div>
+
+<h3 id="list">List</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">-</span> One
+<span class="p">-</span> Two
+{: .compact-list}
+</code></pre></div></div>
+
+<h3 id="image-with-attributes">Image with attributes</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">![</span><span class="nv">Diagram</span><span class="p">](</span><span class="sx">/assets/images/diagram.png</span><span class="p">)</span>{: width="600" .shadowed }
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="definition-lists">16. Definition lists</h2>
+
+<p>kramdown supports definition lists.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Term 1
+: Definition for term 1
+
+Term 2
+: Definition for term 2
+: Another definition for term 2
+</code></pre></div></div>
+
+<p>Useful for glossaries and references.</p>
+
+<hr />
+
+<h2 id="footnotes">17. Footnotes</h2>
+
+<p>kramdown supports footnotes.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Here is a statement with a footnote.[^1]
+
+<span class="p">[</span><span class="ss">^1</span><span class="p">]:</span> <span class="sx">This</span> is the footnote text.
+</code></pre></div></div>
+
+<p>Footnotes can span multiple lines:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Here is another footnote example.[^long]
+
+<span class="p">[</span><span class="ss">^long</span><span class="p">]:</span> <span class="sx">This</span> footnote continues
+    on the next indented line.
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="abbreviations">18. Abbreviations</h2>
+
+<p>kramdown supports abbreviations.</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The HTML specification is widely used.
+
+<span class="err">*</span>[HTML]: HyperText Markup Language
+</code></pre></div></div>
+
+<p>When rendered, <code class="language-plaintext highlighter-rouge">HTML</code> may show the full expansion depending on styling/output.</p>
+
+<hr />
+
+<h2 id="typographic-symbols-and-smart-quotes">19. Typographic symbols and smart quotes</h2>
+
+<p>Depending on configuration, typographic replacements may occur.</p>
+
+<p>Examples you may write normally:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>"quotes"
+-- dashes --
+... ellipsis ...
+</code></pre></div></div>
+
+<p>Actual output depends on configuration and parser options.</p>
+
+<hr />
+
+<h2 id="math-support">20. Math support</h2>
+
+<p>Math is <strong>not guaranteed by Markdown alone</strong>. It depends on your Jekyll setup, theme, and math rendering approach.</p>
+
+<p>A common style is:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Inline math: $E = mc^2$
+
+Block math:
+$$
+a^2 + b^2 = c^2
+$$
+</code></pre></div></div>
+
+<p>This usually requires MathJax, KaTeX, or theme/plugin support.</p>
+
+<hr />
+
+<h2 id="liquid-in-markdown-files">21. Liquid in Markdown files</h2>
+
+<p>Jekyll lets you use Liquid templating in Markdown documents.</p>
+
+<h3 id="output-a-variable">Output a variable</h3>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{{</span><span class="w"> </span><span class="nv">page</span><span class="p">.</span><span class="nv">title</span><span class="w"> </span><span class="cp">}}</span>
+</code></pre></div></div>
+
+<h3 id="use-a-filter">Use a filter</h3>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{{</span><span class="w"> </span><span class="s2">"/assets/files/example.pdf"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="nf">relative_url</span><span class="w"> </span><span class="cp">}}</span>
+</code></pre></div></div>
+
+<h3 id="conditional-example">Conditional example</h3>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">if</span><span class="w"> </span><span class="nv">page</span><span class="p">.</span><span class="nv">title</span><span class="w"> </span><span class="cp">%}</span>
+# <span class="cp">{{</span><span class="w"> </span><span class="nv">page</span><span class="p">.</span><span class="nv">title</span><span class="w"> </span><span class="cp">}}</span>
+<span class="cp">{%</span><span class="w"> </span><span class="nt">endif</span><span class="w"> </span><span class="cp">%}</span>
+</code></pre></div></div>
+
+<h3 id="loop-example">Loop example</h3>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">for</span><span class="w"> </span><span class="nv">post</span><span class="w"> </span><span class="nt">in</span><span class="w"> </span><span class="nv">site</span><span class="p">.</span><span class="nv">posts</span><span class="w"> </span><span class="na">limit</span><span class="o">:</span><span class="mi">5</span><span class="w"> </span><span class="cp">%}</span>
+- [<span class="cp">{{</span><span class="w"> </span><span class="nv">post</span><span class="p">.</span><span class="nv">title</span><span class="w"> </span><span class="cp">}}</span>](<span class="cp">{{</span><span class="w"> </span><span class="nv">post</span><span class="p">.</span><span class="nv">url</span><span class="w"> </span><span class="cp">}}</span>)
+<span class="cp">{%</span><span class="w"> </span><span class="nt">endfor</span><span class="w"> </span><span class="cp">%}</span>
+</code></pre></div></div>
+
+<h3 id="warning-about-liquid-and-code-examples">Warning about Liquid and code examples</h3>
+
+<p>If you want to show Liquid syntax literally, wrap it so Jekyll does not execute it:</p>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{{</span><span class="w"> </span><span class="nv">page</span><span class="p">.</span><span class="nv">title</span><span class="w"> </span><span class="cp">}}</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="comments">22. Comments</h2>
+
+<h3 id="html-comment">HTML comment</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code></code></pre></div></div>
+
+<h3 id="liquid-comment">Liquid comment</h3>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">comment</span><span class="w"> </span><span class="cp">%}</span><span class="c">
+This will not be rendered.
+</span><span class="cp">{%</span><span class="w"> </span><span class="nt">endcomment</span><span class="w"> </span><span class="cp">%}</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="auto-linking-and-bare-urls">23. Auto-linking and bare URLs</h2>
+
+<p>Do not assume a plain bare URL will always render as a clickable link in every Jekyll setup.</p>
+
+<p>Safer form:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">https://example.com</span><span class="p">](</span><span class="sx">https://example.com</span><span class="p">)</span>
+</code></pre></div></div>
+
+<p>Or the standard link form:</p>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">Example</span><span class="p">](</span><span class="sx">https://example.com</span><span class="p">)</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="mixed-markdown-html-examples">24. Mixed Markdown + HTML examples</h2>
+
+<h3 id="collapsible-section">Collapsible section</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;details&gt;</span>
+  <span class="nt">&lt;summary&gt;</span>Click to expand<span class="nt">&lt;/summary&gt;</span>
+
+  Hidden content written in <span class="gs">**Markdown**</span>.
+<span class="nt">&lt;/details&gt;</span>
+</code></pre></div></div>
+
+<h3 id="keyboard-shortcut">Keyboard shortcut</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Press <span class="nt">&lt;kbd&gt;</span>Ctrl<span class="nt">&lt;/kbd&gt;</span>+<span class="nt">&lt;kbd&gt;</span>S<span class="nt">&lt;/kbd&gt;</span> to save.
+</code></pre></div></div>
+
+<h3 id="superscript--subscript">Superscript / subscript</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>H<span class="nt">&lt;sub&gt;</span>2<span class="nt">&lt;/sub&gt;</span>O
+x<span class="nt">&lt;sup&gt;</span>2<span class="nt">&lt;/sup&gt;</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="common-block-attribute-patterns">25. Common block attribute patterns</h2>
+
+<p>These are especially handy in Jekyll sites using kramdown.</p>
+
+<h3 id="add-an-id-to-a-paragraph">Add an ID to a paragraph</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Remember this paragraph.
+{: #remember-this }
+</code></pre></div></div>
+
+<h3 id="add-classes-for-styling">Add classes for styling</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Important note.
+{: .notice .notice-warning }
+</code></pre></div></div>
+
+<h3 id="add-attributes-to-a-blockquote">Add attributes to a blockquote</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gt">&gt; Warning: back up your site first.</span>
+{: .warning }
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="syntax-you-may-expect-but-should-verify">26. Syntax you may expect but should verify</h2>
+
+<p>Some syntax depends on parser mode, plugins, or theme behavior.</p>
+
+<h3 id="task-lists">Task lists</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">-</span> [x] Completed
+<span class="p">-</span> [ ] Pending
+</code></pre></div></div>
+
+<h3 id="strikethrough-1">Strikethrough</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>~~old text~~
+</code></pre></div></div>
+
+<h3 id="tables">Tables</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>| A | B |
+|---|---|
+| 1 | 2 |
+</code></pre></div></div>
+
+<h3 id="emoji">Emoji</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>:smile:
+</code></pre></div></div>
+
+<h3 id="math">Math</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$$x + y = z$$
+</code></pre></div></div>
+
+<p>These often work, but not in every Jekyll configuration.</p>
+
+<hr />
+
+<h2 id="things-that-are-not-really-markdown-tokens-but-matter-in-jekyll">27. Things that are not really “Markdown tokens” but matter in Jekyll</h2>
+
+<h3 id="front-matter-separators">Front matter separators</h3>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
+</code></pre></div></div>
+
+<p>These are not normal Markdown content; they mark the YAML front matter block.</p>
+
+<h3 id="liquid-delimiters">Liquid delimiters</h3>
+
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{{</span><span class="w"> </span><span class="nv">variable</span><span class="w"> </span><span class="cp">}}</span>
+<span class="cp">{%</span><span class="w"> </span><span class="nt">tag</span><span class="w"> </span><span class="cp">%}</span>
+</code></pre></div></div>
+
+<p>These belong to Liquid, not Markdown, but they are commonly used inside Jekyll Markdown files.</p>
+
+<h3 id="html-tags">HTML tags</h3>
+
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;div&gt;&lt;/div&gt;</span>
+</code></pre></div></div>
+
+<p>These are HTML, but Jekyll Markdown files often include them.</p>
+
+<hr />
+
+<h2 id="copy-ready-examples-by-task">28. Copy-ready examples by task</h2>
+
+<h3 id="create-a-note-box">Create a note box</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gt">&gt; **Note:** Review `_config.yml` after changing plugins.</span>
+{: .notice }
+</code></pre></div></div>
+
+<h3 id="create-a-section-with-a-stable-anchor">Create a section with a stable anchor</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gu">## Restore workflow {#restore-workflow}</span>
+</code></pre></div></div>
+
+<h3 id="link-to-a-local-asset">Link to a local asset</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">Download the ZIP</span><span class="p">](</span><span class="sx">/assets/files/toolkit.zip</span><span class="p">)</span>
+</code></pre></div></div>
+
+<h3 id="show-a-shell-command">Show a shell command</h3>
+
+<pre><code>```bash
+bundle exec jekyll build
+```</code></pre>
+
+<h3 id="show-powershell">Show PowerShell</h3>
+
+<pre><code>```powershell
+Get-ChildItem -Force
+```</code></pre>
+
+<h3 id="create-a-glossary-entry">Create a glossary entry</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Front matter
+: YAML metadata at the top of a Jekyll file.
+</code></pre></div></div>
+
+<h3 id="add-a-footnote">Add a footnote</h3>
+
+<div class="language-md highlighter-rouge"><div class="highlight"><pre class="highlight"><code>This behavior depends on configuration.[^config]
+
+<span class="p">[</span><span class="ss">^config</span><span class="p">]:</span> <span class="sx">Check</span> <span class="sb">`_config.yml`</span> and theme docs. 
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="recommended-habits-for-jekyll-writing">29. Recommended habits for Jekyll writing</h2>
+
+<ol>
+  <li>Use explicit heading IDs when you want stable anchors.</li>
+  <li>Prefer normal Markdown first; use HTML only when needed.</li>
+  <li>Use fenced code blocks with a language whenever possible.</li>
+  <li>Use absolute asset paths like <code class="language-plaintext highlighter-rouge">/assets/...</code> for site files.</li>
+  <li>Be careful when showing Liquid examples, use a raw block to prevent Liquid from rendering.</li>
+  <li>Verify parser-dependent features such as task lists, math, emoji, and strikethrough.</li>
+</ol>
+
+<hr />
+
+<h2 id="one-page-syntax-index">30. One-page syntax index</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Purpose</th>
+      <th>Syntax</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Front matter</td>
+      <td><code class="language-plaintext highlighter-rouge">---</code> YAML <code class="language-plaintext highlighter-rouge">---</code></td>
+    </tr>
+    <tr>
+      <td>H1-H6</td>
+      <td><code class="language-plaintext highlighter-rouge">#</code> through <code class="language-plaintext highlighter-rouge">######</code></td>
+    </tr>
+    <tr>
+      <td>Italic</td>
+      <td><code class="language-plaintext highlighter-rouge">*text*</code> or <code class="language-plaintext highlighter-rouge">_text_</code></td>
+    </tr>
+    <tr>
+      <td>Bold</td>
+      <td><code class="language-plaintext highlighter-rouge">**text**</code> or <code class="language-plaintext highlighter-rouge">__text__</code></td>
+    </tr>
+    <tr>
+      <td>Bold italic</td>
+      <td><code class="language-plaintext highlighter-rouge">***text***</code></td>
+    </tr>
+    <tr>
+      <td>Strikethrough</td>
+      <td><code class="language-plaintext highlighter-rouge">~~text~~</code></td>
+    </tr>
+    <tr>
+      <td>Blockquote</td>
+      <td><code class="language-plaintext highlighter-rouge">&gt; quote</code></td>
+    </tr>
+    <tr>
+      <td>Unordered list</td>
+      <td><code class="language-plaintext highlighter-rouge">- item</code></td>
+    </tr>
+    <tr>
+      <td>Ordered list</td>
+      <td><code class="language-plaintext highlighter-rouge">1. item</code></td>
+    </tr>
+    <tr>
+      <td>Task list</td>
+      <td><code class="language-plaintext highlighter-rouge">- [ ] item</code></td>
+    </tr>
+    <tr>
+      <td>Link</td>
+      <td><code class="language-plaintext highlighter-rouge">[text](url)</code></td>
+    </tr>
+    <tr>
+      <td>Image</td>
+      <td><code class="language-plaintext highlighter-rouge">![alt](url)</code></td>
+    </tr>
+    <tr>
+      <td>Inline code</td>
+      <td><code class="language-plaintext highlighter-rouge">`code`</code></td>
+    </tr>
+    <tr>
+      <td>Fenced code</td>
+      <td><code>\`\`\`lang</code></td>
+    </tr>
+    <tr>
+      <td>Horizontal rule</td>
+      <td><code class="language-plaintext highlighter-rouge">---</code></td>
+    </tr>
+    <tr>
+      <td>Table</td>
+      <td><code class="language-plaintext highlighter-rouge">\| a \| b \|</code></td>
+    </tr>
+    <tr>
+      <td>Footnote ref</td>
+      <td><code class="language-plaintext highlighter-rouge">[^1]</code></td>
+    </tr>
+    <tr>
+      <td>Footnote def</td>
+      <td><code class="language-plaintext highlighter-rouge">[^1]: note</code></td>
+    </tr>
+    <tr>
+      <td>Definition list</td>
+      <td><code class="language-plaintext highlighter-rouge">Term</code> then <code class="language-plaintext highlighter-rouge">: Definition</code></td>
+    </tr>
+    <tr>
+      <td>Abbreviation</td>
+      <td><code class="language-plaintext highlighter-rouge">*[HTML]: HyperText Markup Language</code></td>
+    </tr>
+    <tr>
+      <td>Header ID</td>
+      <td><code class="language-plaintext highlighter-rouge">## Title {#id}</code></td>
+    </tr>
+    <tr>
+      <td>Block attributes</td>
+      <td><code class="language-plaintext highlighter-rouge">{: .class #id }</code></td>
+    </tr>
+    <tr>
+      <td>HTML</td>
+      <td><code class="language-plaintext highlighter-rouge">&lt;div&gt;...&lt;/div&gt;</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="liquid-examples">Liquid examples</h2>
+
+<ul>
+  <li>Liquid output: <code class="language-plaintext highlighter-rouge">{{ page.title }}</code></li>
+  <li>Liquid tag: <code class="language-plaintext highlighter-rouge">{% if page.title %}...{% endif %}</code></li>
+</ul>
+
+<h3 id="raw-liquid-escape">Raw Liquid escape</h3>
+
+<p>Use a raw/endraw block to prevent Liquid from executing:</p>
+
+<h2 id="final-note">31. Final note</h2>
+
+<p>If something in this file does not render the way you expect, the first places to check are:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">_config.yml</code></li>
+  <li>your active Jekyll theme</li>
+  <li>whether you are using standard kramdown input or GFM-style input through kramdown</li>
+  <li>whether a feature requires additional JavaScript, CSS, or a plugin</li>
+</ul>
+
+<p>For everyday authoring, the syntax in this document covers the vast majority of what you will actually need.</p>
+
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#jekyll" class="page__taxonomy-item p-category" rel="tag">jekyll</a><span class="sep">, </span>
+    
+      <a href="/tags/#kramdown" class="page__taxonomy-item p-category" rel="tag">kramdown</a><span class="sep">, </span>
+    
+      <a href="/tags/#markdown" class="page__taxonomy-item p-category" rel="tag">markdown</a><span class="sep">, </span>
+    
+      <a href="/tags/#reference" class="page__taxonomy-item p-category" rel="tag">reference</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-03-14T19:27:13+00:00">March 14, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Jekyll+Markdown+Syntax+Reference%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F14%2FJekyll-Markdown-Syntax-Reference.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F14%2FJekyll-Markdown-Syntax-Reference.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/03/14/Jekyll-Markdown-Syntax-Reference.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Jekyll+Markdown+Syntax+Reference%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F14%2FJekyll-Markdown-Syntax-Reference.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/03/13/introduction-to-playwright.html" class="pagination--pager" title="Introduction to Playwright">Previous</a>
+    
+    
+      <a href="/2026/03/15/exploring-agentic-ai.html" class="pagination--pager" title="Exploring Agentic AI and Building a Personal Agent Stack">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

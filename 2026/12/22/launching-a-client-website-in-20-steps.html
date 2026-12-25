@@ -1,0 +1,1546 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Launching a Website on Your Own Host: Two Ways to Do It | Highland Services</title>
+<meta name="description" content="Two checklists for replacing an old website with a fast Jekyll site that publishes itself: an easy way that runs entirely in your browser, and one with a local test bench on your PC.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Launching a Website on Your Own Host: Two Ways to Do It">
+<meta property="og:url" content="https://pspowell.github.io/2026/12/22/launching-a-client-website-in-20-steps.html">
+
+
+  <meta property="og:description" content="Two checklists for replacing an old website with a fast Jekyll site that publishes itself: an easy way that runs entirely in your browser, and one with a local test bench on your PC.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Launching a Website on Your Own Host: Two Ways to Do It">
+  <meta name="twitter:description" content="Two checklists for replacing an old website with a fast Jekyll site that publishes itself: an easy way that runs entirely in your browser, and one with a local test bench on your PC.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/12/22/launching-a-client-website-in-20-steps.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-12-22T17:30:00+00:00">
+
+
+
+  <meta property="article:modified_time" content="2026-12-22T00:00:00+00:00">
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/12/22/launching-a-client-website-in-20-steps.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Launching a Website on Your Own Host: Two Ways to Do It">
+    <meta itemprop="description" content="Two checklists for replacing an old website with a fast Jekyll site that publishes itself: an easy way that runs entirely in your browser, and one with a local test bench on your PC.">
+    <meta itemprop="datePublished" content="2026-12-22T17:30:00+00:00">
+    <meta itemprop="dateModified" content="2026-12-22T00:00:00+00:00">
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/12/22/launching-a-client-website-in-20-steps.html" itemprop="url">Launching a Website on Your Own Host: Two Ways to Do It
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T17:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          14 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#two-options">Two Options</a></li><li><a href="#who-does-what">Who Does What</a></li><li><a href="#how-to-use-the-checklists">How to Use the Checklists</a></li><li><a href="#option-a-no-local-copy">Option A: No Local Copy</a><ul><li><a href="#get-access">Get Access</a><ul><li><a href="#step-a1-create-a-github-account">Step A1: Create a GitHub account</a></li><li><a href="#step-a2-create-a-public-repo">Step A2: Create a public repo</a></li><li><a href="#step-a3-add-the-site-builder-as-a-collaborator">Step A3: Add the site builder as a collaborator</a></li><li><a href="#step-a4-accept-the-invitation">Step A4: Accept the invitation</a></li><li><a href="#step-a5-confirm-hosting-access">Step A5: Confirm hosting access</a></li></ul></li><li><a href="#protect-the-old-site">Protect the Old Site</a><ul><li><a href="#step-a6-back-up-the-old-site">Step A6: Back up the old site</a></li></ul></li><li><a href="#build-the-new-site">Build the New Site</a><ul><li><a href="#step-a7-build-the-site">Step A7: Build the site</a></li><li><a href="#step-a8-review-the-preview-site">Step A8: Review the preview site</a></li></ul></li><li><a href="#connect-github-to-your-web-host">Connect GitHub to Your Web Host</a><ul><li><a href="#step-a9-create-the-publishing-key">Step A9: Create the publishing key</a></li><li><a href="#step-a10-save-the-secrets-in-github">Step A10: Save the secrets in GitHub</a></li><li><a href="#step-a11-add-the-auto-publish-action">Step A11: Add the auto-publish action</a></li></ul></li><li><a href="#go-live">Go Live</a><ul><li><a href="#step-a12-prepare-for-production">Step A12: Prepare for production</a></li><li><a href="#step-a13-check-the-dry-run">Step A13: Check the dry run</a></li><li><a href="#step-a14-go-live">Step A14: Go live</a></li><li><a href="#step-a15-make-a-test-change">Step A15: Make a test change</a></li></ul></li></ul></li><li><a href="#option-b-local-test-bench">Option B: Local Test Bench</a><ul><li><a href="#get-access-and-set-up-the-pc">Get Access and Set Up the PC</a><ul><li><a href="#steps-b1-to-b5-accounts-and-access">Steps B1 to B5: Accounts and access</a></li><li><a href="#step-b6-install-wsl-and-create-an-ssh-key-new-computer-only">Step B6: Install WSL and create an SSH key (new computer only)</a></li><li><a href="#step-b7-set-up-jekyll-and-your-main-site-new-computer-only">Step B7: Set up Jekyll and your main site (new computer only)</a></li><li><a href="#step-b8-install-vs-code-new-computer-only-optional">Step B8: Install VS Code (new computer only, optional)</a></li><li><a href="#step-b9-authorize-your-ssh-key">Step B9: Authorize your SSH key</a></li><li><a href="#step-b10-add-the-ssh-nickname-and-test-it">Step B10: Add the SSH nickname and test it</a></li></ul></li><li><a href="#protect-the-old-site-1">Protect the Old Site</a><ul><li><a href="#step-b11-back-up-the-old-site">Step B11: Back up the old site</a></li></ul></li><li><a href="#build-the-new-site-1">Build the New Site</a><ul><li><a href="#step-b12-build-the-site">Step B12: Build the site</a></li><li><a href="#step-b13-clone-the-repo-to-your-pc">Step B13: Clone the repo to your PC</a></li><li><a href="#step-b14-review-it-on-the-test-bench">Step B14: Review it on the test bench</a></li></ul></li><li><a href="#go-live-1">Go Live</a><ul><li><a href="#step-b15-prepare-for-production">Step B15: Prepare for production</a></li><li><a href="#step-b16-do-a-dry-run">Step B16: Do a dry run</a></li><li><a href="#step-b17-go-live">Step B17: Go live</a></li></ul></li><li><a href="#make-publishing-automatic">Make Publishing Automatic</a><ul><li><a href="#step-b18-create-the-auto-publish-key-and-secrets">Step B18: Create the auto-publish key and secrets</a></li><li><a href="#step-b19-add-the-auto-publish-action">Step B19: Add the auto-publish action</a></li><li><a href="#step-b20-turn-on-live-publishing-and-test-it">Step B20: Turn on live publishing and test it</a></li></ul></li></ul></li></ul>
+            </nav>
+          </aside>
+        
+        <p>These are two checklists for replacing an old website with a fast, simple Jekyll site on your own web host. Both end in the same place: you save a change, and the live site updates itself.</p>
+
+<h2 id="two-options">Two Options</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th> </th>
+      <th>Option A: No local copy</th>
+      <th>Option B: Local test bench</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Where the work happens</td>
+      <td>In your web browser</td>
+      <td>On a Windows PC, plus the browser</td>
+    </tr>
+    <tr>
+      <td>What you install</td>
+      <td>Nothing</td>
+      <td>WSL, Jekyll and, if you like, VS Code</td>
+    </tr>
+    <tr>
+      <td>How you check a change</td>
+      <td>On a preview site, after you save it</td>
+      <td>On your own PC, before anyone else can see it</td>
+    </tr>
+    <tr>
+      <td>Steps</td>
+      <td>15</td>
+      <td>20</td>
+    </tr>
+    <tr>
+      <td>Best for</td>
+      <td>Most sites, and anyone who just wants to update pages</td>
+      <td>Frequent or larger changes, and people who like to test first</td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="notice--info"><strong>Start with Option A.</strong> You can add a local test bench later without redoing anything, because the site itself lives on GitHub either way.</p>
+
+<h2 id="who-does-what">Who Does What</h2>
+
+<ul>
+  <li><strong>Site owner:</strong> the person or business the website belongs to. The GitHub account, the web hosting and the domain are theirs.</li>
+  <li><strong>Site builder:</strong> whoever connects the pieces and builds the site. That can be the owner, a friend or someone they hire.</li>
+</ul>
+
+<p>If the owner is also the builder, skip the two steps about inviting a collaborator (A3 and A4).</p>
+
+<h2 id="how-to-use-the-checklists">How to Use the Checklists</h2>
+
+<p>Each step has up to four parts:</p>
+
+<ul>
+  <li><strong>Deliverable:</strong> what you can point to when the step is done. If you can’t, don’t move on.</li>
+  <li><strong>Location:</strong> where to do it, or where to find the script.</li>
+  <li><strong>Helper:</strong> a request you can paste into Claude or another AI assistant to be guided through the step.</li>
+  <li><strong>Snag:</strong> what tends to go wrong.</li>
+</ul>
+
+<p>Replace the words in capitals with your own:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Word</th>
+      <th>Means</th>
+      <th>Example</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">OWNER</code></td>
+      <td>The site owner’s GitHub username</td>
+      <td><code class="language-plaintext highlighter-rouge">janesmith</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">REPO</code></td>
+      <td>The site’s repo on GitHub</td>
+      <td><code class="language-plaintext highlighter-rouge">janesmith.github.io</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DOMAIN</code></td>
+      <td>The site’s web address</td>
+      <td><code class="language-plaintext highlighter-rouge">www.example.com</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">HOST</code> and <code class="language-plaintext highlighter-rouge">PORT</code></td>
+      <td>Your server’s name and SSH port, from your web host</td>
+      <td><code class="language-plaintext highlighter-rouge">server.example.net</code>, <code class="language-plaintext highlighter-rouge">22</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">SITE</code></td>
+      <td>A short SSH nickname for the server (Option B only)</td>
+      <td><code class="language-plaintext highlighter-rouge">example</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p class="notice--warning"><strong>Never paste a password or a private key into an AI chat.</strong> A helper can guide you without seeing either one.</p>
+
+<h2 id="option-a-no-local-copy">Option A: No Local Copy</h2>
+
+<p>Everything here happens in a web browser. The five milestones are in bold.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Who</th>
+      <th>What</th>
+      <th>Deliverable</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A1</td>
+      <td>Site owner</td>
+      <td>Create a GitHub account</td>
+      <td>Working GitHub login</td>
+    </tr>
+    <tr>
+      <td>A2</td>
+      <td>Site owner</td>
+      <td>Create a public repo</td>
+      <td>Empty repo at github.com/OWNER/REPO</td>
+    </tr>
+    <tr>
+      <td>A3</td>
+      <td>Site owner</td>
+      <td>Add the site builder as a collaborator</td>
+      <td>Invitation sent</td>
+    </tr>
+    <tr>
+      <td>A4</td>
+      <td>Site builder</td>
+      <td>Accept the invitation</td>
+      <td>Builder can change the repo</td>
+    </tr>
+    <tr>
+      <td>A5</td>
+      <td>Site builder</td>
+      <td>Confirm hosting access</td>
+      <td><strong>Milestone 1, Access ready:</strong> cPanel login and Terminal both work</td>
+    </tr>
+    <tr>
+      <td>A6</td>
+      <td>Site builder</td>
+      <td>Back up the old site</td>
+      <td><strong>Milestone 2, Old site safe:</strong> backup downloaded, including any database</td>
+    </tr>
+    <tr>
+      <td>A7</td>
+      <td>Site builder</td>
+      <td>Build the site</td>
+      <td>Pages and <code class="language-plaintext highlighter-rouge">_config.yml</code> in the repo</td>
+    </tr>
+    <tr>
+      <td>A8</td>
+      <td>Both</td>
+      <td>Review the preview site</td>
+      <td><strong>Milestone 3, Site approved:</strong> the owner is happy with the preview</td>
+    </tr>
+    <tr>
+      <td>A9</td>
+      <td>Site builder</td>
+      <td>Create the publishing key</td>
+      <td>Deploy-only key authorized on the server</td>
+    </tr>
+    <tr>
+      <td>A10</td>
+      <td>Site builder</td>
+      <td>Save the secrets in GitHub</td>
+      <td>Five secrets listed in the repo’s settings</td>
+    </tr>
+    <tr>
+      <td>A11</td>
+      <td>Site builder</td>
+      <td>Add the auto-publish action</td>
+      <td>Clean dry run in the Actions tab</td>
+    </tr>
+    <tr>
+      <td>A12</td>
+      <td>Site builder</td>
+      <td>Prepare for production</td>
+      <td>Real address set, search engines allowed, <code class="language-plaintext highlighter-rouge">.htaccess</code> in the repo</td>
+    </tr>
+    <tr>
+      <td>A13</td>
+      <td>Site builder</td>
+      <td>Check the dry run</td>
+      <td>A deletion list you’ve read</td>
+    </tr>
+    <tr>
+      <td>A14</td>
+      <td>Site builder</td>
+      <td>Go live</td>
+      <td><strong>Milestone 4, Site live:</strong> new site at DOMAIN, with HTTPS and the 404 page working</td>
+    </tr>
+    <tr>
+      <td>A15</td>
+      <td>Both</td>
+      <td>Make a test change</td>
+      <td><strong>Milestone 5, Hands-off publishing:</strong> an edit made in the browser reaches DOMAIN on its own</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="get-access">Get Access</h3>
+
+<h4 id="step-a1-create-a-github-account">Step A1: Create a GitHub account</h4>
+
+<p><strong>Location:</strong> <a href="https://github.com/signup">github.com/signup</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me step by step on creating a GitHub account.</p>
+</blockquote>
+
+<h4 id="step-a2-create-a-public-repo">Step A2: Create a public repo</h4>
+
+<p><strong>Location:</strong> <a href="https://github.com/new">github.com/new</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me step by step on creating a public GitHub repo named OWNER.github.io.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> anyone can read a public repo, so never put passwords or private files in it. Use the exact name <code class="language-plaintext highlighter-rouge">OWNER.github.io</code>; that’s what gives you the free preview site in Step A8.</p>
+
+<h4 id="step-a3-add-the-site-builder-as-a-collaborator">Step A3: Add the site builder as a collaborator</h4>
+
+<p>You’ll need the builder’s GitHub username.</p>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/access</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Show me how to add a collaborator to my GitHub repo.</p>
+</blockquote>
+
+<h4 id="step-a4-accept-the-invitation">Step A4: Accept the invitation</h4>
+
+<p><strong>Location:</strong> your email, or <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/invitations</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me accept a GitHub collaborator invitation.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> you can’t change the repo until you’ve accepted.</p>
+
+<h4 id="step-a5-confirm-hosting-access">Step A5: Confirm hosting access</h4>
+
+<p><strong>Location:</strong> the site’s cPanel</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me check that I can log in to cPanel, that SSH is turned on, that the Terminal icon is there, and that DOMAIN points to this server.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> if cPanel has no <strong>Terminal</strong> icon, ask the web host to turn on SSH and Terminal for the account. Ask for the server’s name and SSH port at the same time.</p>
+
+<p class="notice--success"><strong>Milestone 1:</strong> access is ready.</p>
+
+<h3 id="protect-the-old-site">Protect the Old Site</h3>
+
+<h4 id="step-a6-back-up-the-old-site">Step A6: Back up the old site</h4>
+
+<p><strong>Location:</strong> cPanel, under <strong>Files → Backup</strong> (some hosts use a different backup tool)</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me download a full backup of my site from cPanel, including any database.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> a WordPress site keeps its pages in a database, not just in files. Download both, and keep the copy somewhere other than the server.</p>
+
+<p class="notice--success"><strong>Milestone 2:</strong> the old site is safe.</p>
+
+<h3 id="build-the-new-site">Build the New Site</h3>
+
+<h4 id="step-a7-build-the-site">Step A7: Build the site</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Build a Minimal Mistakes site in OWNER/REPO based on the current site at DOMAIN. Make it work with GitHub Pages, and keep it hidden from search engines until launch.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> check first that your AI assistant can reach the repo. Use only text and pictures the owner has the right to use.</p>
+
+<h4 id="step-a8-review-the-preview-site">Step A8: Review the preview site</h4>
+
+<p>GitHub builds a free copy of the site that you can open on any computer or phone.</p>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">https://OWNER.github.io</code>. If nothing’s there, look at <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/pages</code>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me check that GitHub Pages is on for OWNER/REPO, and give me a review checklist to go through with the owner.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> the preview is public. It’s hidden from search engines, but anyone with the address can open it. Allow a couple of minutes for each change to appear.</p>
+
+<p class="notice--success"><strong>Milestone 3:</strong> the site is approved.</p>
+
+<h3 id="connect-github-to-your-web-host">Connect GitHub to Your Web Host</h3>
+
+<h4 id="step-a9-create-the-publishing-key">Step A9: Create the publishing key</h4>
+
+<p>This key lets GitHub, and nothing else, upload to your server.</p>
+
+<p><strong>Location:</strong> cPanel, under <strong>Advanced → Terminal</strong></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">mkdir</span> <span class="nt">-p</span> ~/.ssh <span class="o">&amp;&amp;</span> <span class="nb">chmod </span>700 ~/.ssh
+ssh-keygen <span class="nt">-t</span> ed25519 <span class="nt">-N</span> <span class="s2">""</span> <span class="nt">-C</span> <span class="s2">"github-actions"</span> <span class="nt">-f</span> ~/.ssh/github_deploy
+<span class="nb">printf</span> <span class="s1">'\nrestrict %s\n'</span> <span class="s2">"</span><span class="si">$(</span><span class="nb">cat</span> ~/.ssh/github_deploy.pub<span class="si">)</span><span class="s2">"</span> <span class="o">&gt;&gt;</span> ~/.ssh/authorized_keys
+<span class="nb">chmod </span>600 ~/.ssh/authorized_keys
+</code></pre></div></div>
+
+<p>Keep the Terminal open for the next step.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Explain what each of these commands does before I run them in cPanel’s Terminal.</p>
+</blockquote>
+
+<h4 id="step-a10-save-the-secrets-in-github">Step A10: Save the secrets in GitHub</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/secrets/actions</code></p>
+
+<p>Choose <strong>New repository secret</strong> for each of these:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Secret</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_SSH_KEY</code></td>
+      <td>Everything printed by <code class="language-plaintext highlighter-rouge">cat ~/.ssh/github_deploy</code> in Terminal, including the first and last lines</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_KNOWN_HOSTS</code></td>
+      <td>Everything printed by <code class="language-plaintext highlighter-rouge">ssh-keyscan -p PORT HOST</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_HOST</code></td>
+      <td>Your server’s name</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_PORT</code></td>
+      <td>Your SSH port</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">DEPLOY_USER</code></td>
+      <td>Your cPanel username</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Once the dry run in Step A11 works, remove the private key from the server. GitHub has the only copy it needs:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">rm</span> ~/.ssh/github_deploy
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me through adding five repository secrets in GitHub. I’ll paste the values into GitHub myself, not into this chat.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> the private key is the file <strong>without</strong> <code class="language-plaintext highlighter-rouge">.pub</code>. It goes straight from Terminal into GitHub, and nowhere else.</p>
+
+<h4 id="step-a11-add-the-auto-publish-action">Step A11: Add the auto-publish action</h4>
+
+<p><strong>Location:</strong> a new file in the repo named <code class="language-plaintext highlighter-rouge">.github/workflows/deploy.yml</code>. There’s a working example in <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#the-workflow">How I migrated to Minimal Mistakes</a>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Write a GitHub Action for OWNER/REPO that builds the Jekyll site and uploads it to public_html with rsync on every push to main. Use the secrets DEPLOY_SSH_KEY, DEPLOY_KNOWN_HOSTS, DEPLOY_HOST, DEPLOY_PORT and DEPLOY_USER. Only do a dry run unless the repository variable DEPLOY_LIVE is set to true. Leave .well-known and cgi-bin alone.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> without dry-run mode, adding the action uploads right away.</p>
+
+<h3 id="go-live">Go Live</h3>
+
+<h4 id="step-a12-prepare-for-production">Step A12: Prepare for production</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">_config.yml</code> and <code class="language-plaintext highlighter-rouge">.htaccess</code> in the repo. There’s a sample <code class="language-plaintext highlighter-rouge">.htaccess</code> in <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#domain-specific-build-settings">How I migrated to Minimal Mistakes</a>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> In OWNER/REPO, set the production address to DOMAIN, remove the setting that hides the site from search engines, and add an .htaccess that sends visitors to HTTPS and shows the 404 page. Make sure Jekyll includes the .htaccess when it builds.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> make sure the domain has a working SSL certificate before you redirect visitors to HTTPS.</p>
+
+<h4 id="step-a13-check-the-dry-run">Step A13: Check the dry run</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/actions</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me read the dry-run log and check what would be deleted.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> a real upload deletes anything in <code class="language-plaintext highlighter-rouge">public_html</code> that isn’t in the new site. Read every <code class="language-plaintext highlighter-rouge">deleting</code> line, and have the action skip anything you want to keep.</p>
+
+<h4 id="step-a14-go-live">Step A14: Go live</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/variables/actions</code>, then the <strong>Actions</strong> tab</p>
+
+<p>Add a repository variable named <code class="language-plaintext highlighter-rouge">DEPLOY_LIVE</code> with the value <code class="language-plaintext highlighter-rouge">true</code>, then run the action again.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through switching the action to live, running it, and checking the live site.</p>
+</blockquote>
+
+<p class="notice--success"><strong>Milestone 4:</strong> the site is live.</p>
+
+<h4 id="step-a15-make-a-test-change">Step A15: Make a test change</h4>
+
+<p><strong>Location:</strong> any page’s file on GitHub. Click the pencil icon, change a word, then click <strong>Commit changes</strong>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me make a small edit on GitHub and confirm it reaches DOMAIN.</p>
+</blockquote>
+
+<p class="notice--success"><strong>Milestone 5:</strong> publishing is hands-off.</p>
+
+<p>From here on, every update works like Step A15: edit the page on GitHub, commit it, and the live site follows a minute or two later. With no local test bench, a mistake goes live just as quickly. For bigger changes, commit to a new branch and look them over before you merge them into <code class="language-plaintext highlighter-rouge">main</code>.</p>
+
+<h2 id="option-b-local-test-bench">Option B: Local Test Bench</h2>
+
+<p>This option adds a copy of the site on a Windows PC, so you can see every change before it goes anywhere. The PC can belong to the site builder or to the site owner; whoever has it does the site builder’s steps.</p>
+
+<p>Steps marked * are only needed once per computer.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Who</th>
+      <th>What</th>
+      <th>Deliverable</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>B1</td>
+      <td>Site owner</td>
+      <td>Create a GitHub account</td>
+      <td>Working GitHub login</td>
+    </tr>
+    <tr>
+      <td>B2</td>
+      <td>Site owner</td>
+      <td>Create a public repo</td>
+      <td>Empty repo at github.com/OWNER/REPO</td>
+    </tr>
+    <tr>
+      <td>B3</td>
+      <td>Site owner</td>
+      <td>Add the site builder as a collaborator</td>
+      <td>Invitation sent</td>
+    </tr>
+    <tr>
+      <td>B4</td>
+      <td>Site builder</td>
+      <td>Accept the invitation</td>
+      <td>Builder can push to the repo</td>
+    </tr>
+    <tr>
+      <td>B5</td>
+      <td>Site builder</td>
+      <td>Confirm hosting access</td>
+      <td>cPanel login works, SSH is on, domain points to the right server</td>
+    </tr>
+    <tr>
+      <td>B6*</td>
+      <td>Site builder</td>
+      <td>Install WSL and create an SSH key</td>
+      <td>Ubuntu running, key on GitHub</td>
+    </tr>
+    <tr>
+      <td>B7*</td>
+      <td>Site builder</td>
+      <td>Set up Jekyll and your main site</td>
+      <td>Your main site previews on your computer</td>
+    </tr>
+    <tr>
+      <td>B8*</td>
+      <td>Site builder</td>
+      <td>Install VS Code (optional)</td>
+      <td>VS Code opens your site in Ubuntu</td>
+    </tr>
+    <tr>
+      <td>B9</td>
+      <td>Site builder</td>
+      <td>Authorize your SSH key</td>
+      <td>Key shows as authorized in cPanel</td>
+    </tr>
+    <tr>
+      <td>B10</td>
+      <td>Site builder</td>
+      <td>Add the SSH nickname and test it</td>
+      <td><strong>Milestone 1, Access ready:</strong> <code class="language-plaintext highlighter-rouge">ssh SITE</code> connects</td>
+    </tr>
+    <tr>
+      <td>B11</td>
+      <td>Site builder</td>
+      <td>Back up the old site</td>
+      <td><strong>Milestone 2, Old site safe:</strong> backup on your computer, plus any database</td>
+    </tr>
+    <tr>
+      <td>B12</td>
+      <td>Site builder</td>
+      <td>Build the site</td>
+      <td>Pages and <code class="language-plaintext highlighter-rouge">_config.yml</code> in the repo</td>
+    </tr>
+    <tr>
+      <td>B13</td>
+      <td>Site builder</td>
+      <td>Clone the repo to your PC</td>
+      <td>Site folder in <code class="language-plaintext highlighter-rouge">~/dev</code></td>
+    </tr>
+    <tr>
+      <td>B14</td>
+      <td>Both</td>
+      <td>Review it on the test bench</td>
+      <td><strong>Milestone 3, Site approved:</strong> the owner is happy with the preview</td>
+    </tr>
+    <tr>
+      <td>B15</td>
+      <td>Site builder</td>
+      <td>Prepare for production</td>
+      <td>Real address set, search engines allowed, <code class="language-plaintext highlighter-rouge">.htaccess</code> in the repo</td>
+    </tr>
+    <tr>
+      <td>B16</td>
+      <td>Site builder</td>
+      <td>Do a dry run</td>
+      <td><code class="language-plaintext highlighter-rouge">.deploy</code> file, and a deletion list you’ve checked</td>
+    </tr>
+    <tr>
+      <td>B17</td>
+      <td>Site builder</td>
+      <td>Go live</td>
+      <td><strong>Milestone 4, Site live:</strong> new site at DOMAIN, with HTTPS and the 404 page working</td>
+    </tr>
+    <tr>
+      <td>B18</td>
+      <td>Site builder</td>
+      <td>Create the auto-publish key and secrets</td>
+      <td>Deploy-only key in cPanel, secrets saved in GitHub</td>
+    </tr>
+    <tr>
+      <td>B19</td>
+      <td>Site builder</td>
+      <td>Add the auto-publish action</td>
+      <td>Clean dry run in the Actions tab</td>
+    </tr>
+    <tr>
+      <td>B20</td>
+      <td>Site builder</td>
+      <td>Turn on live publishing and test it</td>
+      <td><strong>Milestone 5, Hands-off publishing:</strong> a test change reaches DOMAIN on its own</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="get-access-and-set-up-the-pc">Get Access and Set Up the PC</h3>
+
+<h4 id="steps-b1-to-b5-accounts-and-access">Steps B1 to B5: Accounts and access</h4>
+
+<p>These are the same as <a href="#get-access">Steps A1 to A5</a>. You don’t need cPanel’s Terminal for this option.</p>
+
+<h4 id="step-b6-install-wsl-and-create-an-ssh-key-new-computer-only">Step B6: Install WSL and create an SSH key (new computer only)</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/14/power-user-wsl-setup-from-scratch.html">Power-user WSL setup from scratch</a>, which includes <code class="language-plaintext highlighter-rouge">setup-wsl.ps1</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through running setup-wsl.ps1 with the -GitHub option.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> Windows may ask for a reboot partway through. Reboot, then run the same command again. If you set a passphrase on the key, expect to be asked for it when you connect.</p>
+
+<h4 id="step-b7-set-up-jekyll-and-your-main-site-new-computer-only">Step B7: Set up Jekyll and your main site (new computer only)</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/14/installing-jekyll-on-wsl.html">Installing Jekyll on WSL</a>, which includes <code class="language-plaintext highlighter-rouge">setup-jekyll-wsl.sh</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through running setup-jekyll-wsl.sh on a new computer for my own site.</p>
+</blockquote>
+
+<p>This also installs the <code class="language-plaintext highlighter-rouge">jserve</code>, <code class="language-plaintext highlighter-rouge">jpull</code>, <code class="language-plaintext highlighter-rouge">jpub</code>, <code class="language-plaintext highlighter-rouge">jsite</code> and <code class="language-plaintext highlighter-rouge">deploy</code> commands used below.</p>
+
+<p><strong>Snag:</strong> the first site you set up becomes your main site, so do your own before anyone else’s. If the site you’re launching is your only one, its repo is still empty, so save this step for B13.</p>
+
+<h4 id="step-b8-install-vs-code-new-computer-only-optional">Step B8: Install VS Code (new computer only, optional)</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/16/installing-vscode-for-wsl.html">Installing VS Code for WSL</a>, which includes <code class="language-plaintext highlighter-rouge">Install-VSCodeWSL.ps1</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through running Install-VSCodeWSL.ps1.</p>
+</blockquote>
+
+<h4 id="step-b9-authorize-your-ssh-key">Step B9: Authorize your SSH key</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/14/installing-jekyll-on-wsl.html#authorize-your-ssh-key-in-cpanel">Authorize your SSH key in cPanel</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me through importing and authorizing my SSH public key in cPanel.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> importing the key isn’t enough. It doesn’t work until you also click <strong>Authorize</strong>.</p>
+
+<h4 id="step-b10-add-the-ssh-nickname-and-test-it">Step B10: Add the SSH nickname and test it</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/14/installing-jekyll-on-wsl.html#add-a-nickname-and-a-deploy-file">Add a nickname and a .deploy file</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me add an SSH nickname for SITE to my SSH config and test the connection.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> many hosts don’t use the standard SSH port, 22. Ask yours which one to use.</p>
+
+<p class="notice--success"><strong>Milestone 1:</strong> access is ready.</p>
+
+<h3 id="protect-the-old-site-1">Protect the Old Site</h3>
+
+<h4 id="step-b11-back-up-the-old-site">Step B11: Back up the old site</h4>
+
+<p><strong>Location:</strong> the Ubuntu terminal</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ssh SITE <span class="s1">'tar czf ~/site-backup.tgz public_html'</span>   <span class="c"># make the backup on the server</span>
+scp SITE:site-backup.tgz ~/                         <span class="c"># copy it to your computer</span>
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me back up SITE, including any database, and confirm the backup is good.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> this saves files only. A WordPress site also keeps its pages in a database, which you export separately in cPanel.</p>
+
+<p class="notice--success"><strong>Milestone 2:</strong> the old site is safe.</p>
+
+<h3 id="build-the-new-site-1">Build the New Site</h3>
+
+<h4 id="step-b12-build-the-site">Step B12: Build the site</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Build a Minimal Mistakes site in OWNER/REPO based on the current site at DOMAIN. Keep it hidden from search engines until launch.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> check first that your AI assistant can reach the owner’s repo. Use only text and pictures the owner has the right to use.</p>
+
+<h4 id="step-b13-clone-the-repo-to-your-pc">Step B13: Clone the repo to your PC</h4>
+
+<p><strong>Location:</strong> the same script as Step B7</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bash ~/setup-jekyll-wsl.sh OWNER/REPO
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through running setup-jekyll-wsl.sh for OWNER/REPO.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> do this after the site is built, not before. In an empty repo, <code class="language-plaintext highlighter-rouge">jserve</code> and <code class="language-plaintext highlighter-rouge">jpub</code> act on your main site instead.</p>
+
+<h4 id="step-b14-review-it-on-the-test-bench">Step B14: Review it on the test bench</h4>
+
+<p><strong>Location:</strong> the site’s folder in Ubuntu</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>jsite REPO    <span class="c"># go to the site's folder</span>
+jpull         <span class="c"># get the latest changes</span>
+jserve        <span class="c"># preview it in your browser</span>
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me preview the site and give me a review checklist to go through with the owner.</p>
+</blockquote>
+
+<p class="notice--success"><strong>Milestone 3:</strong> the site is approved.</p>
+
+<h3 id="go-live-1">Go Live</h3>
+
+<h4 id="step-b15-prepare-for-production">Step B15: Prepare for production</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">_config.yml</code> and <code class="language-plaintext highlighter-rouge">.htaccess</code> in the repo. There’s a sample <code class="language-plaintext highlighter-rouge">.htaccess</code> in <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#domain-specific-build-settings">How I migrated to Minimal Mistakes</a>.</p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Set the production address to DOMAIN, remove the setting that hides the site from search engines, and create an .htaccess that sends visitors to HTTPS and shows the 404 page.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> make sure the domain has a working SSL certificate before you redirect visitors to HTTPS.</p>
+
+<h4 id="step-b16-do-a-dry-run">Step B16: Do a dry run</h4>
+
+<p><strong>Location:</strong> the site’s folder in Ubuntu</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>jpull
+<span class="nb">echo</span> <span class="s1">'SITE:public_html/'</span> <span class="o">&gt;</span> .deploy
+deploy <span class="nt">-n</span>
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me read the deploy -n output and check what would be deleted.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> a real upload deletes anything on the server that isn’t in the new site. Read every <code class="language-plaintext highlighter-rouge">deleting</code> line.</p>
+
+<h4 id="step-b17-go-live">Step B17: Go live</h4>
+
+<p><strong>Location:</strong> the site’s folder in Ubuntu</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>deploy
+scp .htaccess SITE:public_html/
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Helper:</strong> Walk me through the first deploy and checking the live site.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> <code class="language-plaintext highlighter-rouge">deploy</code> leaves the server’s <code class="language-plaintext highlighter-rouge">.htaccess</code> alone, so you copy the new one yourself. That replaces the old one, which is one more reason to finish Step B11 first.</p>
+
+<p class="notice--success"><strong>Milestone 4:</strong> the site is live.</p>
+
+<h3 id="make-publishing-automatic">Make Publishing Automatic</h3>
+
+<h4 id="step-b18-create-the-auto-publish-key-and-secrets">Step B18: Create the auto-publish key and secrets</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#a-deploy-only-ssh-key">A deploy-only SSH key</a>, and <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/settings/secrets/actions</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Guide me through making a deploy-only SSH key, authorizing it in cPanel, and adding the GitHub secrets.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> the private half goes in GitHub’s secrets, and the <code class="language-plaintext highlighter-rouge">.pub</code> half goes in cPanel. Don’t reuse your personal key.</p>
+
+<h4 id="step-b19-add-the-auto-publish-action">Step B19: Add the auto-publish action</h4>
+
+<p><strong>Location:</strong> <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html#the-workflow">The workflow</a></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Write a GitHub Action that builds OWNER/REPO and publishes it to DOMAIN on every push to main, starting in dry-run mode.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> without dry-run mode, adding the action uploads right away.</p>
+
+<h4 id="step-b20-turn-on-live-publishing-and-test-it">Step B20: Turn on live publishing and test it</h4>
+
+<p><strong>Location:</strong> <code class="language-plaintext highlighter-rouge">github.com/OWNER/REPO/actions</code></p>
+
+<blockquote>
+  <p><strong>Helper:</strong> Help me check the dry run, switch to live publishing, and confirm a small test change reaches DOMAIN.</p>
+</blockquote>
+
+<p><strong>Snag:</strong> look for deletions in the dry-run log before you switch.</p>
+
+<p class="notice--success"><strong>Milestone 5:</strong> publishing is hands-off.</p>
+
+<p>From here on, use <code class="language-plaintext highlighter-rouge">jpub "what changed"</code> for everyday updates. Save <code class="language-plaintext highlighter-rouge">deploy</code> for emergencies: it uploads whatever is on your computer, so an out-of-date copy could undo newer changes on the live site.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#checklist" class="page__taxonomy-item p-category" rel="tag">checklist</a><span class="sep">, </span>
+    
+      <a href="/tags/#cpanel" class="page__taxonomy-item p-category" rel="tag">cpanel</a><span class="sep">, </span>
+    
+      <a href="/tags/#github-actions" class="page__taxonomy-item p-category" rel="tag">github-actions</a><span class="sep">, </span>
+    
+      <a href="/tags/#jekyll" class="page__taxonomy-item p-category" rel="tag">jekyll</a><span class="sep">, </span>
+    
+      <a href="/tags/#minimal-mistakes" class="page__taxonomy-item p-category" rel="tag">minimal-mistakes</a><span class="sep">, </span>
+    
+      <a href="/tags/#ssh" class="page__taxonomy-item p-category" rel="tag">ssh</a><span class="sep">, </span>
+    
+      <a href="/tags/#wsl" class="page__taxonomy-item p-category" rel="tag">wsl</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-updated" datetime="2026-12-22">December 22, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Launching+a+Website+on+Your+Own+Host%3A+Two+Ways+to+Do+It%20https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F22%2Flaunching-a-client-website-in-20-steps.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F22%2Flaunching-a-client-website-in-20-steps.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/12/22/launching-a-client-website-in-20-steps.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Launching+a+Website+on+Your+Own+Host%3A+Two+Ways+to+Do+It%20https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F22%2Flaunching-a-client-website-in-20-steps.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/12/22/is-this-the-best-you-can-do.html" class="pagination--pager" title="Is This the Best You Can Do? A Kissinger Lesson for Using AI">Previous</a>
+    
+    
+      <a href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" class="pagination--pager" title="Run a Jekyll Site on Your Web Host, Without GitHub">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

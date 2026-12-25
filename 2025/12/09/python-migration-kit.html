@@ -1,0 +1,986 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Python Migration &amp; Cleanup Kit for Windows | Highland Services</title>
+<meta name="description" content="Upgrading Python on Windows doesn’t have to mean starting from scratch. This post walks through a safe side-by-side upgrade, a full cleanup option, and provides a downloadable PowerShell kit you can drop into your…">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Python Migration &amp; Cleanup Kit for Windows">
+<meta property="og:url" content="https://pspowell.github.io/2025/12/09/python-migration-kit.html">
+
+
+  <meta property="og:description" content="Upgrading Python on Windows doesn’t have to mean starting from scratch. This post walks through a safe side-by-side upgrade, a full cleanup option, and provides a downloadable PowerShell kit you can drop into your…">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Python Migration &amp; Cleanup Kit for Windows">
+  <meta name="twitter:description" content="Upgrading Python on Windows doesn’t have to mean starting from scratch. This post walks through a safe side-by-side upgrade, a full cleanup option, and provides a downloadable PowerShell kit you can drop into your…">
+  <meta name="twitter:url" content="https://pspowell.github.io/2025/12/09/python-migration-kit.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-12-09T16:13:17+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2025/12/09/python-migration-kit.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Python Migration &amp; Cleanup Kit for Windows">
+    <meta itemprop="description" content="Upgrading Python on Windows doesn’t have to mean starting from scratch. This post walks through a safe side-by-side upgrade, a full cleanup option, and provides a downloadable PowerShell kit you can drop into your…">
+    <meta itemprop="datePublished" content="2025-12-09T16:13:17+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2025/12/09/python-migration-kit.html" itemprop="url">Python Migration &amp; Cleanup Kit for Windows
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-12-09T16:13:17+00:00">December 9, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          3 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#why-migration-script">Why use a migration script instead of in-place upgrade?</a></li><li><a href="#whats-in-kit">What’s in the Python Migration &amp; Cleanup Kit?</a></li><li><a href="#option-a-migrate">Option A: Migrate to a new Python version</a></li><li><a href="#option-b-clean-wipe">Option B: Nuke Python and start clean</a></li><li><a href="#verifying-install">Verifying the new installation</a></li><li><a href="#jekyll-placement">Where to put the ZIP in your Jekyll site</a></li><li><a href="#reuse-kit">Reusing this kit for future Python upgrades</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>Upgrading Python on Windows doesn’t have to mean starting from scratch.<br />
+This post walks through a <strong>safe side-by-side upgrade</strong>, a <strong>full cleanup option</strong>, and provides a downloadable <strong>PowerShell kit</strong> you can drop into your toolbox.</p>
+
+<p>Download the kit here:</p>
+
+<ul>
+  <li><a href="../assets/python-migrate-kit.zip">Python Migration &amp; Cleanup Kit (ZIP)</a></li>
+</ul>
+
+<hr />
+
+<h2 id="why-migration-script">Why use a migration script instead of in-place upgrade?</h2>
+
+<p>Windows installs of Python aren’t designed for true in-place upgrades. Different versions can break binary packages, scripts are tied to specific interpreters, and some apps bundle their own Python that you <em>shouldn’t</em> touch.</p>
+
+<p>The safer pattern is:</p>
+
+<ol>
+  <li>Install the new Python version side-by-side.</li>
+  <li>Reinstall your packages into the new interpreter.</li>
+  <li>Move or recreate any helper scripts / entry points you rely on.</li>
+  <li>Update PATH and file associations.</li>
+  <li>Uninstall the old version once everything checks out.</li>
+</ol>
+
+<p>The migration kit automates most of steps 2–3 and gives you a repeatable process for future upgrades.</p>
+
+<hr />
+
+<h2 id="whats-in-kit">What’s in the Python Migration &amp; Cleanup Kit?</h2>
+
+<p>The ZIP contains these files:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">migrate-python.ps1</code> – one-stop helper that:
+    <ul>
+      <li>Exports packages from the old Python</li>
+      <li>Installs them into the new Python</li>
+      <li>Optionally copies your custom <code class="language-plaintext highlighter-rouge">.py</code> / <code class="language-plaintext highlighter-rouge">.cmd</code> scripts from the old <code class="language-plaintext highlighter-rouge">Scripts</code> folder</li>
+    </ul>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">export-requirements.ps1</code> – exports a list of packages from your old Python into a <code class="language-plaintext highlighter-rouge">requirements.txt</code>-style file.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">install-requirements.ps1</code> – installs packages from a requirements-style text file into the new Python.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">copy-custom-scripts.ps1</code> – copies your own helper scripts from the old <code class="language-plaintext highlighter-rouge">Scripts</code> folder to the new one.</p>
+  </li>
+  <li><code class="language-plaintext highlighter-rouge">Remove-All-Python.ps1</code> – <strong>aggressive cleanup script</strong> that:
+    <ul>
+      <li>Optionally runs uninstallers for python.org installs</li>
+      <li>Deletes common Python directories</li>
+      <li>Backs up and cleans PATH</li>
+      <li>Optionally removes Microsoft Store Python and the Python Launcher (<code class="language-plaintext highlighter-rouge">py.exe</code>)</li>
+    </ul>
+  </li>
+  <li><code class="language-plaintext highlighter-rouge">README.txt</code> – usage overview and sample commands.</li>
+</ul>
+
+<p>All scripts are written for <strong>Windows PowerShell</strong> and assume standard python.org installs (e.g., <code class="language-plaintext highlighter-rouge">C:\\Users\\&lt;you&gt;\\AppData\\Local\\Programs\\Python\\Python311\\python.exe</code>).</p>
+
+<hr />
+
+<h2 id="option-a-migrate">Option A: Migrate to a new Python version</h2>
+
+<ol>
+  <li><strong>Install the new Python version</strong> from python.org and note both paths, e.g.:
+    <ul>
+      <li>Old: <code class="language-plaintext highlighter-rouge">C:\\Users\\&lt;you&gt;\\AppData\\Local\\Programs\\Python\\Python311\\python.exe</code></li>
+      <li>New: <code class="language-plaintext highlighter-rouge">C:\\Users\\&lt;you&gt;\\AppData\\Local\\Programs\\Python\\Python313\\python.exe</code></li>
+    </ul>
+  </li>
+  <li>
+    <p><strong>Open PowerShell</strong> in the folder where you extracted the ZIP.</p>
+  </li>
+  <li><strong>Allow script execution for this session only:</strong></li>
+</ol>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">Set-ExecutionPolicy</span><span class="w"> </span><span class="nt">-Scope</span><span class="w"> </span><span class="nx">Process</span><span class="w"> </span><span class="nt">-ExecutionPolicy</span><span class="w"> </span><span class="nx">Bypass</span><span class="w">
+</span></code></pre></div></div>
+
+<ol>
+  <li><strong>Run the migration helper:</strong></li>
+</ol>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">.</span><span class="n">\migrate-python.ps1</span><span class="w"> </span><span class="se">`
+</span><span class="w">    </span><span class="nt">-OldPython</span><span class="w"> </span><span class="s2">"C:\\Users\\&lt;you&gt;\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"</span><span class="w"> </span><span class="se">`
+</span><span class="w">    </span><span class="nt">-NewPython</span><span class="w"> </span><span class="s2">"C:\\\Users\\&lt;you&gt;\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"</span><span class="w"> </span><span class="se">`
+</span><span class="w">    </span><span class="nt">-CopyCustomScripts</span><span class="w">
+</span></code></pre></div></div>
+
+<p>This will:</p>
+
+<ul>
+  <li>Export your packages from the old Python</li>
+  <li>Upgrade <code class="language-plaintext highlighter-rouge">pip</code> on the new Python</li>
+  <li>Reinstall the exported packages into the new Python</li>
+  <li>Copy your <code class="language-plaintext highlighter-rouge">.py</code> and <code class="language-plaintext highlighter-rouge">.cmd</code> helper scripts from the old <code class="language-plaintext highlighter-rouge">Scripts</code> directory into the new one (if <code class="language-plaintext highlighter-rouge">-CopyCustomScripts</code> is used)</li>
+</ul>
+
+<hr />
+
+<h2 id="option-b-clean-wipe">Option B: Nuke Python and start clean</h2>
+
+<p>If your Python installs are tangled beyond patience, or you explicitly want a clean slate, use <strong><code class="language-plaintext highlighter-rouge">Remove-All-Python.ps1</code></strong>.</p>
+
+<blockquote>
+  <p>⚠ <strong>Warning:</strong> This can break applications that bundle or rely on a specific Python.<br />
+Make a backup or restore point first.</p>
+</blockquote>
+
+<p>Run it from an <strong>elevated PowerShell</strong> (Run as Administrator):</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">Set-ExecutionPolicy</span><span class="w"> </span><span class="nt">-Scope</span><span class="w"> </span><span class="nx">Process</span><span class="w"> </span><span class="nt">-ExecutionPolicy</span><span class="w"> </span><span class="nx">Bypass</span><span class="w">
+
+</span><span class="o">.</span><span class="n">\Remove-All-Python.ps1</span><span class="w"> </span><span class="se">`
+</span><span class="w">    </span><span class="nt">-RunUninstallers</span><span class="w"> </span><span class="se">`
+</span><span class="w">    </span><span class="nt">-RemoveStorePython</span><span class="w"> </span><span class="se">`
+</span><span class="w">    </span><span class="nt">-RemovePyLauncher</span><span class="w">
+</span></code></pre></div></div>
+
+<p>What it does:</p>
+
+<ul>
+  <li>Searches for python.org uninstallers and runs them (with <code class="language-plaintext highlighter-rouge">-RunUninstallers</code>)</li>
+  <li>Removes common Python directories, including:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">%LOCALAPPDATA%\\Programs\\Python</code></li>
+      <li><code class="language-plaintext highlighter-rouge">%APPDATA%\\Python</code></li>
+      <li>Common <code class="language-plaintext highlighter-rouge">Program Files\\Python*</code> locations</li>
+    </ul>
+  </li>
+  <li>Backs up your <strong>user and machine PATH</strong> to text files on your Desktop</li>
+  <li>Removes Python-related PATH segments</li>
+  <li>Optionally removes:
+    <ul>
+      <li>Microsoft Store Python (<code class="language-plaintext highlighter-rouge">-RemoveStorePython</code>)</li>
+      <li>Python Launcher (<code class="language-plaintext highlighter-rouge">py.exe</code>) (<code class="language-plaintext highlighter-rouge">-RemovePyLauncher</code>)</li>
+    </ul>
+  </li>
+</ul>
+
+<p>After it finishes:</p>
+
+<ol>
+  <li><strong>Reboot.</strong></li>
+  <li>Install a fresh Python from python.org.</li>
+  <li>Rebuild environments or use migration tools again to repopulate packages.</li>
+</ol>
+
+<hr />
+
+<h2 id="verifying-install">Verifying the new installation</h2>
+
+<p>After using the migration path or reinstalling after a wipe:</p>
+
+<ol>
+  <li><strong>Check which Python you’re getting on the command line:</strong></li>
+</ol>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">where</span><span class="w"> </span><span class="nx">python</span><span class="w">
+</span><span class="n">python</span><span class="w"> </span><span class="nt">--version</span><span class="w">
+
+</span><span class="n">where</span><span class="w"> </span><span class="nx">py</span><span class="w">
+</span><span class="n">py</span><span class="w"> </span><span class="nt">-0p</span><span class="w">
+</span></code></pre></div></div>
+
+<ol>
+  <li>
+    <p><strong>Fix your PATH if needed</strong> so that only the new Python’s <code class="language-plaintext highlighter-rouge">python.exe</code> and <code class="language-plaintext highlighter-rouge">Scripts</code> directory are referenced.</p>
+  </li>
+  <li>
+    <p><strong>Open a project</strong> and run your usual commands (e.g., <code class="language-plaintext highlighter-rouge">python -m pip list</code>, <code class="language-plaintext highlighter-rouge">pytest</code>) to confirm everything behaves as expected.</p>
+  </li>
+</ol>
+
+<hr />
+
+<h2 id="jekyll-placement">Where to put the ZIP in your Jekyll site</h2>
+
+<p>For a typical GitHub Pages / Jekyll setup, you’d:</p>
+
+<ol>
+  <li>Copy <code class="language-plaintext highlighter-rouge">python-migrate-kit.zip</code> into your repository’s <code class="language-plaintext highlighter-rouge">assets/</code> folder.</li>
+  <li>Commit and push that change.</li>
+  <li>Make sure your Markdown link points to:</li>
+</ol>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="nv">Python Migration &amp; Cleanup Kit (ZIP)</span><span class="p">](</span><span class="sx">../assets/python-migrate-kit.zip</span><span class="p">)</span>
+</code></pre></div></div>
+
+<p>Adjust the relative path if your posts live in a different directory depth.</p>
+
+<hr />
+
+<h2 id="reuse-kit">Reusing this kit for future Python upgrades</h2>
+
+<p>The nice part of this approach is that it’s reusable:</p>
+
+<ul>
+  <li>Update the <code class="language-plaintext highlighter-rouge">-OldPython</code> and <code class="language-plaintext highlighter-rouge">-NewPython</code> paths for whatever versions you’re moving between.</li>
+  <li>Run <code class="language-plaintext highlighter-rouge">migrate-python.ps1</code> again for normal upgrades.</li>
+  <li>Use <code class="language-plaintext highlighter-rouge">Remove-All-Python.ps1</code> only when you truly need a clean slate.</li>
+</ul>
+
+<p>This gives you a consistent, low-drama way to keep Python current on Windows — or start over clean — without losing the tools you rely on every day.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#migration" class="page__taxonomy-item p-category" rel="tag">migration</a><span class="sep">, </span>
+    
+      <a href="/tags/#python" class="page__taxonomy-item p-category" rel="tag">python</a><span class="sep">, </span>
+    
+      <a href="/tags/#scripting" class="page__taxonomy-item p-category" rel="tag">scripting</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows" class="page__taxonomy-item p-category" rel="tag">windows</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-12-09T16:13:17+00:00">December 9, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Python+Migration+%26+Cleanup+Kit+for+Windows%20https%3A%2F%2Fpspowell.github.io%2F2025%2F12%2F09%2Fpython-migration-kit.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2025%2F12%2F09%2Fpython-migration-kit.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2025/12/09/python-migration-kit.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Python+Migration+%26+Cleanup+Kit+for+Windows%20https%3A%2F%2Fpspowell.github.io%2F2025%2F12%2F09%2Fpython-migration-kit.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/12/07/sourdough-bread.html" class="pagination--pager" title="Everyday Sourdough Bread (Step-by-Step)">Previous</a>
+    
+    
+      <a href="/2025/12/21/sourdough-starter-at-home.html" class="pagination--pager" title="How to Start and Maintain a Sourdough Starter at Home">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

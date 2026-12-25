@@ -1,0 +1,1290 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Installing Jekyll on WSL (Best Practices Guide) | Highland Services</title>
+<meta name="description" content="This guide sets up Jekyll on Windows 11 using WSL2 + Ubuntu 24.04, configured to match what GitHub Pages actually builds with, so a site that works on your PC works when you push it.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Installing Jekyll on WSL (Best Practices Guide)">
+<meta property="og:url" content="https://pspowell.github.io/2026/11/14/installing-jekyll-on-wsl.html">
+
+
+  <meta property="og:description" content="This guide sets up Jekyll on Windows 11 using WSL2 + Ubuntu 24.04, configured to match what GitHub Pages actually builds with, so a site that works on your PC works when you push it.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Installing Jekyll on WSL (Best Practices Guide)">
+  <meta name="twitter:description" content="This guide sets up Jekyll on Windows 11 using WSL2 + Ubuntu 24.04, configured to match what GitHub Pages actually builds with, so a site that works on your PC works when you push it.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/11/14/installing-jekyll-on-wsl.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-11-14T14:16:04+00:00">
+
+
+
+  <meta property="article:modified_time" content="2026-12-22T00:00:00+00:00">
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/11/14/installing-jekyll-on-wsl.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Installing Jekyll on WSL (Best Practices Guide)">
+    <meta itemprop="description" content="This guide sets up Jekyll on Windows 11 using WSL2 + Ubuntu 24.04, configured to match what GitHub Pages actually builds with, so a site that works on your PC works when you push it.">
+    <meta itemprop="datePublished" content="2026-11-14T14:16:04+00:00">
+    <meta itemprop="dateModified" content="2026-12-22T00:00:00+00:00">
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/11/14/installing-jekyll-on-wsl.html" itemprop="url">Installing Jekyll on WSL (Best Practices Guide)
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-11-14T14:16:04+00:00">November 14, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          12 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#quick-setup-let-a-script-do-steps-29">Quick Setup: Let a Script Do Steps 2–9</a></li><li><a href="#1-install-wsl2--ubuntu">1. Install WSL2 + Ubuntu</a></li><li><a href="#2-update-ubuntu-packages">2. Update Ubuntu Packages</a></li><li><a href="#3-install-required-build-tools">3. Install Required Build Tools</a></li><li><a href="#4-install-rbenv-ruby-version-manager">4. Install rbenv (Ruby Version Manager)</a></li><li><a href="#5-install-ruby-match-github-pages">5. Install Ruby (Match GitHub Pages)</a></li><li><a href="#6-install-bundler-not-jekyll">6. Install Bundler (Not Jekyll)</a></li><li><a href="#7-configure-git">7. Configure Git</a></li><li><a href="#8-work-on-your-existing-github-pages-site">8. Work on Your Existing GitHub Pages Site</a><ul><li><a href="#starting-a-brand-new-site-instead">Starting a brand-new site instead</a></li></ul></li><li><a href="#9-run-the-local-server">9. Run the Local Server</a><ul><li><a href="#one-word-shortcuts-jserve-jpull-jpub-and-jsite">One-word shortcuts: jserve, jpull, jpub and jsite</a></li></ul></li><li><a href="#10-publish">10. Publish</a><ul><li><a href="#authorize-your-ssh-key-in-cpanel">Authorize your SSH key in cPanel</a></li><li><a href="#add-a-nickname-and-a-deploy-file">Add a nickname and a .deploy file</a></li><li><a href="#upload-the-site">Upload the site</a></li></ul></li><li><a href="#11-recommended-workflow">11. Recommended Workflow</a></li><li><a href="#12-keeping-it-current">12. Keeping It Current</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#finished">Finished!</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>This guide sets up <strong>Jekyll</strong> on Windows 11 using <strong>WSL2 + Ubuntu 24.04</strong>, configured to match what <strong>GitHub Pages</strong> actually builds with, so a site that works on your PC works when you push it.</p>
+
+<blockquote>
+  <p><strong>Updated December 2026:</strong> the shortcuts now work for more than one site, and there’s a new <code class="language-plaintext highlighter-rouge">jsite</code> shortcut for switching between them. The guide now covers sites that run <strong>Jekyll 4</strong> (built by GitHub Actions) and sites whose source is in a separate repo. <a href="#10-publish">Step 10</a> now covers uploading to your own host with <code class="language-plaintext highlighter-rouge">deploy</code>, including the SSH key setup in cPanel. This site itself now uses Jekyll 4 and a separate source repo.</p>
+
+  <p><strong>Updated November 2026:</strong> Ruby is now pinned to GitHub Pages’ version, Jekyll is installed per-site with Bundler instead of globally, the package list is fixed for Ubuntu 24.04, and there are new sections on working with an existing GitHub Pages repo and on troubleshooting.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="quick-setup-let-a-script-do-steps-29">Quick Setup: Let a Script Do Steps 2–9</h2>
+
+<p>Once WSL and Ubuntu are installed (<strong>Step 1</strong> below), one script does the rest: packages, rbenv, Ruby, Bundler, Git, the GitHub login, cloning your site, installing its gems, and adding the <code class="language-plaintext highlighter-rouge">jserve</code>, <code class="language-plaintext highlighter-rouge">jpull</code>, <code class="language-plaintext highlighter-rouge">jpub</code> and <code class="language-plaintext highlighter-rouge">jsite</code> shortcuts and the <code class="language-plaintext highlighter-rouge">deploy</code> command.</p>
+
+<p>Download it and run it from the Ubuntu terminal:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl <span class="nt">-fsSL</span> https://pspowell.github.io/assets/scripts/setup-jekyll-wsl.sh <span class="nt">-o</span> ~/setup-jekyll-wsl.sh
+bash ~/setup-jekyll-wsl.sh
+</code></pre></div></div>
+
+<p>By default it clones <code class="language-plaintext highlighter-rouge">&lt;your-github-user&gt;.github.io</code>. To use a different repo, pass it as <code class="language-plaintext highlighter-rouge">owner/repo</code>:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bash ~/setup-jekyll-wsl.sh USERNAME/my-other-site
+</code></pre></div></div>
+
+<p class="notice--warning"><strong>Clone your source, not the finished pages.</strong> Some sites keep the source (posts, <code class="language-plaintext highlighter-rouge">_config.yml</code>, <code class="language-plaintext highlighter-rouge">Gemfile</code>) in one repo and publish only the built HTML to <code class="language-plaintext highlighter-rouge">USERNAME.github.io</code>. If yours does, name the source repo. The script stops and tells you if it finds a repo that holds only built pages.</p>
+
+<p>The first site you set up becomes your <strong>main site</strong>, so on a new computer, start with the one you use most.</p>
+
+<p>It only stops for input when it needs you:</p>
+
+<ul>
+  <li>your Ubuntu password (for <code class="language-plaintext highlighter-rouge">sudo</code>)</li>
+  <li>your Git name and email, if they aren’t already set</li>
+  <li>the GitHub login. Choose <strong>GitHub.com → HTTPS → Yes → Login with a web browser</strong>, then paste the code it shows at <a href="https://github.com/login/device">github.com/login/device</a>.</li>
+</ul>
+
+<p>Compiling Ruby takes 5–10 minutes. You can run the script again at any time: anything already done is skipped, so if it stops partway, fix the problem and run it again.</p>
+
+<p>When it finishes, <strong>close the terminal and open a new one</strong>, then:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>jpull                  <span class="c"># get the latest changes from GitHub</span>
+jserve                 <span class="c"># start the site and open it in your browser</span>
+jpub <span class="s2">"New post"</span>        <span class="c"># add, commit and push in one step</span>
+</code></pre></div></div>
+
+<p><a href="/assets/scripts/setup-jekyll-wsl.sh">View the script</a>. The rest of this guide covers the same steps by hand, which is useful if you’d rather see what each one does or need to fix one.</p>
+
+<hr />
+
+<h2 id="1-install-wsl2--ubuntu">1. Install WSL2 + Ubuntu</h2>
+
+<p>Open <strong>PowerShell as Administrator</strong> and run:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">wsl</span><span class="w"> </span><span class="nt">--install</span><span class="w"> </span><span class="nt">-d</span><span class="w"> </span><span class="nx">Ubuntu-24.04</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Restart if prompted. When Ubuntu launches, create your <strong>UNIX username</strong> and <strong>password</strong>.</p>
+
+<p>Confirm it is running under WSL <strong>version 2</strong>:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">wsl</span><span class="w"> </span><span class="nt">-l</span><span class="w"> </span><span class="nt">-v</span><span class="w">
+</span></code></pre></div></div>
+
+<p>If WSL was already installed, bring it up to date first:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">wsl</span><span class="w"> </span><span class="nt">--update</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="2-update-ubuntu-packages">2. Update Ubuntu Packages</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">sudo </span>apt update <span class="o">&amp;&amp;</span> <span class="nb">sudo </span>apt upgrade <span class="nt">-y</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="3-install-required-build-tools">3. Install Required Build Tools</h2>
+
+<p>These packages let Ruby compile cleanly:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">sudo </span>apt <span class="nb">install</span> <span class="nt">-y</span> build-essential autoconf bison libssl-dev libreadline-dev <span class="se">\</span>
+  zlib1g-dev libyaml-dev libffi-dev libgdbm-dev libncurses-dev pkg-config git curl
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Note:</strong> Older guides (including the first version of this one) list <code class="language-plaintext highlighter-rouge">libncurses5-dev</code>. That package no longer exists in Ubuntu 24.04; <code class="language-plaintext highlighter-rouge">libncurses-dev</code> replaces it.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="4-install-rbenv-ruby-version-manager">4. Install rbenv (Ruby Version Manager)</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+<span class="nb">echo</span> <span class="s1">'eval "$(~/.rbenv/bin/rbenv init - bash)"'</span> <span class="o">&gt;&gt;</span> ~/.bashrc
+git clone https://github.com/rbenv/ruby-build.git <span class="s2">"</span><span class="si">$(</span>~/.rbenv/bin/rbenv root<span class="si">)</span><span class="s2">"</span>/plugins/ruby-build
+<span class="nb">exec</span> <span class="s2">"</span><span class="nv">$SHELL</span><span class="s2">"</span>
+</code></pre></div></div>
+
+<p>Check it:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>rbenv <span class="nt">--version</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="5-install-ruby-match-github-pages">5. Install Ruby (Match GitHub Pages)</h2>
+
+<p>GitHub Pages builds with a specific Ruby version, listed at <a href="https://pages.github.com/versions/">pages.github.com/versions</a>. As of this update it is <strong>Ruby 3.3.4</strong>. Using the same version locally avoids “works on my machine” surprises.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>rbenv <span class="nb">install </span>3.3.4
+rbenv global 3.3.4
+ruby <span class="nt">-v</span>
+</code></pre></div></div>
+
+<blockquote>
+  <p>If you host somewhere other than GitHub Pages (for example cPanel), any current Ruby 3.3+ is fine.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="6-install-bundler-not-jekyll">6. Install Bundler (Not Jekyll)</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>gem <span class="nb">install </span>bundler
+</code></pre></div></div>
+
+<p>Don’t <code class="language-plaintext highlighter-rouge">gem install jekyll</code> globally. Each site’s <strong>Gemfile</strong> decides its Jekyll version, and <code class="language-plaintext highlighter-rouge">bundle exec</code> runs exactly that version. When GitHub Pages builds your site itself, it uses Jekyll 3.10, and a global <code class="language-plaintext highlighter-rouge">jekyll new</code> gives you Jekyll 4, so the two get out of step. Jekyll 4 is fine if GitHub Actions builds your site (see <a href="#8-work-on-your-existing-github-pages-site">Step 8</a>).</p>
+
+<hr />
+
+<h2 id="7-configure-git">7. Configure Git</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--global</span> user.name <span class="s2">"Your Name"</span>
+git config <span class="nt">--global</span> user.email <span class="s2">"you@example.com"</span>
+git config <span class="nt">--global</span> core.autocrlf input
+git config <span class="nt">--global</span> init.defaultBranch main
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">core.autocrlf input</code> stops Windows line endings from sneaking into your repo.</p>
+
+<p>To push to GitHub from WSL, the easiest route is the GitHub CLI:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">sudo </span>apt <span class="nb">install</span> <span class="nt">-y</span> gh
+gh auth login
+gh auth setup-git
+</code></pre></div></div>
+
+<p>At the prompts, choose <strong>GitHub.com → HTTPS → Yes → Login with a web browser</strong>. <code class="language-plaintext highlighter-rouge">gh auth setup-git</code> makes <code class="language-plaintext highlighter-rouge">git push</code> use that login, so Git never asks for a password.</p>
+
+<hr />
+
+<h2 id="8-work-on-your-existing-github-pages-site">8. Work on Your Existing GitHub Pages Site</h2>
+
+<p>Clone the repo into the <strong>Linux file system</strong> (<code class="language-plaintext highlighter-rouge">~/dev</code>), <strong>not</strong> <code class="language-plaintext highlighter-rouge">/mnt/c/...</code>. Builds are many times faster there, and automatic rebuilds actually detect your edits.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">mkdir</span> <span class="nt">-p</span> ~/dev <span class="o">&amp;&amp;</span> <span class="nb">cd</span> ~/dev
+git clone https://github.com/USERNAME/USERNAME.github.io.git
+<span class="nb">cd </span>USERNAME.github.io
+</code></pre></div></div>
+
+<p>Your <strong>Gemfile</strong> (a file in the repo folder, not a command) decides which Jekyll you get. Which one is right depends on what builds your site:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Who builds the site</th>
+      <th>Gemfile should use</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GitHub Pages, straight from your branch (the default)</td>
+      <td><code class="language-plaintext highlighter-rouge">gem "github-pages"</code>, which gives you Jekyll 3.10 and GitHub’s plugins</td>
+    </tr>
+    <tr>
+      <td>A GitHub Actions workflow, or your own PC</td>
+      <td><code class="language-plaintext highlighter-rouge">gem "jekyll", "~&gt; 4.3"</code> plus the plugins you use</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>If the repo already has a working Gemfile, keep it. Check what’s there first:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cat </span>Gemfile
+</code></pre></div></div>
+
+<p>If it’s missing and GitHub Pages builds your site, create it with this command. It writes the file for you, so the Ruby lines never get run by the shell:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cat</span> <span class="o">&gt;</span> Gemfile <span class="o">&lt;&lt;</span><span class="sh">'</span><span class="no">EOF</span><span class="sh">'
+source "https://rubygems.org"
+
+gem "github-pages", group: :jekyll_plugins
+gem "webrick"   # needed by `jekyll serve` on Ruby 3.x
+</span><span class="no">EOF
+</span></code></pre></div></div>
+
+<blockquote>
+  <p><strong>Don’t paste the Gemfile lines straight into the terminal.</strong> Bash tries to run each one and you’ll see errors like <code class="language-plaintext highlighter-rouge">https://rubygems.org: No such file or directory</code> and <code class="language-plaintext highlighter-rouge">Unknown command github-pages</code>. If that happens, nothing broke; just run the command above.</p>
+</blockquote>
+
+<p>Install the gems into the project folder (keeps them out of your system Ruby):</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bundle config <span class="nb">set</span> <span class="nt">--local</span> path vendor/bundle
+bundle <span class="nb">install</span>
+</code></pre></div></div>
+
+<p>Add <code class="language-plaintext highlighter-rouge">vendor/</code> to <code class="language-plaintext highlighter-rouge">.gitignore</code>, and to the <code class="language-plaintext highlighter-rouge">exclude:</code> list in <code class="language-plaintext highlighter-rouge">_config.yml</code>, so Jekyll doesn’t try to build it.</p>
+
+<h3 id="starting-a-brand-new-site-instead">Starting a brand-new site instead</h3>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">mkdir</span> <span class="nt">-p</span> ~/dev/mysite <span class="o">&amp;&amp;</span> <span class="nb">cd</span> ~/dev/mysite
+bundle init
+bundle add github-pages <span class="nt">--group</span> jekyll_plugins
+bundle add webrick
+bundle <span class="nb">exec </span>jekyll new <span class="nb">.</span> <span class="nt">--force</span> <span class="nt">--skip-bundle</span>
+bundle <span class="nb">install</span>
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">jekyll new --force</code> rewrites the Gemfile. Open it, comment out the <code class="language-plaintext highlighter-rouge">gem "jekyll"</code> line, uncomment the <code class="language-plaintext highlighter-rouge">gem "github-pages"</code> line, make sure <code class="language-plaintext highlighter-rouge">gem "webrick"</code> is there, then run <code class="language-plaintext highlighter-rouge">bundle install</code> again. This leaves only one Jekyll version in play.</p>
+
+<hr />
+
+<h2 id="9-run-the-local-server">9. Run the Local Server</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bundle <span class="nb">exec </span>jekyll serve <span class="nt">--livereload</span>
+</code></pre></div></div>
+
+<p>Open in your Windows browser:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>http://localhost:4000
+</code></pre></div></div>
+
+<p>The page reloads automatically when you save a file. Press <strong>Ctrl + C</strong> to stop.</p>
+
+<p>Useful extra flags:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Flag</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">--drafts</code></td>
+      <td>Also show posts in <code class="language-plaintext highlighter-rouge">_drafts/</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">--future</code></td>
+      <td>Show posts dated in the future</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">--incremental</code></td>
+      <td>Faster rebuilds on large sites</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">--force_polling</code></td>
+      <td>Needed only if the site lives under <code class="language-plaintext highlighter-rouge">/mnt/c</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="one-word-shortcuts-jserve-jpull-jpub-and-jsite">One-word shortcuts: jserve, jpull, jpub and jsite</h3>
+
+<p>Typing the <code class="language-plaintext highlighter-rouge">cd</code>, <code class="language-plaintext highlighter-rouge">git</code> and <code class="language-plaintext highlighter-rouge">bundle exec</code> lines every time gets old. The setup script adds four shortcuts to your shell:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Shortcut</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">jserve</code></td>
+      <td>Builds the site and opens it in your Windows browser. Uses port 4000, or the next free port if another site is already running. Flags from the table above still work, for example <code class="language-plaintext highlighter-rouge">jserve --drafts</code>.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">jpull</code></td>
+      <td>Gets the latest changes from GitHub, and runs <code class="language-plaintext highlighter-rouge">bundle install</code> only if the Gemfile changed.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">jpub "message"</code></td>
+      <td>Shows what changed, then adds, commits and pushes it all in one step.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">jsite NAME</code></td>
+      <td>Jumps to another site folder in <code class="language-plaintext highlighter-rouge">~/dev</code>, for example <code class="language-plaintext highlighter-rouge">jsite philiph966</code>. With no name, it lists your sites.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>All of them work on <strong>the site folder you’re in</strong>. Outside a site folder they use your <strong>main site</strong>, the first one the script set up. Press <strong>Ctrl + C</strong> to stop <code class="language-plaintext highlighter-rouge">jserve</code>.</p>
+
+<p><code class="language-plaintext highlighter-rouge">jpull</code> uses <code class="language-plaintext highlighter-rouge">--ff-only</code>, so it stops instead of creating a merge commit when your copy has commits GitHub doesn’t. Run <code class="language-plaintext highlighter-rouge">git status</code> to see what’s different. Run <code class="language-plaintext highlighter-rouge">jpull</code> before you start editing, then <code class="language-plaintext highlighter-rouge">jserve</code>.</p>
+
+<p><strong>Working on more than one site.</strong> Run the script again with the other repo, for example <code class="language-plaintext highlighter-rouge">bash ~/setup-jekyll-wsl.sh philiph966/philiph966.github.io</code>. It clones that site and installs its gems, and your main site stays the same. Then <code class="language-plaintext highlighter-rouge">jsite philiph966</code> and <code class="language-plaintext highlighter-rouge">jserve</code>.</p>
+
+<p><strong>Adding the shortcuts by hand.</strong> If you skipped the script, add them with this (change <code class="language-plaintext highlighter-rouge">USERNAME.github.io</code> to your repo folder):</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cat</span> <span class="o">&gt;&gt;</span> ~/.bashrc <span class="o">&lt;&lt;</span><span class="sh">'</span><span class="no">EOF</span><span class="sh">'
+export JEKYLL_MAIN_SITE="</span><span class="nv">$HOME</span><span class="sh">/dev/USERNAME.github.io"
+# Go to the site you're working on: the repo you're in, or the main site.
+_jsite_dir() {
+  local top; top=</span><span class="si">$(</span>git rev-parse <span class="nt">--show-toplevel</span> 2&gt;/dev/null<span class="si">)</span><span class="sh">
+  if [ -n "</span><span class="nv">$top</span><span class="sh">" ] &amp;&amp; [ -f "</span><span class="nv">$top</span><span class="sh">/_config.yml" ]; then cd "</span><span class="nv">$top</span><span class="sh">"; else cd "</span><span class="nv">$JEKYLL_MAIN_SITE</span><span class="sh">"; fi
+}
+# jsite NAME: jump to a site folder in ~/dev (e.g. "jsite philiph966"); no NAME lists them.
+jsite() {
+  if [ -z "</span><span class="nv">$1</span><span class="sh">" ]; then ls -d ~/dev/*/ 2&gt;/dev/null; return; fi
+  local d; d=</span><span class="si">$(</span><span class="nb">ls</span> <span class="nt">-d</span> ~/dev/<span class="s2">"</span><span class="nv">$1</span><span class="s2">"</span><span class="k">*</span>/ 2&gt;/dev/null | <span class="nb">head</span> <span class="nt">-1</span><span class="si">)</span><span class="sh">
+  if [ -n "</span><span class="nv">$d</span><span class="sh">" ]; then cd "</span><span class="nv">$d</span><span class="sh">" &amp;&amp; pwd; else echo "No site in ~/dev starting with '</span><span class="nv">$1</span><span class="sh">'"; return 1; fi
+}
+# jserve: build and preview the site; uses port 4000, or the next free one.
+jserve() {
+  _jsite_dir || return
+  local port=4000
+  while ss -ltn 2&gt;/dev/null | grep -q ":</span><span class="nv">$port</span><span class="sh"> "; do port=</span><span class="k">$((</span>port+1<span class="k">))</span><span class="sh">; done
+  echo "Serving </span><span class="si">$(</span><span class="nb">basename</span> <span class="s2">"</span><span class="nv">$PWD</span><span class="s2">"</span><span class="si">)</span><span class="sh"> at http://localhost:</span><span class="nv">$port</span><span class="sh">"
+  (sleep 6 &amp;&amp; explorer.exe "http://localhost:</span><span class="nv">$port</span><span class="sh">") &amp;
+  bundle exec jekyll serve --livereload --port "</span><span class="nv">$port</span><span class="sh">" </span><span class="se">\</span><span class="sh">
+    --livereload-port </span><span class="k">$((</span><span class="m">35729</span> <span class="o">+</span> port <span class="o">-</span> <span class="m">4000</span><span class="k">))</span><span class="sh"> "</span><span class="nv">$@</span><span class="sh">"
+}
+# jpull: get the latest changes; reinstalls gems only if the Gemfile changed.
+jpull() {
+  _jsite_dir || return
+  local before; before=</span><span class="si">$(</span>git rev-parse HEAD<span class="si">)</span><span class="sh">
+  git pull --ff-only || return
+  if ! git diff --quiet "</span><span class="nv">$before</span><span class="sh">" HEAD -- Gemfile Gemfile.lock; then
+    echo "Gemfile changed - updating gems..."
+    bundle install
+  fi
+}
+# jpub "message": add, commit and push every change in the site.
+jpub() {
+  _jsite_dir || return
+  git status --short
+  git add . &amp;&amp; git commit -m "</span><span class="k">${</span><span class="nv">1</span><span class="k">:-</span><span class="nv">Update</span><span class="p"> site</span><span class="k">}</span><span class="sh">" &amp;&amp; git push
+}
+</span><span class="no">EOF
+</span><span class="nb">source</span> ~/.bashrc
+</code></pre></div></div>
+
+<p><strong>Optional: a Windows desktop shortcut.</strong> Right-click the desktop, choose <strong>New → Shortcut</strong>, and use this as the location:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>wsl.exe -e bash -lic "jserve"
+</code></pre></div></div>
+
+<p>Name it something like “Jekyll Server”. Double-click it to open a terminal with the server running; close that window to stop it.</p>
+
+<hr />
+
+<h2 id="10-publish">10. Publish</h2>
+
+<p><strong>GitHub Pages:</strong> commit and push the source. Don’t upload <code class="language-plaintext highlighter-rouge">_site/</code>; GitHub builds the site for you.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git add <span class="nb">.</span>
+git commit <span class="nt">-m</span> <span class="s2">"New post"</span>
+git push
+</code></pre></div></div>
+
+<p>Or do all three with the shortcut: <code class="language-plaintext highlighter-rouge">jpub "New post"</code>. The site is live about two minutes after the push.</p>
+
+<p><strong>cPanel/WHM or another static host:</strong> build the site and upload the contents of <code class="language-plaintext highlighter-rouge">_site/</code>. The setup script installs a <code class="language-plaintext highlighter-rouge">deploy</code> command that does both over SSH. It needs three things for each site: your key authorized on the server, a nickname for the server, and a <code class="language-plaintext highlighter-rouge">.deploy</code> file.</p>
+
+<h3 id="authorize-your-ssh-key-in-cpanel">Authorize your SSH key in cPanel</h3>
+
+<p>Do this once per computer for each cPanel account you upload to.</p>
+
+<ol>
+  <li>
+    <p>In Ubuntu, show your <strong>public</strong> key:</p>
+
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cat</span> ~/.ssh/id_ed25519.pub
+</code></pre></div>    </div>
+
+    <p>If it says <code class="language-plaintext highlighter-rouge">No such file or directory</code>, create a key first with <code class="language-plaintext highlighter-rouge">ssh-keygen -t ed25519</code>, then run that line again.</p>
+  </li>
+  <li>Copy the whole line it prints, starting with <code class="language-plaintext highlighter-rouge">ssh-ed25519</code>.</li>
+  <li>In cPanel, open <strong>SSH Access → Manage SSH Keys → Import Key</strong>.</li>
+  <li>Give the key a name that tells you which computer it’s from, such as <code class="language-plaintext highlighter-rouge">laptop</code>. Paste the line into the <strong>public key</strong> box. Leave the private key and passphrase boxes empty, then click <strong>Import</strong>.</li>
+  <li>Back on the key list, find the new key and click <strong>Manage → Authorize</strong>. Importing alone isn’t enough; the key doesn’t work until it says <strong>authorized</strong>.</li>
+</ol>
+
+<p class="notice--warning"><strong>Only ever paste the <code class="language-plaintext highlighter-rouge">.pub</code> file.</strong> The one without <code class="language-plaintext highlighter-rouge">.pub</code> is your private key, and it should never leave your computer. Use a separate key for each computer, so if one is lost you can remove just that key.</p>
+
+<p>If cPanel has no <strong>SSH Access</strong> icon, ask your host to turn on SSH for the account.</p>
+
+<h3 id="add-a-nickname-and-a-deploy-file">Add a nickname and a .deploy file</h3>
+
+<ol>
+  <li>
+    <p><strong>Add a nickname to <code class="language-plaintext highlighter-rouge">~/.ssh/config</code></strong> for the server:</p>
+
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Host mysite
+  HostName your.server.name
+  Port 22
+  User your-cpanel-username
+  IdentityFile ~/.ssh/id_ed25519
+</code></pre></div>    </div>
+
+    <p>Some hosts use a different SSH port, so check with yours. Then test it:</p>
+
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ssh mysite <span class="s1">'echo connected'</span>
+</code></pre></div>    </div>
+
+    <p>The first time, it asks whether you trust the server; type <code class="language-plaintext highlighter-rouge">yes</code>. If it prints <code class="language-plaintext highlighter-rouge">connected</code>, you’re set. <code class="language-plaintext highlighter-rouge">Permission denied</code> usually means the key isn’t authorized in cPanel yet or the username is wrong.</p>
+  </li>
+  <li>
+    <p><strong>Create a <code class="language-plaintext highlighter-rouge">.deploy</code> file</strong> in the site’s folder, saying where to upload:</p>
+
+    <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">echo</span> <span class="s1">'mysite:public_html/'</span> <span class="o">&gt;</span> .deploy
+</code></pre></div>    </div>
+  </li>
+</ol>
+
+<h3 id="upload-the-site">Upload the site</h3>
+
+<p>From the site’s folder:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>deploy <span class="nt">-n</span>    <span class="c"># dry run: builds, then lists what would change</span>
+deploy       <span class="c"># builds and uploads</span>
+</code></pre></div></div>
+
+<p class="notice--warning"><strong>Always start with <code class="language-plaintext highlighter-rouge">deploy -n</code>.</strong> The upload makes the server folder match your site exactly, so files there that aren’t in your site are deleted. Only <code class="language-plaintext highlighter-rouge">.well-known</code>, <code class="language-plaintext highlighter-rouge">cgi-bin</code> and <code class="language-plaintext highlighter-rouge">.htaccess</code> are left alone. Read every <code class="language-plaintext highlighter-rouge">deleting</code> line, and back up the old site before the first real upload.</p>
+
+<hr />
+
+<h2 id="11-recommended-workflow">11. Recommended Workflow</h2>
+
+<ul>
+  <li>Install <strong>VS Code</strong> on Windows plus the <strong>WSL</strong> extension.</li>
+  <li>Open the project from inside Ubuntu:</li>
+</ul>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cd</span> ~/dev/USERNAME.github.io
+code <span class="nb">.</span>
+</code></pre></div></div>
+
+<p>VS Code runs its tools inside Linux and shows the editor on Windows. Run <code class="language-plaintext highlighter-rouge">bundle exec jekyll serve --livereload</code> in the VS Code terminal and keep the browser open beside it.</p>
+
+<ul>
+  <li>In Windows Explorer, your WSL files appear under <strong>Linux → Ubuntu-24.04</strong> (or <code class="language-plaintext highlighter-rouge">\\wsl$\Ubuntu-24.04\home\&lt;you&gt;\dev</code>).</li>
+</ul>
+
+<hr />
+
+<h2 id="12-keeping-it-current">12. Keeping It Current</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bundle update github-pages   <span class="c"># pull the versions GitHub currently uses (Jekyll 4 sites: bundle update)</span>
+git pull                     <span class="c"># stay in sync with the repo</span>
+</code></pre></div></div>
+
+<p>When GitHub Pages moves to a new Ruby version, install it with <code class="language-plaintext highlighter-rouge">rbenv install &lt;version&gt;</code>, run <code class="language-plaintext highlighter-rouge">rbenv global &lt;version&gt;</code>, then <code class="language-plaintext highlighter-rouge">bundle install</code>.</p>
+
+<hr />
+
+<h2 id="troubleshooting">Troubleshooting</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Symptom</th>
+      <th>Fix</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">cannot load such file -- webrick</code></td>
+      <td><code class="language-plaintext highlighter-rouge">bundle add webrick</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">jekyll: command not found</code></td>
+      <td>Run it as <code class="language-plaintext highlighter-rouge">bundle exec jekyll ...</code></td>
+    </tr>
+    <tr>
+      <td>Gem install fails compiling native extensions</td>
+      <td>Re-run the Step 3 package install</td>
+    </tr>
+    <tr>
+      <td>Edits don’t trigger a rebuild</td>
+      <td>Move the site out of <code class="language-plaintext highlighter-rouge">/mnt/c</code> into <code class="language-plaintext highlighter-rouge">~/dev</code>, or add <code class="language-plaintext highlighter-rouge">--force_polling</code></td>
+    </tr>
+    <tr>
+      <td>Port 4000 already in use</td>
+      <td><code class="language-plaintext highlighter-rouge">bundle exec jekyll serve --port 4001</code></td>
+    </tr>
+    <tr>
+      <td>Site looks right locally but not on GitHub</td>
+      <td>Check the <strong>Actions</strong> tab for the Pages build log; make sure every plugin you use is on the <a href="https://pages.github.com/versions/">GitHub Pages supported list</a></td>
+    </tr>
+    <tr>
+      <td>Remote theme fails to load locally</td>
+      <td>Make sure <code class="language-plaintext highlighter-rouge">jekyll-remote-theme</code> is under <code class="language-plaintext highlighter-rouge">plugins:</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code> and you’re online</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="finished">Finished!</h2>
+
+<p>You now have a Jekyll environment on Windows 11 that matches GitHub Pages, so what you preview at <code class="language-plaintext highlighter-rouge">localhost:4000</code> is what you’ll get when you push.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#github-pages" class="page__taxonomy-item p-category" rel="tag">github-pages</a><span class="sep">, </span>
+    
+      <a href="/tags/#jekyll" class="page__taxonomy-item p-category" rel="tag">jekyll</a><span class="sep">, </span>
+    
+      <a href="/tags/#ruby" class="page__taxonomy-item p-category" rel="tag">ruby</a><span class="sep">, </span>
+    
+      <a href="/tags/#tutorial" class="page__taxonomy-item p-category" rel="tag">tutorial</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows11" class="page__taxonomy-item p-category" rel="tag">windows11</a><span class="sep">, </span>
+    
+      <a href="/tags/#wsl" class="page__taxonomy-item p-category" rel="tag">wsl</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-updated" datetime="2026-12-22">December 22, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Installing+Jekyll+on+WSL+%28Best+Practices+Guide%29%20https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F14%2Finstalling-jekyll-on-wsl.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F14%2Finstalling-jekyll-on-wsl.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/11/14/installing-jekyll-on-wsl.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Installing+Jekyll+on+WSL+%28Best+Practices+Guide%29%20https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F14%2Finstalling-jekyll-on-wsl.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/11/10/grab-bars-for-a-wheelchair-accessible-condo.html" class="pagination--pager" title="Grab Bars for a Wheelchair-Accessible Condo: Where They Go and What to Buy">Previous</a>
+    
+    
+      <a href="/2026/11/14/power-user-wsl-setup-from-scratch.html" class="pagination--pager" title="Power-user WSL setup from scratch">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

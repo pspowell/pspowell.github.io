@@ -1,0 +1,908 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>SSH Keys vs GPG Keys Explained | Highland Services</title>
+<meta name="description" content="SSH keys prove: “I am allowed to connect.”">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="SSH Keys vs GPG Keys Explained">
+<meta property="og:url" content="https://pspowell.github.io/2025/11/20/ssh-vs-gpg.html">
+
+
+  <meta property="og:description" content="SSH keys prove: “I am allowed to connect.”">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="SSH Keys vs GPG Keys Explained">
+  <meta name="twitter:description" content="SSH keys prove: “I am allowed to connect.”">
+  <meta name="twitter:url" content="https://pspowell.github.io/2025/11/20/ssh-vs-gpg.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-11-20T13:36:45+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2025/11/20/ssh-vs-gpg.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="SSH Keys vs GPG Keys Explained">
+    <meta itemprop="description" content="SSH keys prove: “I am allowed to connect.”">
+    <meta itemprop="datePublished" content="2025-11-20T13:36:45+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2025/11/20/ssh-vs-gpg.html" itemprop="url">SSH Keys vs GPG Keys Explained
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-11-20T13:36:45+00:00">November 20, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          1 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#-ssh-key-vs-gpg-key">🔐 SSH Key vs. GPG Key</a><ul><li><a href="#1-what-an-ssh-key-is">1. What an SSH key is</a><ul><li><a href="#️-ssh-keys-allow-you-to">✔️ SSH keys allow you to:</a></li><li><a href="#-an-ssh-key-pair-includes">🔑 An SSH key pair includes:</a></li></ul></li><li><a href="#2-what-a-gpg-key-is">2. What a GPG key is</a><ul><li><a href="#️-gpg-keys-allow-you-to">✔️ GPG keys allow you to:</a></li><li><a href="#-a-gpg-key-pair-includes">🔑 A GPG key pair includes:</a></li></ul></li></ul></li><li><a href="#-key-differences-comparison">🆚 Key Differences (Comparison)</a></li><li><a href="#-the-simplest-analogy">🧠 The Simplest Analogy</a><ul><li><a href="#ssh-key--the-key-to-unlock-a-door">SSH key = the key to unlock a door.</a></li><li><a href="#gpg-key--your-wax-seal-on-a-document">GPG key = your wax seal on a document.</a></li></ul></li></ul></li><li><a href="#️-which-one-do-you-need">⚙️ Which one do YOU need?</a><ul><li><a href="#for-github">For GitHub:</a></li></ul></li></ul></li><li><a href="#-when-both-are-used-on-github">📌 When both are used on GitHub</a></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="-ssh-key-vs-gpg-key">🔐 SSH Key vs. GPG Key</h2>
+<p>Here is a clear, practical explanation of <strong>what a GPG key is</strong>, <strong>what an SSH key is</strong>, and <strong>how they differ</strong>.</p>
+
+<hr />
+
+<h3 id="1-what-an-ssh-key-is"><strong>1. What an SSH key is</strong></h3>
+<p>SSH keys are used for <strong>authentication into systems</strong>.</p>
+
+<h4 id="️-ssh-keys-allow-you-to">✔️ SSH keys allow you to:</h4>
+<ul>
+  <li>Log into servers without a password</li>
+  <li>Authenticate to GitHub, GitLab, Bitbucket</li>
+  <li>Authenticate inside DDEV containers via SSH agent</li>
+  <li>Secure SCP/SFTP transfers</li>
+</ul>
+
+<h4 id="-an-ssh-key-pair-includes">🔑 An SSH key pair includes:</h4>
+<ul>
+  <li><strong>Private key:</strong> <code class="language-plaintext highlighter-rouge">id_ed25519</code></li>
+  <li><strong>Public key:</strong> <code class="language-plaintext highlighter-rouge">id_ed25519.pub</code></li>
+</ul>
+
+<p>SSH keys prove:<br />
+<strong>“I am allowed to connect.”</strong></p>
+
+<hr />
+
+<h3 id="2-what-a-gpg-key-is"><strong>2. What a GPG key is</strong></h3>
+<p>A GPG (GNU Privacy Guard) key is used for <strong>signing, encrypting, and verifying content</strong>, especially identity‑based operations.</p>
+
+<h4 id="️-gpg-keys-allow-you-to">✔️ GPG keys allow you to:</h4>
+<ul>
+  <li>Digitally <strong>sign Git commits</strong> (proves they came from you)</li>
+  <li>Digitally <strong>sign emails</strong></li>
+  <li><strong>Encrypt or decrypt</strong> files and messages</li>
+  <li>Sign software releases so users know they are authentic</li>
+</ul>
+
+<h4 id="-a-gpg-key-pair-includes">🔑 A GPG key pair includes:</h4>
+<ul>
+  <li><strong>Private key</strong> (kept secret)</li>
+  <li><strong>Public key</strong> (shared so others can verify your signatures)</li>
+</ul>
+
+<p>GPG keys prove:<br />
+<strong>“This message or code truly came from me.”</strong></p>
+
+<hr />
+
+<h2 id="-key-differences-comparison">🆚 Key Differences (Comparison)</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>SSH Key</th>
+      <th>GPG Key</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Purpose</td>
+      <td>Authenticate to servers &amp; services</td>
+      <td>Sign or encrypt data, commits, messages</td>
+    </tr>
+    <tr>
+      <td>Used in</td>
+      <td>SSH login, GitHub auth, DDEV, Linux servers</td>
+      <td>Git commit signing, encrypted email, secure messaging</td>
+    </tr>
+    <tr>
+      <td>Identifies</td>
+      <td>Your <em>access</em></td>
+      <td>Your <em>identity</em></td>
+    </tr>
+    <tr>
+      <td>Private key stays</td>
+      <td>On your device</td>
+      <td>On your device</td>
+    </tr>
+    <tr>
+      <td>Public key used for</td>
+      <td>Authorizing access</td>
+      <td>Verifying signatures / encryption</td>
+    </tr>
+    <tr>
+      <td>Trust model</td>
+      <td>Who is allowed in?</td>
+      <td>Who do we trust as the identity?</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="-the-simplest-analogy">🧠 The Simplest Analogy</h2>
+
+<h4 id="ssh-key--the-key-to-unlock-a-door"><strong>SSH key = the key to unlock a door.</strong></h4>
+<p>It lets you in.</p>
+
+<h4 id="gpg-key--your-wax-seal-on-a-document"><strong>GPG key = your wax seal on a document.</strong></h4>
+<p>It proves the document came from you and wasn’t altered.</p>
+
+<hr />
+
+<h2 id="️-which-one-do-you-need">⚙️ Which one do YOU need?</h2>
+
+<h4 id="for-github">For GitHub:</h4>
+<ul>
+  <li><strong>SSH key</strong> → authenticate (clone, pull, push)</li>
+  <li><strong>GPG key</strong> → optional; marks commits as “verified”</li>
+</ul>
+
+<p>Most people only need SSH keys unless they want verified commits.</p>
+
+<hr />
+
+<h2 id="-when-both-are-used-on-github">📌 When both are used on GitHub</h2>
+
+<ul>
+  <li>SSH key = login/authentication</li>
+  <li>GPG key = signature proving commits are genuine</li>
+</ul>
+
+<p>They <strong>do not</strong> replace each other.</p>
+
+<hr />
+
+<p>If you’d like a step‑by‑step guide to generating a <strong>GPG key</strong>, adding it to GitHub, and enabling automatic commit signing, just ask!</p>
+
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#github" class="page__taxonomy-item p-category" rel="tag">github</a><span class="sep">, </span>
+    
+      <a href="/tags/#gpg" class="page__taxonomy-item p-category" rel="tag">gpg</a><span class="sep">, </span>
+    
+      <a href="/tags/#security" class="page__taxonomy-item p-category" rel="tag">security</a><span class="sep">, </span>
+    
+      <a href="/tags/#ssh" class="page__taxonomy-item p-category" rel="tag">ssh</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-11-20T13:36:45+00:00">November 20, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=SSH+Keys+vs+GPG+Keys+Explained%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F20%2Fssh-vs-gpg.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F20%2Fssh-vs-gpg.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2025/11/20/ssh-vs-gpg.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=SSH+Keys+vs+GPG+Keys+Explained%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F20%2Fssh-vs-gpg.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/11/20/drupal-docker-ddev-composer.html" class="pagination--pager" title="Complete Guide: Drupal 11 with Docker, DDEV, and Composer (Windows 11)">Previous</a>
+    
+    
+      <a href="/2025/11/21/date-pudding.html" class="pagination--pager" title="Date Pudding">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

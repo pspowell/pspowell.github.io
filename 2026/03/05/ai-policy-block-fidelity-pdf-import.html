@@ -1,0 +1,1476 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>AI Policy Block – Fidelity PDF Import Pipeline | Highland Services</title>
+<meta name="description" content="This policy block documents the rules, assumptions, and workflow used to convert Fidelity investment statements (PDF format) into a macro‑level GnuCash ledger.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="AI Policy Block – Fidelity PDF Import Pipeline">
+<meta property="og:url" content="https://pspowell.github.io/2026/03/05/ai-policy-block-fidelity-pdf-import.html">
+
+
+  <meta property="og:description" content="This policy block documents the rules, assumptions, and workflow used to convert Fidelity investment statements (PDF format) into a macro‑level GnuCash ledger.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="AI Policy Block – Fidelity PDF Import Pipeline">
+  <meta name="twitter:description" content="This policy block documents the rules, assumptions, and workflow used to convert Fidelity investment statements (PDF format) into a macro‑level GnuCash ledger.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/03/05/ai-policy-block-fidelity-pdf-import.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-03-05T14:11:37+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/03/05/ai-policy-block-fidelity-pdf-import.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="AI Policy Block – Fidelity PDF Import Pipeline">
+    <meta itemprop="description" content="This policy block documents the rules, assumptions, and workflow used to convert Fidelity investment statements (PDF format) into a macro‑level GnuCash ledger.">
+    <meta itemprop="datePublished" content="2026-03-05T14:11:37+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/03/05/ai-policy-block-fidelity-pdf-import.html" itemprop="url">AI Policy Block – Fidelity PDF Import Pipeline
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-03-05T14:11:37+00:00">March 5, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#overview">Overview</a></li><li><a href="#environment-policy">Environment Policy</a></li><li><a href="#input-data-policy">Input Data Policy</a><ul><li><a href="#source-documents">Source Documents</a></li><li><a href="#required-information">Required Information</a></li></ul></li><li><a href="#parsing-policy">Parsing Policy</a><ul><li><a href="#account-identification">Account Identification</a></li><li><a href="#statement-period">Statement Period</a></li></ul></li><li><a href="#cash-activity-rules">Cash Activity Rules</a></li><li><a href="#acat-policy">ACAT Securities Policy</a></li><li><a href="#market-change-policy">Market Change Policy</a></li><li><a href="#chart-of-accounts-policy">Chart of Accounts Policy</a></li><li><a href="#reconciliation-policy">Reconciliation Policy</a></li><li><a href="#output-files">Output Files</a><ul><li><a href="#account-setup">Account Setup</a></li><li><a href="#transaction-rollup">Transaction Rollup</a></li><li><a href="#reconciliation-report">Reconciliation Report</a></li></ul></li><li><a href="#design-philosophy">Design Philosophy</a></li><li><a href="#purpose">Policy Block Purpose</a></li><li><a href="#ensure-fidelity-statement-reconciliation-remains-accurate">ensure Fidelity statement reconciliation remains accurate</a></li><li><a href="#import-policy-block">Import Policy Block</a><ul><li><a href="#canonical-posting-destinations">Canonical Posting Destinations</a></li><li><a href="#normalization-rules">Normalization Rules</a></li><li><a href="#core-sweep-noise-filter">Core/Sweep Noise Filter</a></li><li><a href="#action-code-classification-table">Action Code Classification Table</a></li><li><a href="#valued-acat-rule">Valued ACAT Rule</a></li><li><a href="#reconciliation-priority-rule">Reconciliation Priority Rule</a></li><li><a href="#determinism-guarantees">Determinism Guarantees</a></li></ul></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="overview">Overview</h2>
+
+<p>This policy block documents the <strong>rules, assumptions, and workflow</strong>
+used to convert Fidelity investment statements (PDF format) into a
+<strong>macro‑level GnuCash ledger</strong>.</p>
+
+<p>The goal of the pipeline is:</p>
+
+<ul>
+  <li>Parse Fidelity statements <strong>directly from PDF</strong></li>
+  <li>Capture <strong>cash activity, dividends, transfers, and fees</strong></li>
+  <li>Capture <strong>ACAT security transfers</strong></li>
+  <li>Compute <strong>market change</strong></li>
+  <li>Ensure <strong>month‑end balances match the Fidelity statement exactly</strong></li>
+</ul>
+
+<p>This policy block allows future AI conversations to <strong>reproduce the same
+import behavior consistently</strong>.</p>
+
+<hr />
+
+<h2 id="environment-policy">Environment Policy</h2>
+
+<p>The Python execution environment must follow the user’s preferred setup:</p>
+
+<ul>
+  <li>Python managed via <strong>uv</strong></li>
+  <li>Dependencies declared <strong>inline in script metadata</strong></li>
+  <li>Windows 11 environment</li>
+  <li>Project files stored in <strong>OneDrive</strong></li>
+  <li>Scripts executed via:</li>
+</ul>
+
+<pre><code class="language-{=html}">&lt;!-- --&gt;
+</code></pre>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv run script_name.py
+</code></pre></div></div>
+
+<p>Dependencies typically include:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>pdfplumber
+pandas
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="input-data-policy">Input Data Policy</h2>
+
+<h3 id="source-documents">Source Documents</h3>
+
+<p>The importer operates exclusively on:</p>
+
+<ul>
+  <li>Fidelity <strong>monthly account statement PDFs</strong></li>
+</ul>
+
+<p>These may include layouts such as:</p>
+
+<ul>
+  <li><em>Account Statement</em></li>
+  <li><em>Investment Report</em></li>
+</ul>
+
+<p>The importer must support both layouts.</p>
+
+<h3 id="required-information">Required Information</h3>
+
+<p>The script must extract:</p>
+
+<ul>
+  <li>Statement period</li>
+  <li>Account number</li>
+  <li>Beginning account value</li>
+  <li>Ending account value</li>
+  <li>Deposits</li>
+  <li>Withdrawals</li>
+  <li>Contributions</li>
+  <li>Dividends</li>
+  <li>Fees</li>
+  <li>Securities transferred in/out</li>
+</ul>
+
+<hr />
+
+<h2 id="parsing-policy">Parsing Policy</h2>
+
+<h3 id="account-identification">Account Identification</h3>
+
+<p>Each account block begins with:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Account # XXXXXXXX
+</code></pre></div></div>
+
+<p>Statements may contain multiple accounts.</p>
+
+<h3 id="statement-period">Statement Period</h3>
+
+<p>Extracted from text patterns such as:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>January 1, 2026 - January 31, 2026
+</code></pre></div></div>
+
+<p>The <strong>period end date</strong> determines the reconciliation entry date.</p>
+
+<hr />
+
+<h2 id="cash-activity-rules">Cash Activity Rules</h2>
+
+<p>The following sections represent <strong>cash activity affecting the Cash
+account</strong>:</p>
+
+<p>Statement Section    Ledger Destination
+  ——————– ———————-
+  Deposits             Equity:Contributions
+  Withdrawals          Equity:Withdrawals
+  Contributions        Equity:Contributions
+  Dividends            Income:Dividends
+  Other Activity In    Various
+  Other Activity Out   Various</p>
+
+<p>Transactions are posted to:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Assets:Investments:Fidelity:&lt;AccountType&gt;:&lt;AccountNumber&gt;:Cash
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="acat-policy">ACAT Securities Policy</h2>
+
+<p>ACAT transfers represent <strong>securities moving between brokers</strong>.</p>
+
+<p>These appear in statement summaries as:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Securities Transferred In
+Securities Transferred Out
+</code></pre></div></div>
+
+<p>The importer must calculate:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>net_acat = transferred_in - transferred_out
+</code></pre></div></div>
+
+<p>Ledger entry:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Assets:...:Securities   +net_acat
+Equity:ACAT Shares      -net_acat
+</code></pre></div></div>
+
+<p>Only <strong>one ACAT entry per statement period per account</strong> is permitted.</p>
+
+<hr />
+
+<h2 id="market-change-policy">Market Change Policy</h2>
+
+<p>Because the importer does <strong>not track individual securities</strong>, price
+movement must be represented as <strong>Market Change</strong>.</p>
+
+<p>Formula:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>market_change =
+ending_account_value
+- beginning_account_value
+- net_cash_activity
+- net_acat_posted
+</code></pre></div></div>
+
+<p>Ledger entry:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Assets:...:Securities   +market_change
+Income:Market Change    -market_change
+</code></pre></div></div>
+
+<p>This ensures the GnuCash balance equals the statement.</p>
+
+<hr />
+
+<h2 id="chart-of-accounts-policy">Chart of Accounts Policy</h2>
+
+<p>Accounts must be structured as:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Assets
+ └ Investments
+    └ Fidelity
+       ├ Brokerage
+       │  └ &lt;acct&gt;
+       │     ├ Cash
+       │     └ Securities
+       ├ IRA
+       │  └ &lt;acct&gt;
+       │     ├ Cash
+       │     └ Securities
+       └ Cash Management
+          └ &lt;acct&gt;
+             ├ Cash
+             └ Securities
+</code></pre></div></div>
+
+<p>Other accounts:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Equity:Contributions
+Equity:Withdrawals
+Equity:ACAT Shares
+Income:Dividends
+Income:Market Change
+Expenses:Investment Fees
+</code></pre></div></div>
+
+<p>Important rule:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Securities accounts MUST NOT be placeholders.
+</code></pre></div></div>
+
+<p>They must allow posting of reconciliation entries.</p>
+
+<hr />
+
+<h2 id="reconciliation-policy">Reconciliation Policy</h2>
+
+<p>For every statement period and account:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>beginning_value
++ net_cash_activity
++ net_acat
++ market_change
+-----------------
+ending_value
+</code></pre></div></div>
+
+<p>The reconciliation report must contain:</p>
+
+<p>field                 description
+  ——————— —————————
+  period_end            statement end date
+  acct                  account number
+  begin_value           beginning statement value
+  net_cash_activity     total cash flows
+  net_acat_posted       ACAT securities
+  market_change_added   reconciliation entry
+  end_value             statement ending value
+  delta_after           reconciliation difference</p>
+
+<p>Valid result:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>delta_after ≈ 0.00
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="output-files">Output Files</h2>
+
+<p>The importer generates three CSV files:</p>
+
+<h3 id="account-setup">Account Setup</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>fidelity_account_setup.csv
+</code></pre></div></div>
+
+<p>Used to import the chart of accounts into GnuCash.</p>
+
+<h3 id="transaction-rollup">Transaction Rollup</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>fidelity_transaction_rollup.csv
+</code></pre></div></div>
+
+<p>Contains all ledger transactions.</p>
+
+<h3 id="reconciliation-report">Reconciliation Report</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>fidelity_monthly_reconcile.csv
+</code></pre></div></div>
+
+<p>Used to verify statement matching.</p>
+
+<hr />
+
+<h2 id="design-philosophy">Design Philosophy</h2>
+
+<p>This system intentionally tracks investments at a <strong>macro accounting
+level</strong>.</p>
+
+<p>It does <strong>not</strong> track:</p>
+
+<ul>
+  <li>individual securities</li>
+  <li>tax lots</li>
+  <li>realized vs unrealized gains</li>
+</ul>
+
+<p>Instead it captures <strong>portfolio‑level financial activity</strong> suitable for
+personal accounting.</p>
+
+<p>Advantages:</p>
+
+<ul>
+  <li>Simple ledger</li>
+  <li>Fast imports</li>
+  <li>Exact statement reconciliation</li>
+</ul>
+
+<hr />
+
+<h2 id="purpose">Policy Block Purpose</h2>
+
+<p>A <strong>policy block</strong> is a structured document that allows an AI assistant
+to:</p>
+
+<ul>
+  <li>preserve rules discovered during a conversation</li>
+  <li>ensure future scripts behave consistently</li>
+  <li>prevent regression when improving code</li>
+</ul>
+
+<p>When referenced in future chats, the AI should:</p>
+
+<ol>
+  <li>follow these rules exactly</li>
+  <li>maintain ledger compatibility</li>
+  <li>
+    <h2 id="ensure-fidelity-statement-reconciliation-remains-accurate">ensure Fidelity statement reconciliation remains accurate</h2>
+  </li>
+</ol>
+
+<h2 id="import-policy-block">Import Policy Block</h2>
+
+<p>This section defines a <strong>formal, deterministic rule set</strong> for classifying Fidelity transaction “action codes” (or equivalent text labels) into GnuCash-friendly postings.</p>
+
+<p>The objective is <strong>consistent, repeatable classification</strong> across future runs, even if statement layouts vary, and even if additional export formats (CSV/OFX) are used later.</p>
+
+<p><strong>Primary design choice (macro accounting):</strong></p>
+<ul>
+  <li>Track <strong>cash</strong> and <strong>statement reconciliation</strong>; do not track lots.</li>
+  <li>Post security-related valuation effects into <strong>Income:Market Change</strong> via reconciliation entries.</li>
+  <li>When an action represents a <strong>cash flow</strong>, post to the account’s <code class="language-plaintext highlighter-rouge">:Cash</code> subaccount.</li>
+  <li>When an action represents a <strong>non-cash security movement</strong>, post to the account’s <code class="language-plaintext highlighter-rouge">:Securities</code> subaccount (macro holding).</li>
+</ul>
+
+<h3 id="canonical-posting-destinations">Canonical Posting Destinations</h3>
+
+<ul>
+  <li>Cash side:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">Assets:Investments:Fidelity:&lt;Group&gt;:&lt;Account&gt;:Cash</code></li>
+    </ul>
+  </li>
+  <li>Securities side:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">Assets:Investments:Fidelity:&lt;Group&gt;:&lt;Account&gt;:Securities</code></li>
+    </ul>
+  </li>
+  <li>Buckets:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">Equity:Contributions</code></li>
+      <li><code class="language-plaintext highlighter-rouge">Equity:Withdrawals</code></li>
+      <li><code class="language-plaintext highlighter-rouge">Equity:ACAT Shares</code></li>
+      <li><code class="language-plaintext highlighter-rouge">Income:Dividends</code></li>
+      <li><code class="language-plaintext highlighter-rouge">Income:Interest</code></li>
+      <li><code class="language-plaintext highlighter-rouge">Income:Market Change</code></li>
+      <li><code class="language-plaintext highlighter-rouge">Expenses:Investment Fees</code></li>
+      <li><code class="language-plaintext highlighter-rouge">Expenses:Taxes</code> (optional; see withholding rules)</li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="normalization-rules">Normalization Rules</h3>
+
+<p><strong>Normalize</strong> raw “action” strings before classification:</p>
+
+<ul>
+  <li>Trim whitespace; uppercase.</li>
+  <li>Collapse multiple spaces to one.</li>
+  <li>Remove punctuation that does not change meaning.</li>
+  <li>Keep the original text in <code class="language-plaintext highlighter-rouge">Description</code> and/or <code class="language-plaintext highlighter-rouge">Notes</code> for audit.</li>
+</ul>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">"DIVIDEND RECEIVED"</code> → <code class="language-plaintext highlighter-rouge">DIVIDEND</code></li>
+  <li><code class="language-plaintext highlighter-rouge">"REINVESTMENT"</code> → <code class="language-plaintext highlighter-rouge">REINVEST</code></li>
+  <li><code class="language-plaintext highlighter-rouge">"TRANSFER OF ASSETS ACAT RECEIVE"</code> → <code class="language-plaintext highlighter-rouge">ACAT RECEIVE</code></li>
+  <li><code class="language-plaintext highlighter-rouge">"YOU BOUGHT FIDELITY GOVERNMENT MONEY MARKET"</code> → <code class="language-plaintext highlighter-rouge">CORE SWEEP BUY</code> (and filtered as noise)</li>
+</ul>
+
+<h3 id="core-sweep-noise-filter">Core/Sweep Noise Filter</h3>
+
+<p>Ignore (do not import) Fidelity auto-sweep/core position “trades” that simply move cash into/out of the money market core position and do not represent meaningful external activity.</p>
+
+<p><strong>Drop</strong> when <code class="language-plaintext highlighter-rouge">Description</code> contains:</p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">YOU BOUGHT</code> or <code class="language-plaintext highlighter-rouge">YOU SOLD</code> <strong>and</strong></li>
+  <li><code class="language-plaintext highlighter-rouge">MONEY MARKET</code> (including <code class="language-plaintext highlighter-rouge">GOVERNMENT MONEY MARKET</code>) <strong>and</strong></li>
+  <li>appears as part of core sweep activity.</li>
+</ul>
+
+<h3 id="action-code-classification-table">Action Code Classification Table</h3>
+
+<p>The following table is the <strong>authoritative mapping</strong> for the importer.</p>
+
+<p><strong>Interpretation:</strong></p>
+<ul>
+  <li>“Post To” means which side receives the signed Amount.</li>
+  <li>“Offset Account” is the other leg of the split.</li>
+  <li>“Sign” indicates how to treat the cash amount provided by Fidelity:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">+</code> increases the “Post To” account balance</li>
+      <li><code class="language-plaintext highlighter-rouge">-</code> decreases the “Post To” account balance</li>
+    </ul>
+  </li>
+  <li>If a row is marked “(non-cash)”, the import may set Amount to <code class="language-plaintext highlighter-rouge">0.00</code> and rely on statement reconciliation, <strong>unless</strong> a statement-provided value exists (e.g., ACAT totals).</li>
+</ul>
+
+<table>
+  <thead>
+    <tr>
+      <th>Fidelity Action (normalized)</th>
+      <th>Post To</th>
+      <th>Offset Account</th>
+      <th>Sign</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CONTRIBUTION</td>
+      <td>:Cash</td>
+      <td>Equity:Contributions</td>
+      <td>+</td>
+      <td>Includes IRA contributions, employer contributions, etc.</td>
+    </tr>
+    <tr>
+      <td>DEPOSIT</td>
+      <td>:Cash</td>
+      <td>Equity:Contributions</td>
+      <td>+</td>
+      <td>External cash moving into Fidelity.</td>
+    </tr>
+    <tr>
+      <td>TRANSFER IN</td>
+      <td>:Cash</td>
+      <td>Equity:Contributions</td>
+      <td>+</td>
+      <td>If truly cash-in; otherwise treat as ACAT when securities.</td>
+    </tr>
+    <tr>
+      <td>WITHDRAWAL</td>
+      <td>:Cash</td>
+      <td>Equity:Withdrawals</td>
+      <td>-</td>
+      <td>External cash leaving Fidelity.</td>
+    </tr>
+    <tr>
+      <td>TRANSFER OUT</td>
+      <td>:Cash</td>
+      <td>Equity:Withdrawals</td>
+      <td>-</td>
+      <td>If truly cash-out; otherwise treat as ACAT when securities.</td>
+    </tr>
+    <tr>
+      <td>FEE</td>
+      <td>:Cash</td>
+      <td>Expenses:Investment Fees</td>
+      <td>-</td>
+      <td>Advisory, account, wire, service fees.</td>
+    </tr>
+    <tr>
+      <td>COMMISSION</td>
+      <td>:Cash</td>
+      <td>Expenses:Investment Fees</td>
+      <td>-</td>
+      <td>If present in cash activity.</td>
+    </tr>
+    <tr>
+      <td>DIVIDEND</td>
+      <td>:Cash</td>
+      <td>Income:Dividends</td>
+      <td>+</td>
+      <td>Cash dividend received.</td>
+    </tr>
+    <tr>
+      <td>DIVIDEND RECEIVED</td>
+      <td>:Cash</td>
+      <td>Income:Dividends</td>
+      <td>+</td>
+      <td>Alias of DIVIDEND.</td>
+    </tr>
+    <tr>
+      <td>QUALIFIED DIVIDEND</td>
+      <td>:Cash</td>
+      <td>Income:Dividends</td>
+      <td>+</td>
+      <td>Keep in Notes if desired.</td>
+    </tr>
+    <tr>
+      <td>REINVEST DIVIDEND</td>
+      <td>:Securities</td>
+      <td>Income:Dividends</td>
+      <td>+</td>
+      <td>Non-cash; increases securities. Amount typically equals dividend.</td>
+    </tr>
+    <tr>
+      <td>INTEREST</td>
+      <td>:Cash</td>
+      <td>Income:Interest</td>
+      <td>+</td>
+      <td>Money market / cash interest.</td>
+    </tr>
+    <tr>
+      <td>INTEREST RECEIVED</td>
+      <td>:Cash</td>
+      <td>Income:Interest</td>
+      <td>+</td>
+      <td>Alias.</td>
+    </tr>
+    <tr>
+      <td>TAX WITHHELD</td>
+      <td>:Cash</td>
+      <td>Expenses:Taxes</td>
+      <td>-</td>
+      <td>Optional bucket; if you don’t want Expenses:Taxes, use Imbalance.</td>
+    </tr>
+    <tr>
+      <td>FOREIGN TAX PAID</td>
+      <td>:Cash</td>
+      <td>Expenses:Taxes</td>
+      <td>-</td>
+      <td>Optional.</td>
+    </tr>
+    <tr>
+      <td>ACAT RECEIVE</td>
+      <td>:Securities</td>
+      <td>Equity:ACAT Shares</td>
+      <td>+</td>
+      <td>Prefer statement summary “Securities Transferred In/Out” totals.</td>
+    </tr>
+    <tr>
+      <td>ACAT DELIVER</td>
+      <td>:Securities</td>
+      <td>Equity:ACAT Shares</td>
+      <td>-</td>
+      <td>Prefer statement summary totals.</td>
+    </tr>
+    <tr>
+      <td>SECURITIES TRANSFERRED IN</td>
+      <td>:Securities</td>
+      <td>Equity:ACAT Shares</td>
+      <td>+</td>
+      <td>Use statement-provided totals if available; else marker.</td>
+    </tr>
+    <tr>
+      <td>SECURITIES TRANSFERRED OUT</td>
+      <td>:Securities</td>
+      <td>Equity:ACAT Shares</td>
+      <td>-</td>
+      <td>Use statement-provided totals if available; else marker.</td>
+    </tr>
+    <tr>
+      <td>TRANSFER OF ASSETS</td>
+      <td>:Securities</td>
+      <td>Equity:ACAT Shares</td>
+      <td>+/-</td>
+      <td>Normalize to ACAT RECEIVE/DELIVER based on wording.</td>
+    </tr>
+    <tr>
+      <td>BUY</td>
+      <td>(ignored)</td>
+      <td>(ignored)</td>
+      <td>n/a</td>
+      <td>In macro method, trades are not imported; valuation handled by Market Change.</td>
+    </tr>
+    <tr>
+      <td>SELL</td>
+      <td>(ignored)</td>
+      <td>(ignored)</td>
+      <td>n/a</td>
+      <td>Same as BUY.</td>
+    </tr>
+    <tr>
+      <td>EXCHANGE</td>
+      <td>(ignored)</td>
+      <td>(ignored)</td>
+      <td>n/a</td>
+      <td>Treat as non-cash security change; rely on reconciliation.</td>
+    </tr>
+    <tr>
+      <td>MERGER</td>
+      <td>:Securities</td>
+      <td>Income:Market Change</td>
+      <td>0</td>
+      <td>Non-cash; use Notes; reconciliation will carry valuation effect.</td>
+    </tr>
+    <tr>
+      <td>SPINOFF</td>
+      <td>:Securities</td>
+      <td>Income:Market Change</td>
+      <td>0</td>
+      <td>Non-cash; reconciliation carries effect.</td>
+    </tr>
+    <tr>
+      <td>STOCK SPLIT</td>
+      <td>:Securities</td>
+      <td>Income:Market Change</td>
+      <td>0</td>
+      <td>Non-cash; reconciliation carries effect.</td>
+    </tr>
+    <tr>
+      <td>DIVIDEND (SHARES)</td>
+      <td>:Securities</td>
+      <td>Income:Dividends</td>
+      <td>+</td>
+      <td>If statement provides a value; else treat as marker.</td>
+    </tr>
+    <tr>
+      <td>OPTIONS ASSIGN</td>
+      <td>(ignored)</td>
+      <td>(ignored)</td>
+      <td>n/a</td>
+      <td>If you trade options, expand this table (future enhancement).</td>
+    </tr>
+    <tr>
+      <td>OPTIONS EXPIRE</td>
+      <td>(ignored)</td>
+      <td>(ignored)</td>
+      <td>n/a</td>
+      <td>Future enhancement.</td>
+    </tr>
+    <tr>
+      <td>JOURNAL</td>
+      <td>:Cash</td>
+      <td>Imbalance-USD</td>
+      <td>+/-</td>
+      <td>Catch-all; keep description; refine later.</td>
+    </tr>
+    <tr>
+      <td>ADJUSTMENT</td>
+      <td>:Cash</td>
+      <td>Imbalance-USD</td>
+      <td>+/-</td>
+      <td>Catch-all; reconcile via Market Change if needed.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Important:</strong> If an action can be both “cash” and “security” depending on context (e.g., TRANSFER), use keyword checks:</p>
+<ul>
+  <li>If the line contains <code class="language-plaintext highlighter-rouge">ACAT</code>, <code class="language-plaintext highlighter-rouge">SECURITIES</code>, <code class="language-plaintext highlighter-rouge">TRANSFER OF ASSETS</code>, treat as <strong>Securities</strong> movement.</li>
+  <li>Otherwise treat as <strong>Cash</strong> movement.</li>
+</ul>
+
+<h3 id="valued-acat-rule">Valued ACAT Rule</h3>
+
+<p>When statements provide net ACAT totals on an account summary page (preferred):</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">net_acat = Securities Transferred In - Securities Transferred Out</code></li>
+  <li>
+    <p>Post a <strong>single valued</strong> entry per <code class="language-plaintext highlighter-rouge">(acct, period_end)</code>:</p>
+  </li>
+  <li>Post To: <code class="language-plaintext highlighter-rouge">...:Securities</code></li>
+  <li>Offset: <code class="language-plaintext highlighter-rouge">Equity:ACAT Shares</code></li>
+  <li>Amount: <code class="language-plaintext highlighter-rouge">net_acat</code></li>
+</ul>
+
+<p>This prevents double-counting individual per-security “ACAT RECEIVE” lines, which may show <code class="language-plaintext highlighter-rouge">-</code> in the Amount column.</p>
+
+<h3 id="reconciliation-priority-rule">Reconciliation Priority Rule</h3>
+
+<p>When both detailed activity and summary totals exist, prioritize in this order:</p>
+
+<ol>
+  <li><strong>Account Summary begin/end values</strong> for reconciliation</li>
+  <li><strong>Account Summary ACAT totals</strong> for valued ACAT posting</li>
+  <li><strong>Cash activity tables</strong> for deposits/withdrawals/dividends/fees</li>
+  <li>Everything else becomes either:
+    <ul>
+      <li>a marker (Amount 0.00), or</li>
+      <li>filtered (core sweep), or</li>
+      <li>ignored (BUY/SELL) under macro accounting</li>
+    </ul>
+  </li>
+</ol>
+
+<h3 id="determinism-guarantees">Determinism Guarantees</h3>
+
+<p>A compliant importer must ensure:</p>
+
+<ul>
+  <li>Each <code class="language-plaintext highlighter-rouge">(acct, statement_end_date)</code> produces at most:
+    <ul>
+      <li>one valued ACAT entry, and</li>
+      <li>one Market Change reconcile entry</li>
+    </ul>
+  </li>
+  <li><code class="language-plaintext highlighter-rouge">delta_after</code> in the reconcile report is approximately <code class="language-plaintext highlighter-rouge">0.00</code> for every account and statement period.</li>
+  <li>Securities accounts are <strong>postable</strong> (not placeholders) so ACAT and Market Change entries are accepted by GnuCash.</li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#ai" class="page__taxonomy-item p-category" rel="tag">ai</a><span class="sep">, </span>
+    
+      <a href="/tags/#fidelity" class="page__taxonomy-item p-category" rel="tag">fidelity</a><span class="sep">, </span>
+    
+      <a href="/tags/#gnucash" class="page__taxonomy-item p-category" rel="tag">gnucash</a><span class="sep">, </span>
+    
+      <a href="/tags/#policy-blocks" class="page__taxonomy-item p-category" rel="tag">policy-blocks</a><span class="sep">, </span>
+    
+      <a href="/tags/#python" class="page__taxonomy-item p-category" rel="tag">python</a><span class="sep">, </span>
+    
+      <a href="/tags/#uv" class="page__taxonomy-item p-category" rel="tag">uv</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-03-05T14:11:37+00:00">March 5, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=AI+Policy+Block+--+Fidelity+PDF+Import+Pipeline%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Fai-policy-block-fidelity-pdf-import.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Fai-policy-block-fidelity-pdf-import.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/03/05/ai-policy-block-fidelity-pdf-import.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=AI+Policy+Block+--+Fidelity+PDF+Import+Pipeline%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Fai-policy-block-fidelity-pdf-import.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/03/03/uv-cheatsheet.html" class="pagination--pager" title="UV Cheatsheet">Previous</a>
+    
+    
+      <a href="/2026/03/05/ai-policy-blocks-definition-and-use.html" class="pagination--pager" title="AI Policy Blocks: Definition and Use">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

@@ -1,0 +1,1268 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>WinUtil Technical Analysis: GUI Framework &amp; Development Tools | Highland Services</title>
+<meta name="description" content="Deep dive analysis of Chris Titus Tech’s WinUtil PowerShell application - exploring the innovative use of WPF and XAML in PowerShell for creating professional desktop applications">
+
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="WinUtil Technical Analysis: GUI Framework &amp; Development Tools">
+<meta property="og:url" content="https://pspowell.github.io/2025/11/07/WinUtil_Technical_Analysis.html">
+
+
+  <meta property="og:description" content="Deep dive analysis of Chris Titus Tech’s WinUtil PowerShell application - exploring the innovative use of WPF and XAML in PowerShell for creating professional desktop applications">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="WinUtil Technical Analysis: GUI Framework &amp; Development Tools">
+  <meta name="twitter:description" content="Deep dive analysis of Chris Titus Tech’s WinUtil PowerShell application - exploring the innovative use of WPF and XAML in PowerShell for creating professional desktop applications">
+  <meta name="twitter:url" content="https://pspowell.github.io/2025/11/07/WinUtil_Technical_Analysis.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-11-07T00:51:34+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2025/11/07/WinUtil_Technical_Analysis.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url"></a>
+    </h3>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="WinUtil Technical Analysis: GUI Framework &amp; Development Tools">
+    <meta itemprop="description" content="Deep dive analysis of Chris Titus Tech’s WinUtil PowerShell application - exploring the innovative use of WPF and XAML in PowerShell for creating professional desktop applications">
+    <meta itemprop="datePublished" content="2025-11-07T00:51:34+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2025/11/07/WinUtil_Technical_Analysis.html" itemprop="url">WinUtil Technical Analysis: GUI Framework &amp; Development Tools
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-11-07T00:51:34+00:00">November 7, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          5 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#-table-of-contents">📋 Table of Contents</a></li><li><a href="#overview">Overview</a></li><li><a href="#core-technologies">Core Technologies</a><ul><li><a href="#primary-framework-stack">Primary Framework Stack</a></li><li><a href="#assembly-loading">Assembly Loading</a></li></ul></li><li><a href="#gui-framework-architecture">GUI Framework Architecture</a><ul><li><a href="#xaml-based-user-interface">XAML-Based User Interface</a></li><li><a href="#runtime-xaml-processing">Runtime XAML Processing</a></li></ul></li><li><a href="#development-tools-used">Development Tools Used</a><ul><li><a href="#️-primary-development-environment">🛠️ Primary Development Environment</a><ul><li><a href="#code-editors">Code Editors</a></li><li><a href="#xaml-design-tools">XAML Design Tools</a></li><li><a href="#alternative-xaml-tools">Alternative XAML Tools</a></li></ul></li><li><a href="#-design-and-planning-tools">🎨 Design and Planning Tools</a><ul><li><a href="#uiux-design">UI/UX Design</a></li><li><a href="#version-control">Version Control</a></li></ul></li></ul></li><li><a href="#advanced-features">Advanced Features</a><ul><li><a href="#-multi-threading-architecture">🧵 Multi-Threading Architecture</a></li><li><a href="#-dynamic-theme-system">🎨 Dynamic Theme System</a></li><li><a href="#-event-driven-architecture">🎯 Event-Driven Architecture</a></li></ul></li><li><a href="#technical-implementation">Technical Implementation</a><ul><li><a href="#️-application-structure">🏗️ Application Structure</a></li><li><a href="#-data-synchronization">🔄 Data Synchronization</a></li><li><a href="#️-custom-styling-system">🖼️ Custom Styling System</a></li></ul></li><li><a href="#development-workflow">Development Workflow</a><ul><li><a href="#-likely-development-process">📋 Likely Development Process</a></li><li><a href="#-iterative-development-steps">🔄 Iterative Development Steps</a></li></ul></li><li><a href="#code-examples">Code Examples</a><ul><li><a href="#-theme-resource-management">🎨 Theme Resource Management</a></li><li><a href="#-background-task-management">🔧 Background Task Management</a></li><li><a href="#-custom-control-creation">🎯 Custom Control Creation</a></li></ul></li><li><a href="#skills-required">Skills Required</a><ul><li><a href="#-technical-expertise">🎓 Technical Expertise</a></li><li><a href="#-advanced-concepts-demonstrated">🏆 Advanced Concepts Demonstrated</a></li></ul></li><li><a href="#conclusion">Conclusion</a><ul><li><a href="#-innovation-highlights">🌟 Innovation Highlights</a></li><li><a href="#-key-takeaways">🎯 Key Takeaways</a></li><li><a href="#-development-impact">🚀 Development Impact</a></li></ul></li><li><a href="#-additional-resources">📚 Additional Resources</a></li></ul>
+            </nav>
+          </aside>
+        
+        <blockquote>
+  <p><strong>In-depth Analysis of Chris Titus Tech’s WinUtil PowerShell Application</strong><br />
+🔗 Repository: <a href="https://github.com/ChrisTitusTech/winutil">ChrisTitusTech/winutil</a><br />
+👨‍💻 Author: Chris Titus (@christitustech)<br />
+🧵 Runspace Author: @DeveloperDurp<br />
+📦 Version: 25.10.06<br />
+📅 Analysis Date: November 6, 2025</p>
+</blockquote>
+
+<h2 id="-table-of-contents">📋 Table of Contents</h2>
+
+<ul>
+  <li><a href="#overview">Overview</a></li>
+  <li><a href="#core-technologies">Core Technologies</a></li>
+  <li><a href="#gui-framework-architecture">GUI Framework Architecture</a></li>
+  <li><a href="#development-tools-used">Development Tools Used</a></li>
+  <li><a href="#advanced-features">Advanced Features</a></li>
+  <li><a href="#technical-implementation">Technical Implementation</a></li>
+  <li><a href="#development-workflow">Development Workflow</a></li>
+  <li><a href="#code-examples">Code Examples</a></li>
+  <li><a href="#skills-required">Skills Required</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
+</ul>
+
+<h2 id="overview">Overview</h2>
+
+<p>WinUtil is a sophisticated Windows utility application built entirely in PowerShell, demonstrating an innovative approach to creating professional desktop applications using native Windows technologies. The application showcases advanced PowerShell scripting combined with WPF (Windows Presentation Foundation) to deliver a modern, responsive GUI experience.</p>
+
+<h2 id="core-technologies">Core Technologies</h2>
+
+<h3 id="primary-framework-stack">Primary Framework Stack</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Technology</th>
+      <th>Purpose</th>
+      <th>Implementation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>PowerShell</strong></td>
+      <td>Core application logic and scripting</td>
+      <td>Single <code class="language-plaintext highlighter-rouge">.ps1</code> file containing all functionality</td>
+    </tr>
+    <tr>
+      <td><strong>WPF (Windows Presentation Foundation)</strong></td>
+      <td>GUI framework</td>
+      <td>Native Windows desktop application framework</td>
+    </tr>
+    <tr>
+      <td><strong>XAML</strong></td>
+      <td>UI definition and layout</td>
+      <td>Declarative markup for user interface design</td>
+    </tr>
+    <tr>
+      <td><strong>Windows Forms</strong></td>
+      <td>Dialog components</td>
+      <td>File/folder browser dialogs</td>
+    </tr>
+    <tr>
+      <td><strong>.NET Framework</strong></td>
+      <td>Runtime environment</td>
+      <td>Leverages .NET assemblies through PowerShell</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="assembly-loading">Assembly Loading</h3>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Core WPF Framework</span><span class="w">
+</span><span class="n">Add-Type</span><span class="w"> </span><span class="nt">-AssemblyName</span><span class="w"> </span><span class="nx">PresentationFramework</span><span class="w">
+
+</span><span class="c"># Additional dialog components  </span><span class="w">
+</span><span class="n">Add-Type</span><span class="w"> </span><span class="nt">-AssemblyName</span><span class="w"> </span><span class="nx">System.Windows.Forms</span><span class="w">
+</span></code></pre></div></div>
+
+<h2 id="gui-framework-architecture">GUI Framework Architecture</h2>
+
+<h3 id="xaml-based-user-interface">XAML-Based User Interface</h3>
+
+<p>The application uses a sophisticated XAML definition embedded as a PowerShell here-string:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="bp">$input</span><span class="n">XML</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="sh">@'
+&lt;Window x:Class="WinUtility.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStartupLocation="CenterScreen"
+        UseLayoutRounding="True"
+        WindowStyle="None"
+        Width="Auto"
+        Height="Auto"
+        MinWidth="800"
+        MinHeight="600"
+        Title="WinUtil"&gt;
+    &lt;WindowChrome.WindowChrome&gt;
+        &lt;WindowChrome CaptionHeight="0" CornerRadius="10"/&gt;
+    &lt;/WindowChrome.WindowChrome&gt;
+    &lt;!-- Extensive XAML definition continues... --&gt;
+'@</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="runtime-xaml-processing">Runtime XAML Processing</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Parse and load XAML at runtime</span><span class="w">
+</span><span class="p">[</span><span class="n">xml</span><span class="p">]</span><span class="nv">$XAML</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="bp">$input</span><span class="n">XML</span><span class="w">
+</span><span class="nv">$reader</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">New-Object</span><span class="w"> </span><span class="nx">System.Xml.XmlNodeReader</span><span class="w"> </span><span class="nv">$xaml</span><span class="p">)</span><span class="w">
+</span><span class="nv">$sync</span><span class="p">[</span><span class="s2">"Form"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">Windows.Markup.XamlReader</span><span class="p">]::</span><span class="n">Load</span><span class="p">(</span><span class="nv">$reader</span><span class="p">)</span><span class="w">
+
+</span><span class="c"># Bind named controls to PowerShell variables</span><span class="w">
+</span><span class="nv">$xaml</span><span class="o">.</span><span class="nf">SelectNodes</span><span class="p">(</span><span class="s2">"//*[@Name]"</span><span class="p">)</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">ForEach-Object</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="nv">$sync</span><span class="p">[</span><span class="s2">"</span><span class="si">$(</span><span class="nv">$psitem</span><span class="o">.</span><span class="nf">Name</span><span class="si">)</span><span class="s2">"</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$sync</span><span class="p">[</span><span class="s2">"Form"</span><span class="p">]</span><span class="o">.</span><span class="nf">FindName</span><span class="p">(</span><span class="nv">$psitem</span><span class="o">.</span><span class="nf">Name</span><span class="p">)</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<h2 id="development-tools-used">Development Tools Used</h2>
+
+<h3 id="️-primary-development-environment">🛠️ Primary Development Environment</h3>
+
+<h4 id="code-editors"><strong>Code Editors</strong></h4>
+<ul>
+  <li><strong>Visual Studio Code</strong> with PowerShell extension (most likely)
+    <ul>
+      <li>IntelliSense for PowerShell</li>
+      <li>Integrated terminal</li>
+      <li>Git integration</li>
+      <li>Extension ecosystem</li>
+    </ul>
+  </li>
+  <li><strong>PowerShell ISE</strong> (alternative)
+    <ul>
+      <li>Built-in PowerShell development environment</li>
+    </ul>
+  </li>
+</ul>
+
+<h4 id="xaml-design-tools"><strong>XAML Design Tools</strong></h4>
+<ul>
+  <li><strong>Visual Studio 2019/2022</strong> (Community/Professional)
+    <ul>
+      <li>Visual XAML designer</li>
+      <li>IntelliSense for XAML properties</li>
+      <li>Live preview capabilities</li>
+      <li>Blend integration</li>
+    </ul>
+  </li>
+  <li><strong>Blend for Visual Studio</strong> (possible)
+    <ul>
+      <li>Professional UI design tool for WPF</li>
+      <li>Advanced styling and animation capabilities</li>
+      <li>Visual state management</li>
+    </ul>
+  </li>
+</ul>
+
+<h4 id="alternative-xaml-tools"><strong>Alternative XAML Tools</strong></h4>
+<ul>
+  <li><strong>XAMLPad</strong> - Lightweight XAML testing</li>
+  <li><strong>Kaxaml</strong> - Simple XAML editor and viewer</li>
+  <li><strong>XAML Designer</strong> - Visual layout design</li>
+</ul>
+
+<h3 id="-design-and-planning-tools">🎨 Design and Planning Tools</h3>
+
+<h4 id="uiux-design"><strong>UI/UX Design</strong></h4>
+<ul>
+  <li><strong>Figma</strong> / <strong>Adobe XD</strong> / <strong>Sketch</strong>
+    <ul>
+      <li>Design mockups and prototypes</li>
+      <li>Color scheme planning</li>
+      <li>Layout specifications</li>
+    </ul>
+  </li>
+  <li><strong>Windows Design Guidelines</strong>
+    <ul>
+      <li>Fluent Design System principles</li>
+      <li>Accessibility considerations</li>
+    </ul>
+  </li>
+</ul>
+
+<h4 id="version-control"><strong>Version Control</strong></h4>
+<ul>
+  <li><strong>Git</strong> with <strong>GitHub</strong>
+    <ul>
+      <li>Repository: https://github.com/ChrisTitusTech/winutil</li>
+      <li>Collaborative development</li>
+      <li>Release management</li>
+      <li>Issue tracking</li>
+    </ul>
+  </li>
+</ul>
+
+<h2 id="advanced-features">Advanced Features</h2>
+
+<h3 id="-multi-threading-architecture">🧵 Multi-Threading Architecture</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Runspace pool for background operations</span><span class="w">
+</span><span class="nv">$maxthreads</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">int</span><span class="p">]</span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">NUMBER_OF_PROCESSORS</span><span class="w">
+</span><span class="nv">$InitialSessionState</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">System.Management.Automation.Runspaces.InitialSessionState</span><span class="p">]::</span><span class="n">CreateDefault</span><span class="p">()</span><span class="w">
+
+</span><span class="c"># Create runspace pool</span><span class="w">
+</span><span class="nv">$sync</span><span class="o">.</span><span class="nf">runspace</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">runspacefactory</span><span class="p">]::</span><span class="n">CreateRunspacePool</span><span class="p">(</span><span class="w">
+    </span><span class="mi">1</span><span class="p">,</span><span class="w">                      </span><span class="c"># Minimum thread count</span><span class="w">
+    </span><span class="nv">$maxthreads</span><span class="p">,</span><span class="w">            </span><span class="c"># Maximum thread count  </span><span class="w">
+    </span><span class="nv">$InitialSessionState</span><span class="p">,</span><span class="w">   </span><span class="c"># Initial session state</span><span class="w">
+    </span><span class="bp">$Host</span><span class="w">                   </span><span class="c"># Machine to create runspaces on</span><span class="w">
+</span><span class="p">)</span><span class="w">
+
+</span><span class="c"># Execute background tasks</span><span class="w">
+</span><span class="kr">function</span><span class="w"> </span><span class="nf">Invoke-WPFRunspace</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="nv">$</span><span class="nn">script</span><span class="p">:</span><span class="nv">powershell</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">powershell</span><span class="p">]::</span><span class="n">Create</span><span class="p">()</span><span class="w">
+    </span><span class="nv">$</span><span class="nn">script</span><span class="p">:</span><span class="nv">powershell</span><span class="o">.</span><span class="nf">AddScript</span><span class="p">(</span><span class="nv">$ScriptBlock</span><span class="p">)</span><span class="w">
+    </span><span class="nv">$</span><span class="nn">script</span><span class="p">:</span><span class="nv">powershell</span><span class="o">.</span><span class="nf">RunspacePool</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">runspace</span><span class="w">
+    </span><span class="nv">$</span><span class="nn">script</span><span class="p">:</span><span class="nv">handle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$</span><span class="nn">script</span><span class="p">:</span><span class="nv">powershell</span><span class="o">.</span><span class="nf">BeginInvoke</span><span class="p">()</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="-dynamic-theme-system">🎨 Dynamic Theme System</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Theme switching functionality</span><span class="w">
+</span><span class="kr">function</span><span class="w"> </span><span class="nf">Set-WinutilTheme</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="kr">param</span><span class="p">([</span><span class="n">string</span><span class="p">]</span><span class="nv">$currentTheme</span><span class="p">)</span><span class="w">
+    
+    </span><span class="kr">function</span><span class="w"> </span><span class="nf">Set-ThemeResourceProperty</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="kr">param</span><span class="p">(</span><span class="nv">$Name</span><span class="p">,</span><span class="w"> </span><span class="nv">$Value</span><span class="p">,</span><span class="w"> </span><span class="nv">$Type</span><span class="p">)</span><span class="w">
+        
+        </span><span class="kr">switch</span><span class="w"> </span><span class="p">(</span><span class="nv">$Type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+            </span><span class="s2">"ColorBrush"</span><span class="w"> </span><span class="p">{</span><span class="w"> 
+                </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">Form</span><span class="o">.</span><span class="n">Resources</span><span class="p">[</span><span class="nv">$Name</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">Windows.Media.BrushConverter</span><span class="p">]::</span><span class="n">new</span><span class="p">()</span><span class="o">.</span><span class="nf">ConvertFromString</span><span class="p">(</span><span class="nv">$Value</span><span class="p">)</span><span class="w">
+            </span><span class="p">}</span><span class="w">
+            </span><span class="s2">"Color"</span><span class="w"> </span><span class="p">{</span><span class="w">
+                </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">Form</span><span class="o">.</span><span class="n">Resources</span><span class="p">[</span><span class="nv">$Name</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">Windows.Media.ColorConverter</span><span class="p">]::</span><span class="n">new</span><span class="p">()</span><span class="o">.</span><span class="nf">ConvertFromString</span><span class="p">(</span><span class="nv">$Value</span><span class="p">)</span><span class="w">  
+            </span><span class="p">}</span><span class="w">
+            </span><span class="c"># Additional type handlers...</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+</span><span class="p">}</span><span class="w">
+
+</span><span class="c"># Automatic system theme detection</span><span class="w">
+</span><span class="nv">$sync</span><span class="o">.</span><span class="nf">Form</span><span class="o">.</span><span class="nf">Add_Loaded</span><span class="p">({</span><span class="w">
+    </span><span class="nv">$interopHelper</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">New-Object</span><span class="w"> </span><span class="nx">System.Windows.Interop.WindowInteropHelper</span><span class="w"> </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">Form</span><span class="w">
+    </span><span class="nv">$hwndSource</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">System.Windows.Interop.HwndSource</span><span class="p">]::</span><span class="n">FromHwnd</span><span class="p">(</span><span class="nv">$interopHelper</span><span class="o">.</span><span class="nf">Handle</span><span class="p">)</span><span class="w">
+    </span><span class="nv">$hwndSource</span><span class="o">.</span><span class="nf">AddHook</span><span class="p">({</span><span class="w">
+        </span><span class="c"># Listen for Windows theme change events</span><span class="w">
+        </span><span class="c"># Update application theme accordingly</span><span class="w">
+    </span><span class="p">})</span><span class="w">
+</span><span class="p">})</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="-event-driven-architecture">🎯 Event-Driven Architecture</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Automatic event binding for UI controls</span><span class="w">
+</span><span class="nv">$sync</span><span class="o">.</span><span class="nf">keys</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">ForEach-Object</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="kr">if</span><span class="p">(</span><span class="nv">$sync</span><span class="o">.</span><span class="nv">$psitem</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="kr">if</span><span class="p">(</span><span class="err">$</span><span class="p">(</span><span class="nv">$sync</span><span class="p">[</span><span class="s2">"</span><span class="nv">$psitem</span><span class="s2">"</span><span class="p">]</span><span class="o">.</span><span class="nf">GetType</span><span class="p">()</span><span class="o">.</span><span class="nf">Name</span><span class="p">)</span><span class="w"> </span><span class="o">-eq</span><span class="w"> </span><span class="s2">"Button"</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+            </span><span class="nv">$sync</span><span class="p">[</span><span class="s2">"</span><span class="nv">$psitem</span><span class="s2">"</span><span class="p">]</span><span class="o">.</span><span class="nf">Add_Click</span><span class="p">({</span><span class="w">
+                </span><span class="p">[</span><span class="n">System.Object</span><span class="p">]</span><span class="nv">$Sender</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="bp">$args</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w">
+                </span><span class="n">Invoke-WPFButton</span><span class="w"> </span><span class="nv">$Sender</span><span class="o">.</span><span class="nf">name</span><span class="w">
+            </span><span class="p">})</span><span class="w">
+        </span><span class="p">}</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<h2 id="technical-implementation">Technical Implementation</h2>
+
+<h3 id="️-application-structure">🏗️ Application Structure</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>WinUtil Architecture
+├── 📄 Single PowerShell Script (winutil.ps1)
+├── 🎨 Embedded XAML UI Definition  
+├── 🔧 PowerShell Functions Library
+├── 🧵 Multi-threaded Runspace System
+├── 🎭 Dynamic Theming Engine
+├── 📦 Configuration Management
+└── 🔗 Windows API Integration
+</code></pre></div></div>
+
+<h3 id="-data-synchronization">🔄 Data Synchronization</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Synchronized hashtable for cross-thread communication</span><span class="w">
+</span><span class="nv">$sync</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">Hashtable</span><span class="p">]::</span><span class="n">Synchronized</span><span class="p">(@{})</span><span class="w">
+</span><span class="nv">$sync</span><span class="o">.</span><span class="nf">PSScriptRoot</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="bp">$PSScriptRoot</span><span class="w">
+</span><span class="nv">$sync</span><span class="o">.</span><span class="nf">version</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"25.10.06"</span><span class="w">
+</span><span class="nv">$sync</span><span class="o">.</span><span class="nf">configs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">@{}</span><span class="w">
+</span><span class="nv">$sync</span><span class="o">.</span><span class="nf">ProcessRunning</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="bp">$false</span><span class="w">
+</span><span class="nv">$sync</span><span class="o">.</span><span class="nf">selectedApps</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="n">System.Collections.Generic.List</span><span class="p">[</span><span class="n">string</span><span class="p">]]::</span><span class="n">new</span><span class="p">()</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="️-custom-styling-system">🖼️ Custom Styling System</h3>
+
+<div class="language-xml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- Dynamic resource-based styling --&gt;</span>
+<span class="nt">&lt;Style</span> <span class="na">TargetType=</span><span class="s">"ToolTip"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;Setter</span> <span class="na">Property=</span><span class="s">"Background"</span> <span class="na">Value=</span><span class="s">"{DynamicResource ToolTipBackgroundColor}"</span><span class="nt">/&gt;</span>
+    <span class="nt">&lt;Setter</span> <span class="na">Property=</span><span class="s">"Foreground"</span> <span class="na">Value=</span><span class="s">"{DynamicResource MainForegroundColor}"</span><span class="nt">/&gt;</span>
+    <span class="nt">&lt;Setter</span> <span class="na">Property=</span><span class="s">"BorderBrush"</span> <span class="na">Value=</span><span class="s">"{DynamicResource BorderColor}"</span><span class="nt">/&gt;</span>
+    <span class="nt">&lt;Setter</span> <span class="na">Property=</span><span class="s">"MaxWidth"</span> <span class="na">Value=</span><span class="s">"{DynamicResource ToolTipWidth}"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/Style&gt;</span>
+
+<span class="nt">&lt;Style</span> <span class="na">x:Key=</span><span class="s">"AppEntryBorderStyle"</span> <span class="na">TargetType=</span><span class="s">"Border"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;Setter</span> <span class="na">Property=</span><span class="s">"BorderBrush"</span> <span class="na">Value=</span><span class="s">"Gray"</span><span class="nt">/&gt;</span>
+    <span class="nt">&lt;Setter</span> <span class="na">Property=</span><span class="s">"CornerRadius"</span> <span class="na">Value=</span><span class="s">"5"</span><span class="nt">/&gt;</span>
+    <span class="nt">&lt;Setter</span> <span class="na">Property=</span><span class="s">"Background"</span> <span class="na">Value=</span><span class="s">"{DynamicResource AppInstallUnselectedColor}"</span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/Style&gt;</span>
+</code></pre></div></div>
+
+<h2 id="development-workflow">Development Workflow</h2>
+
+<h3 id="-likely-development-process">📋 Likely Development Process</h3>
+
+<pre><code class="language-mermaid">graph TD
+    A[UI Design Planning] --&gt; B[XAML Layout Creation]
+    B --&gt; C[Visual Studio XAML Designer]
+    C --&gt; D[Export XAML to PowerShell]
+    D --&gt; E[PowerShell Logic Implementation]
+    E --&gt; F[Event Handler Development]
+    F --&gt; G[Theme System Implementation]
+    G --&gt; H[Testing &amp; Debugging]
+    H --&gt; I[Git Commit &amp; Push]
+    I --&gt; J[GitHub Release]
+</code></pre>
+
+<h3 id="-iterative-development-steps">🔄 Iterative Development Steps</h3>
+
+<ol>
+  <li><strong>Design Phase</strong>
+    <ul>
+      <li>Create UI mockups and wireframes</li>
+      <li>Plan color schemes and layouts</li>
+      <li>Define user interaction flows</li>
+    </ul>
+  </li>
+  <li><strong>XAML Development</strong>
+    <ul>
+      <li>Build UI layout in Visual Studio designer</li>
+      <li>Create custom styles and templates</li>
+      <li>Test responsive behavior</li>
+    </ul>
+  </li>
+  <li><strong>PowerShell Integration</strong>
+    <ul>
+      <li>Embed XAML as here-string</li>
+      <li>Implement business logic functions</li>
+      <li>Create event handlers</li>
+    </ul>
+  </li>
+  <li><strong>Advanced Features</strong>
+    <ul>
+      <li>Add multi-threading support</li>
+      <li>Implement theme system</li>
+      <li>Add Windows integration</li>
+    </ul>
+  </li>
+  <li><strong>Testing &amp; Polish</strong>
+    <ul>
+      <li>Test on multiple Windows versions</li>
+      <li>Handle edge cases and errors</li>
+      <li>Performance optimization</li>
+    </ul>
+  </li>
+</ol>
+
+<h2 id="code-examples">Code Examples</h2>
+
+<h3 id="-theme-resource-management">🎨 Theme Resource Management</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Dynamic theme property setting</span><span class="w">
+</span><span class="nv">$selectedAppLabel</span><span class="o">.</span><span class="nf">SetResourceReference</span><span class="p">([</span><span class="n">Windows.Controls.Control</span><span class="p">]::</span><span class="nx">ForegroundProperty</span><span class="p">,</span><span class="w"> </span><span class="s2">"MainForegroundColor"</span><span class="p">)</span><span class="w">
+</span><span class="nv">$selectedAppRemoveButton</span><span class="o">.</span><span class="nf">SetResourceReference</span><span class="p">([</span><span class="n">Windows.Controls.Control</span><span class="p">]::</span><span class="nx">StyleProperty</span><span class="p">,</span><span class="w"> </span><span class="s2">"HoverButtonStyle"</span><span class="p">)</span><span class="w">
+
+</span><span class="c"># Color animation on hover</span><span class="w">
+</span><span class="nv">$selectedAppRemoveButton</span><span class="o">.</span><span class="nf">Add_MouseEnter</span><span class="p">({</span><span class="w"> 
+    </span><span class="bp">$this</span><span class="o">.</span><span class="nf">SetResourceReference</span><span class="p">([</span><span class="n">Windows.Controls.Control</span><span class="p">]::</span><span class="nx">ForegroundProperty</span><span class="p">,</span><span class="w"> </span><span class="s2">"ErrorColor"</span><span class="p">)</span><span class="w"> 
+</span><span class="p">})</span><span class="w">
+</span><span class="nv">$selectedAppRemoveButton</span><span class="o">.</span><span class="nf">Add_MouseLeave</span><span class="p">({</span><span class="w"> 
+    </span><span class="bp">$this</span><span class="o">.</span><span class="nf">SetResourceReference</span><span class="p">([</span><span class="n">Windows.Controls.Control</span><span class="p">]::</span><span class="nx">ForegroundProperty</span><span class="p">,</span><span class="w"> </span><span class="s2">"MainForegroundColor"</span><span class="p">)</span><span class="w"> 
+</span><span class="p">})</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="-background-task-management">🔧 Background Task Management</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Execute long-running operations without blocking UI</span><span class="w">
+</span><span class="n">Invoke-WPFRunspace</span><span class="w"> </span><span class="nt">-ScriptBlock</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="kr">try</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="nv">$ProgressPreference</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"SilentlyContinue"</span><span class="w">
+        </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">ConfigLoaded</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$False</span><span class="w">
+        </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">ComputerInfo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Get-ComputerInfo</span><span class="w">
+        </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">ConfigLoaded</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$True</span><span class="w">
+        
+        </span><span class="c"># Update UI from background thread</span><span class="w">
+        </span><span class="p">[</span><span class="n">System.Windows.Forms.Application</span><span class="p">]::</span><span class="n">DoEvents</span><span class="p">()</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+    </span><span class="kr">finally</span><span class="w"> </span><span class="p">{</span><span class="w">
+        </span><span class="nv">$ProgressPreference</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$oldProgressPreference</span><span class="w">
+    </span><span class="p">}</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="-custom-control-creation">🎯 Custom Control Creation</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Dynamically create styled UI elements</span><span class="w">
+</span><span class="nv">$border</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">New-Object</span><span class="w"> </span><span class="nx">Windows.Controls.Border</span><span class="w">
+</span><span class="nv">$border</span><span class="o">.</span><span class="nf">Style</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">Form</span><span class="o">.</span><span class="nf">Resources</span><span class="o">.</span><span class="nf">AppEntryBorderStyle</span><span class="w">
+
+</span><span class="nv">$checkBox</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">New-Object</span><span class="w"> </span><span class="nx">Windows.Controls.CheckBox</span><span class="w">  
+</span><span class="nv">$checkBox</span><span class="o">.</span><span class="nf">Style</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">Form</span><span class="o">.</span><span class="nf">Resources</span><span class="o">.</span><span class="nf">AppEntryCheckboxStyle</span><span class="w">
+
+</span><span class="nv">$textBlock</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">New-Object</span><span class="w"> </span><span class="nx">Windows.Controls.TextBlock</span><span class="w">
+</span><span class="nv">$textBlock</span><span class="o">.</span><span class="nf">Style</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">$sync</span><span class="o">.</span><span class="nf">Form</span><span class="o">.</span><span class="nf">Resources</span><span class="o">.</span><span class="nf">AppEntryNameStyle</span><span class="w">
+</span></code></pre></div></div>
+
+<h2 id="skills-required">Skills Required</h2>
+
+<h3 id="-technical-expertise">🎓 Technical Expertise</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Skill Area</th>
+      <th>Level</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>PowerShell Scripting</strong></td>
+      <td>Expert</td>
+      <td>Advanced features: runspaces, .NET integration, error handling</td>
+    </tr>
+    <tr>
+      <td><strong>WPF/XAML Development</strong></td>
+      <td>Advanced</td>
+      <td>Layout design, styling, data binding, event handling</td>
+    </tr>
+    <tr>
+      <td><strong>Windows Development</strong></td>
+      <td>Intermediate</td>
+      <td>Windows APIs, system integration, theme detection</td>
+    </tr>
+    <tr>
+      <td><strong>UI/UX Design</strong></td>
+      <td>Intermediate</td>
+      <td>Modern interface design, accessibility, responsive layouts</td>
+    </tr>
+    <tr>
+      <td><strong>.NET Framework</strong></td>
+      <td>Intermediate</td>
+      <td>Assembly loading, type conversion, resource management</td>
+    </tr>
+    <tr>
+      <td><strong>Git/GitHub</strong></td>
+      <td>Basic</td>
+      <td>Version control, collaboration, release management</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="-advanced-concepts-demonstrated">🏆 Advanced Concepts Demonstrated</h3>
+
+<ul>
+  <li><strong>Cross-thread communication</strong> using synchronized hashtables</li>
+  <li><strong>Runtime XAML parsing</strong> and control binding</li>
+  <li><strong>Dynamic resource management</strong> for theming</li>
+  <li><strong>Windows message handling</strong> for system integration</li>
+  <li><strong>Runspace pooling</strong> for performance optimization</li>
+  <li><strong>Professional error handling</strong> and logging</li>
+  <li><strong>Single-file deployment</strong> strategy</li>
+</ul>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<h3 id="-innovation-highlights">🌟 Innovation Highlights</h3>
+
+<p>WinUtil represents a <strong>groundbreaking approach</strong> to Windows desktop application development:</p>
+
+<ol>
+  <li><strong>Pure PowerShell Implementation</strong> - No C# or traditional .NET development required</li>
+  <li><strong>Professional UI/UX</strong> - Rivals applications built with traditional development tools</li>
+  <li><strong>Modern Architecture</strong> - Multi-threading, theming, and responsive design</li>
+  <li><strong>Zero Installation</strong> - Runs on any Windows system with PowerShell</li>
+  <li><strong>Single File Distribution</strong> - Entire application in one <code class="language-plaintext highlighter-rouge">.ps1</code> file</li>
+</ol>
+
+<h3 id="-key-takeaways">🎯 Key Takeaways</h3>
+
+<ul>
+  <li><strong>Demonstrates PowerShell’s versatility</strong> beyond simple scripting</li>
+  <li><strong>Proves feasibility</strong> of complex GUI applications in PowerShell</li>
+  <li><strong>Showcases professional development practices</strong> in script-based applications</li>
+  <li><strong>Provides template</strong> for similar utility development</li>
+  <li><strong>Bridges gap</strong> between traditional development and system administration</li>
+</ul>
+
+<h3 id="-development-impact">🚀 Development Impact</h3>
+
+<p>This application serves as an <strong>excellent reference</strong> for:</p>
+<ul>
+  <li>System administrators wanting to create GUI tools</li>
+  <li>PowerShell developers exploring WPF integration</li>
+  <li>Anyone interested in rapid Windows application development</li>
+  <li>Developers seeking single-file deployment solutions</li>
+</ul>
+
+<hr />
+
+<p><em>This analysis demonstrates that with the right tools and expertise, PowerShell can be used to create sophisticated, professional desktop applications that rival those built with traditional development frameworks.</em></p>
+
+<h2 id="-additional-resources">📚 Additional Resources</h2>
+
+<ul>
+  <li><a href="https://github.com/ChrisTitusTech/winutil">WinUtil GitHub Repository</a></li>
+  <li><a href="https://www.youtube.com/@ChrisTitusTech">Chris Titus Tech YouTube Channel</a></li>
+  <li><a href="https://docs.microsoft.com/en-us/dotnet/desktop/wpf/">Microsoft WPF Documentation</a></li>
+  <li><a href="https://docs.microsoft.com/en-us/powershell/">PowerShell Documentation</a></li>
+  <li><a href="https://docs.microsoft.com/en-us/dotnet/desktop/wpf/xaml/">XAML Overview</a></li>
+</ul>
+
+<hr />
+
+<p><strong>Created</strong>: November 6, 2025<br />
+<strong>Analysis Version</strong>: 1.0<br />
+<strong>WinUtil Version Analyzed</strong>: 25.10.06</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#chris-titus" class="page__taxonomy-item p-category" rel="tag">chris-titus</a><span class="sep">, </span>
+    
+      <a href="/tags/#development" class="page__taxonomy-item p-category" rel="tag">development</a><span class="sep">, </span>
+    
+      <a href="/tags/#gui" class="page__taxonomy-item p-category" rel="tag">gui</a><span class="sep">, </span>
+    
+      <a href="/tags/#powershell" class="page__taxonomy-item p-category" rel="tag">powershell</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows" class="page__taxonomy-item p-category" rel="tag">windows</a><span class="sep">, </span>
+    
+      <a href="/tags/#winutil" class="page__taxonomy-item p-category" rel="tag">winutil</a><span class="sep">, </span>
+    
+      <a href="/tags/#wpf" class="page__taxonomy-item p-category" rel="tag">wpf</a><span class="sep">, </span>
+    
+      <a href="/tags/#xaml" class="page__taxonomy-item p-category" rel="tag">xaml</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-11-07T00:51:34+00:00">November 7, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=WinUtil+Technical+Analysis%3A+GUI+Framework+%26+Development+Tools%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F07%2FWinUtil_Technical_Analysis.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F07%2FWinUtil_Technical_Analysis.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2025/11/07/WinUtil_Technical_Analysis.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=WinUtil+Technical+Analysis%3A+GUI+Framework+%26+Development+Tools%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F07%2FWinUtil_Technical_Analysis.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/11/06/Understanding-Gift-Taxes.html" class="pagination--pager" title="Understanding U.S. Gift Taxes">Previous</a>
+    
+    
+      <a href="/2025/11/07/Instant-Pot-Duo-Pressure-Sensor-Replacement.html" class="pagination--pager" title="Instant Pot Duo Pressure Sensor Replacement and Calibration">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

@@ -1,0 +1,1161 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>.NET Static Methods for PowerShell Cheat Sheet | Highland Services</title>
+<meta name="description" content="A quick-reference table of the .NET static methods and properties you can call from PowerShell with [Type]::Member, from math and strings to dates and paths.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content=".NET Static Methods for PowerShell Cheat Sheet">
+<meta property="og:url" content="https://pspowell.github.io/2025/10/31/DotNet-Static-Methods-For-PowerShell.html">
+
+
+  <meta property="og:description" content="A quick-reference table of the .NET static methods and properties you can call from PowerShell with [Type]::Member, from math and strings to dates and paths.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content=".NET Static Methods for PowerShell Cheat Sheet">
+  <meta name="twitter:description" content="A quick-reference table of the .NET static methods and properties you can call from PowerShell with [Type]::Member, from math and strings to dates and paths.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2025/10/31/DotNet-Static-Methods-For-PowerShell.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-10-31T11:32:31+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2025/10/31/DotNet-Static-Methods-For-PowerShell.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content=".NET Static Methods for PowerShell Cheat Sheet">
+    <meta itemprop="description" content="A quick-reference table of the .NET static methods and properties you can call from PowerShell with [Type]::Member, from math and strings to dates and paths.">
+    <meta itemprop="datePublished" content="2025-10-31T11:32:31+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2025/10/31/DotNet-Static-Methods-For-PowerShell.html" itemprop="url">.NET Static Methods for PowerShell Cheat Sheet
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-10-31T11:32:31+00:00">October 31, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          1 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#-powershell--net-static-method-cheat-sheet">🧩 PowerShell → .NET Static Method Cheat Sheet</a><ul><li><a href="#-math--numeric-operations">🧮 [Math] — Numeric Operations</a></li><li><a href="#-datetime--date--time">🕓 [DateTime] — Date &amp; Time</a></li><li><a href="#-iofile--file-handling">📄 [IO.File] — File Handling</a></li><li><a href="#-iodirectory--directories">📁 [IO.Directory] — Directories</a></li><li><a href="#-environment--system-info">🌐 [Environment] — System Info</a></li><li><a href="#-string--string-utilities">🔤 [String] — String Utilities</a></li><li><a href="#-convert--type-conversions">🔢 [Convert] — Type Conversions</a></li><li><a href="#-guid--identifiers">🧩 [Guid] — Identifiers</a></li><li><a href="#️-activator--dynamic-instantiation">⚙️ [Activator] — Dynamic Instantiation</a></li><li><a href="#️-gc--garbage-collector">♻️ [GC] — Garbage Collector</a></li><li><a href="#-references">📚 References</a></li></ul></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="-powershell--net-static-method-cheat-sheet">🧩 PowerShell → .NET Static Method Cheat Sheet</h2>
+
+<blockquote>
+  <p>Common static methods and properties you can call with <code class="language-plaintext highlighter-rouge">[Type]::Member</code>.</p>
+</blockquote>
+
+<hr />
+
+<h3 id="-math--numeric-operations">🧮 <code class="language-plaintext highlighter-rouge">[Math]</code> — Numeric Operations</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Math]::Round(3.14159, 2)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">3.14</code></td>
+      <td>Round to 2 decimals</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Math]::Ceiling(4.1)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">5</code></td>
+      <td>Round <strong>up</strong></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Math]::Floor(4.9)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">4</code></td>
+      <td>Round <strong>down</strong></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Math]::Pow(2, 10)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">1024</code></td>
+      <td>Power</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Math]::Sqrt(49)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">7</code></td>
+      <td>Square root</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Math]::Abs(-8)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">8</code></td>
+      <td>Absolute value</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Math]::PI</code></td>
+      <td><code class="language-plaintext highlighter-rouge">3.14159265358979</code></td>
+      <td>Constant</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Math]::E</code></td>
+      <td><code class="language-plaintext highlighter-rouge">2.71828182845905</code></td>
+      <td>Euler’s number</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-datetime--date--time">🕓 <code class="language-plaintext highlighter-rouge">[DateTime]</code> — Date &amp; Time</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[DateTime]::Now</code></td>
+      <td>Local time</td>
+      <td>Current system time</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[DateTime]::UtcNow</code></td>
+      <td>UTC time</td>
+      <td>Coordinated Universal Time</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[DateTime]::Today</code></td>
+      <td>Midnight</td>
+      <td>Date without time</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[DateTime]::Parse("2025-10-31")</code></td>
+      <td><code class="language-plaintext highlighter-rouge">DateTime</code></td>
+      <td>Parse from text</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[DateTime]::IsLeapYear(2024)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">True</code></td>
+      <td>Leap-year check</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[DateTime]::DaysInMonth(2025,2)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">28</code></td>
+      <td>Days in month</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-iofile--file-handling">📄 <code class="language-plaintext highlighter-rouge">[IO.File]</code> — File Handling</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.File]::ReadAllText("C:\Temp\log.txt")</code></td>
+      <td>File content</td>
+      <td>Read text</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.File]::WriteAllText("C:\Temp\out.txt","Hello")</code></td>
+      <td>—</td>
+      <td>Write text</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.File]::AppendAllText("C:\Temp\out.txt","More")</code></td>
+      <td>—</td>
+      <td>Append text</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.File]::Exists("C:\Temp\out.txt")</code></td>
+      <td><code class="language-plaintext highlighter-rouge">True/False</code></td>
+      <td>Check file</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.File]::Delete("C:\Temp\out.txt")</code></td>
+      <td>—</td>
+      <td>Delete file</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-iodirectory--directories">📁 <code class="language-plaintext highlighter-rouge">[IO.Directory]</code> — Directories</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.Directory]::CreateDirectory("C:\Temp\Test")</code></td>
+      <td>DirectoryInfo</td>
+      <td>Create folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.Directory]::Exists("C:\Temp\Test")</code></td>
+      <td>Boolean</td>
+      <td>Check folder</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.Directory]::GetFiles("C:\Temp")</code></td>
+      <td>Array of paths</td>
+      <td>List files</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[IO.Directory]::Delete("C:\Temp\Test",$true)</code></td>
+      <td>—</td>
+      <td>Delete recursively</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-environment--system-info">🌐 <code class="language-plaintext highlighter-rouge">[Environment]</code> — System Info</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Environment]::MachineName</code></td>
+      <td>Host name</td>
+      <td>Computer name</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Environment]::UserName</code></td>
+      <td>Account</td>
+      <td>Current user</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Environment]::OSVersion</code></td>
+      <td>OS info</td>
+      <td>Windows version</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Environment]::NewLine</code></td>
+      <td><code class="language-plaintext highlighter-rouge">\n</code></td>
+      <td>System newline</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Environment]::GetFolderPath("Desktop")</code></td>
+      <td><code class="language-plaintext highlighter-rouge">C:\Users\&lt;User&gt;\Desktop</code></td>
+      <td>Special folder</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-string--string-utilities">🔤 <code class="language-plaintext highlighter-rouge">[String]</code> — String Utilities</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[String]::IsNullOrWhiteSpace("  ")</code></td>
+      <td><code class="language-plaintext highlighter-rouge">True</code></td>
+      <td>Check blank text</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[String]::Join(",",1,2,3)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">"1,2,3"</code></td>
+      <td>Join values</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[String]::Concat("A","B","C")</code></td>
+      <td><code class="language-plaintext highlighter-rouge">"ABC"</code></td>
+      <td>Concatenate</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[String]::Compare("A","a",$true)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">0</code></td>
+      <td>Case-insensitive compare</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[String]::Empty</code></td>
+      <td><code class="language-plaintext highlighter-rouge">""</code></td>
+      <td>Empty string constant</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-convert--type-conversions">🔢 <code class="language-plaintext highlighter-rouge">[Convert]</code> — Type Conversions</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Convert]::ToInt32("42")</code></td>
+      <td><code class="language-plaintext highlighter-rouge">42</code></td>
+      <td>String → Int</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Convert]::ToString(255,16)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">"ff"</code></td>
+      <td>Number → Hex</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("Hi"))</code></td>
+      <td><code class="language-plaintext highlighter-rouge">"SGk="</code></td>
+      <td>Encode</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Convert]::FromBase64String("SGk=")</code></td>
+      <td>Byte[]</td>
+      <td>Decode</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-guid--identifiers">🧩 <code class="language-plaintext highlighter-rouge">[Guid]</code> — Identifiers</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Guid]::NewGuid()</code></td>
+      <td><code class="language-plaintext highlighter-rouge">xxxxxxxx-xxxx-...</code></td>
+      <td>Create new GUID</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Guid]::Empty</code></td>
+      <td><code class="language-plaintext highlighter-rouge">{00000000-0000-0000-0000-000000000000}</code></td>
+      <td>All-zero GUID</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="️-activator--dynamic-instantiation">⚙️ <code class="language-plaintext highlighter-rouge">[Activator]</code> — Dynamic Instantiation</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Result</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Activator]::CreateInstance([Type])</code></td>
+      <td>Object</td>
+      <td>Same as <code class="language-plaintext highlighter-rouge">New-Object</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[Activator]::CreateInstance([datetime],2025,1,1)</code></td>
+      <td>DateTime</td>
+      <td>Call constructor</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="️-gc--garbage-collector">♻️ <code class="language-plaintext highlighter-rouge">[GC]</code> — Garbage Collector</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Example</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[GC]::Collect()</code></td>
+      <td>Force garbage collection (rarely needed)</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-references">📚 References</h3>
+
+<ul>
+  <li><a href="https://learn.microsoft.com/en-us/dotnet/api/?view=netframework-4.8">.NET Base Class Library Reference</a></li>
+  <li><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_Types">PowerShell about_Types</a></li>
+  <li><a href="https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members">C# Static Classes and Members</a></li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#net" class="page__taxonomy-item p-category" rel="tag">.NET</a><span class="sep">, </span>
+    
+      <a href="/tags/#cheatsheet" class="page__taxonomy-item p-category" rel="tag">CheatSheet</a><span class="sep">, </span>
+    
+      <a href="/tags/#powershell" class="page__taxonomy-item p-category" rel="tag">PowerShell</a><span class="sep">, </span>
+    
+      <a href="/tags/#reference" class="page__taxonomy-item p-category" rel="tag">Reference</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-10-31T11:32:31+00:00">October 31, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=.NET+Static+Methods+for+PowerShell+Cheat+Sheet%20https%3A%2F%2Fpspowell.github.io%2F2025%2F10%2F31%2FDotNet-Static-Methods-For-PowerShell.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2025%2F10%2F31%2FDotNet-Static-Methods-For-PowerShell.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2025/10/31/DotNet-Static-Methods-For-PowerShell.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=.NET+Static+Methods+for+PowerShell+Cheat+Sheet%20https%3A%2F%2Fpspowell.github.io%2F2025%2F10%2F31%2FDotNet-Static-Methods-For-PowerShell.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/10/30/Rename-UserProfile.html" class="pagination--pager" title="Rename Your Windows User Profile Directory">Previous</a>
+    
+    
+      <a href="/2025/10/31/covered-calls-and-market-crashes.html" class="pagination--pager" title="What Happens to a Covered Call if the Market Crashes">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

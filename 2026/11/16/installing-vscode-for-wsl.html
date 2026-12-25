@@ -1,0 +1,1128 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Installing VS Code for WSL | Highland Services</title>
+<meta name="description" content="One script installs VS Code on Windows, connects it to Ubuntu on WSL, adds the right extensions on both sides, applies sensible settings, and sets up a Jekyll site with tasks and a new-post snippet.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Installing VS Code for WSL">
+<meta property="og:url" content="https://pspowell.github.io/2026/11/16/installing-vscode-for-wsl.html">
+
+
+  <meta property="og:description" content="One script installs VS Code on Windows, connects it to Ubuntu on WSL, adds the right extensions on both sides, applies sensible settings, and sets up a Jekyll site with tasks and a new-post snippet.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Installing VS Code for WSL">
+  <meta name="twitter:description" content="One script installs VS Code on Windows, connects it to Ubuntu on WSL, adds the right extensions on both sides, applies sensible settings, and sets up a Jekyll site with tasks and a new-post snippet.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/11/16/installing-vscode-for-wsl.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-11-16T14:45:00+00:00">
+
+
+
+  <meta property="article:modified_time" content="2026-12-22T00:00:00+00:00">
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/11/16/installing-vscode-for-wsl.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Installing VS Code for WSL">
+    <meta itemprop="description" content="One script installs VS Code on Windows, connects it to Ubuntu on WSL, adds the right extensions on both sides, applies sensible settings, and sets up a Jekyll site with tasks and a new-post snippet.">
+    <meta itemprop="datePublished" content="2026-11-16T14:45:00+00:00">
+    <meta itemprop="dateModified" content="2026-12-22T00:00:00+00:00">
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/11/16/installing-vscode-for-wsl.html" itemprop="url">Installing VS Code for WSL
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-11-16T14:45:00+00:00">November 16, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          5 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#what-you-end-up-with">What You End Up With</a></li><li><a href="#quick-start">Quick Start</a><ul><li><a href="#options">Options</a></li></ul></li><li><a href="#what-the-scripts-do-step-by-step">What the Scripts Do, Step by Step</a><ul><li><a href="#1-install-vs-code-on-windows">1. Install VS Code on Windows</a></li><li><a href="#2-windows-side-extensions">2. Windows-side extensions</a></li><li><a href="#3-user-settings">3. User settings</a></li><li><a href="#4-wsl-side-extensions">4. WSL-side extensions</a></li><li><a href="#5-jekyll-site-workspace-files">5. Jekyll site workspace files</a></li></ul></li><li><a href="#everyday-use">Everyday Use</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>VS Code runs on Windows, but with the <strong>WSL</strong> extension it edits files and runs terminals <em>inside</em> Ubuntu, so your Linux tools, permissions and line endings all behave. This guide sets that up, with two downloadable scripts that do the whole thing for you.</p>
+
+<p>It assumes WSL and Ubuntu are already installed. If they aren’t, start with <a href="/2026/11/14/power-user-wsl-setup-from-scratch.html">Power-user WSL setup from scratch</a> or <a href="/2026/11/14/installing-jekyll-on-wsl.html">Installing Jekyll on WSL</a>.</p>
+
+<h2 id="what-you-end-up-with">What You End Up With</h2>
+
+<ul>
+  <li><strong>VS Code</strong> installed on Windows, on your PATH, with “Open with Code” in Explorer’s right-click menu</li>
+  <li><strong>Windows-side extensions:</strong> WSL, PowerShell, Python, Ruff, Code Spell Checker, EditorConfig</li>
+  <li><strong>WSL-side extensions:</strong> YAML, markdownlint, GitHub Actions, Liquid, Git Graph</li>
+  <li><strong>A starter <code class="language-plaintext highlighter-rouge">settings.json</code></strong> tuned for Markdown and Jekyll, PowerShell 5.1-safe scripts, and Python with uv</li>
+  <li><strong>For your Jekyll site:</strong> a <code class="language-plaintext highlighter-rouge">.vscode</code> folder with build tasks, hidden build folders, and a <code class="language-plaintext highlighter-rouge">post</code> snippet that writes the front matter for you</li>
+</ul>
+
+<h2 id="quick-start">Quick Start</h2>
+
+<p><strong>Downloads:</strong></p>
+<ul>
+  <li><a href="/assets/scripts/Install-VSCodeWSL.ps1">Install-VSCodeWSL.ps1</a>: the Windows side; it also runs the Linux script for you</li>
+  <li><a href="/assets/scripts/setup-vscode-wsl.sh">setup-vscode-wsl.sh</a>: the WSL side, if you only want that part</li>
+</ul>
+
+<p>Open a regular (not admin) PowerShell and run:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">irm</span><span class="w"> </span><span class="nx">https://pspowell.github.io/assets/scripts/Install-VSCodeWSL.ps1</span><span class="w"> </span><span class="nt">-OutFile</span><span class="w"> </span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">TEMP</span><span class="nx">\Install-VSCodeWSL.ps1</span><span class="w">
+</span><span class="n">powershell</span><span class="w"> </span><span class="nt">-ExecutionPolicy</span><span class="w"> </span><span class="nx">Bypass</span><span class="w"> </span><span class="nt">-File</span><span class="w"> </span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">TEMP</span><span class="nx">\Install-VSCodeWSL.ps1</span><span class="w">
+</span></code></pre></div></div>
+
+<p>That’s it. It takes 2–5 minutes, mostly downloads. When it finishes, open Ubuntu and run this, with your site’s folder name in place of <code class="language-plaintext highlighter-rouge">mysite</code>:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cd</span> ~/dev/mysite <span class="o">&amp;&amp;</span> code <span class="nb">.</span>
+</code></pre></div></div>
+
+<p>The bottom-left corner of VS Code should read <strong>WSL: Ubuntu</strong>.</p>
+
+<h3 id="options">Options</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-Distro Ubuntu-24.04</code></td>
+      <td>Use a different WSL distro name (<code class="language-plaintext highlighter-rouge">wsl -l</code> shows yours)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-SiteDir '~/dev/mysite'</code></td>
+      <td>Your Jekyll site’s folder inside Linux. Leave it off to use your main site (the first one <a href="/2026/11/14/installing-jekyll-on-wsl.html">the Jekyll script</a> set up)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-KeepSettings</code></td>
+      <td>Don’t touch an existing <code class="language-plaintext highlighter-rouge">settings.json</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-ForceSiteFiles</code></td>
+      <td>Overwrite existing <code class="language-plaintext highlighter-rouge">.vscode</code> files in the site</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-SkipWsl</code></td>
+      <td>Windows side only</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>For example:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">powershell</span><span class="w"> </span><span class="nt">-ExecutionPolicy</span><span class="w"> </span><span class="nx">Bypass</span><span class="w"> </span><span class="nt">-File</span><span class="w"> </span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">TEMP</span><span class="nx">\Install-VSCodeWSL.ps1</span><span class="w"> </span><span class="nt">-KeepSettings</span><span class="w"> </span><span class="nt">-SiteDir</span><span class="w"> </span><span class="s1">'~/dev/mysite'</span><span class="w">
+</span></code></pre></div></div>
+
+<p>The Linux script has matching options if you run it on its own from Ubuntu:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl <span class="nt">-fsSL</span> https://pspowell.github.io/assets/scripts/setup-vscode-wsl.sh <span class="nt">-o</span> ~/setup-vscode-wsl.sh
+bash ~/setup-vscode-wsl.sh                       <span class="c"># extensions + .vscode in your main site</span>
+bash ~/setup-vscode-wsl.sh <span class="nt">--site</span> ~/dev/mysite   <span class="c"># a different site</span>
+bash ~/setup-vscode-wsl.sh <span class="nt">--no-site</span>             <span class="c"># extensions only</span>
+bash ~/setup-vscode-wsl.sh <span class="nt">--force</span>               <span class="c"># replace existing .vscode files</span>
+</code></pre></div></div>
+
+<p>Both scripts are safe to re-run. They skip what’s already done and back up your old settings before replacing them.</p>
+
+<h2 id="what-the-scripts-do-step-by-step">What the Scripts Do, Step by Step</h2>
+
+<p>If you’d rather do it by hand, or want to know what you’re running, here is the same process.</p>
+
+<h3 id="1-install-vs-code-on-windows">1. Install VS Code on Windows</h3>
+
+<p>The script uses <code class="language-plaintext highlighter-rouge">winget</code> for a per-user install, so no admin rights are needed:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">winget</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">--id</span><span class="w"> </span><span class="nx">Microsoft.VisualStudioCode</span><span class="w"> </span><span class="nt">-e</span><span class="w"> </span><span class="nt">--scope</span><span class="w"> </span><span class="nx">user</span><span class="w"> </span><span class="nt">--override</span><span class="w"> </span><span class="s2">"/VERYSILENT /NORESTART /MERGETASKS=!runcode,addcontextmenufiles,addcontextmenufolders,associatewithfiles,addtopath"</span><span class="w">
+</span></code></pre></div></div>
+
+<p>The <code class="language-plaintext highlighter-rouge">MERGETASKS</code> list adds VS Code to your PATH and Explorer’s right-click menu, and skips launching it at the end.</p>
+
+<p>By hand: download from <a href="https://code.visualstudio.com">code.visualstudio.com</a> and tick <strong>Add to PATH</strong> and the <strong>Open with Code</strong> boxes during setup.</p>
+
+<h3 id="2-windows-side-extensions">2. Windows-side extensions</h3>
+
+<p>These run in the Windows half of VS Code:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">code</span><span class="w"> </span><span class="nt">--install-extension</span><span class="w"> </span><span class="nx">ms-vscode-remote.remote-wsl</span><span class="w">
+</span><span class="n">code</span><span class="w"> </span><span class="nt">--install-extension</span><span class="w"> </span><span class="nx">ms-vscode.powershell</span><span class="w">
+</span><span class="n">code</span><span class="w"> </span><span class="nt">--install-extension</span><span class="w"> </span><span class="nx">ms-python.python</span><span class="w">
+</span><span class="n">code</span><span class="w"> </span><span class="nt">--install-extension</span><span class="w"> </span><span class="nx">charliermarsh.ruff</span><span class="w">
+</span><span class="n">code</span><span class="w"> </span><span class="nt">--install-extension</span><span class="w"> </span><span class="nx">streetsidesoftware.code-spell-checker</span><span class="w">
+</span><span class="n">code</span><span class="w"> </span><span class="nt">--install-extension</span><span class="w"> </span><span class="nx">editorconfig.editorconfig</span><span class="w">
+</span><span class="n">code</span><span class="w"> </span><span class="nt">--update-extensions</span><span class="w">
+</span></code></pre></div></div>
+
+<p>The <code class="language-plaintext highlighter-rouge">DeprecationWarning: url.parse()</code> lines <code class="language-plaintext highlighter-rouge">code</code> prints come from VS Code’s own installer and are harmless. The scripts filter them out.</p>
+
+<p class="notice--info"><strong><code class="language-plaintext highlighter-rouge">--force</code> doesn’t update an installed extension.</strong> To update, use <code class="language-plaintext highlighter-rouge">code --update-extensions</code>, or click <strong>Update</strong> in the Extensions panel.</p>
+
+<h3 id="3-user-settings">3. User settings</h3>
+
+<p>The script writes <code class="language-plaintext highlighter-rouge">%APPDATA%\Code\User\settings.json</code>, saving any existing file as <code class="language-plaintext highlighter-rouge">settings.json.bak-&lt;date&gt;</code>. The highlights:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Why</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">"files.eol": "\n"</code></td>
+      <td>Linux line endings everywhere by default</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[markdown]</code> word wrap, keep trailing spaces</td>
+      <td>Two trailing spaces are a Markdown line break</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">markdownlint.config</code> MD013/MD025/MD033/MD041 off</td>
+      <td>Allows long lines, inline HTML, and posts that start with front matter</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[yaml]</code> 2-space indent</td>
+      <td>Matches <code class="language-plaintext highlighter-rouge">_config.yml</code> and front matter</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[powershell]</code> <code class="language-plaintext highlighter-rouge">utf8bom</code>, CRLF, highlight non-ASCII</td>
+      <td>Windows PowerShell 5.1 misreads UTF-8 without a BOM, and an em-dash pasted into a script can break it</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">[python]</code> Ruff format on save</td>
+      <td>Fast, consistent formatting</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">git.autofetch</code>, <code class="language-plaintext highlighter-rouge">git.pruneOnFetch</code></td>
+      <td>The Source Control panel stays current</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>To change anything later: <strong>Ctrl+Shift+P → Preferences: Open User Settings (JSON)</strong>.</p>
+
+<h3 id="4-wsl-side-extensions">4. WSL-side extensions</h3>
+
+<p>When VS Code is connected to WSL, extensions that read your files run inside Linux, so these are installed from Ubuntu:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>code <span class="nt">--install-extension</span> redhat.vscode-yaml
+code <span class="nt">--install-extension</span> DavidAnson.vscode-markdownlint
+code <span class="nt">--install-extension</span> github.vscode-github-actions
+code <span class="nt">--install-extension</span> sissel.shopify-liquid
+code <span class="nt">--install-extension</span> mhutchie.git-graph
+</code></pre></div></div>
+
+<p>The first <code class="language-plaintext highlighter-rouge">code</code> command in Ubuntu downloads VS Code’s server into <code class="language-plaintext highlighter-rouge">~/.vscode-server</code>, which takes about a minute. After that, <code class="language-plaintext highlighter-rouge">code</code> opens instantly.</p>
+
+<h3 id="5-jekyll-site-workspace-files">5. Jekyll site workspace files</h3>
+
+<p>If your site is cloned (it looks for <code class="language-plaintext highlighter-rouge">_config.yml</code>), the Linux script adds three files to its <code class="language-plaintext highlighter-rouge">.vscode</code> folder. Jekyll ignores folders that start with a dot, so nothing here is published.</p>
+
+<p><strong><code class="language-plaintext highlighter-rouge">settings.json</code></strong> hides <code class="language-plaintext highlighter-rouge">_site</code>, <code class="language-plaintext highlighter-rouge">.jekyll-cache</code>, <code class="language-plaintext highlighter-rouge">vendor</code> and <code class="language-plaintext highlighter-rouge">.bundle</code> from the file list and search, and treats <code class="language-plaintext highlighter-rouge">.html</code> files as Liquid templates.</p>
+
+<p><strong><code class="language-plaintext highlighter-rouge">tasks.json</code></strong> lets you build without typing commands:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Task</th>
+      <th>Runs</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Jekyll: serve</strong> (default, <strong>Ctrl+Shift+B</strong>)</td>
+      <td><code class="language-plaintext highlighter-rouge">bundle exec jekyll serve --livereload</code></td>
+    </tr>
+    <tr>
+      <td>Jekyll: build</td>
+      <td><code class="language-plaintext highlighter-rouge">bundle exec jekyll build</code></td>
+    </tr>
+    <tr>
+      <td>Jekyll: build for highserv.com</td>
+      <td><code class="language-plaintext highlighter-rouge">JEKYLL_ENV=production bundle exec jekyll build --config _config.yml,_config.highserv.yml</code></td>
+    </tr>
+    <tr>
+      <td>Open site in browser</td>
+      <td>opens <code class="language-plaintext highlighter-rouge">http://localhost:4000</code> in Windows</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Run any of them from <strong>Terminal → Run Task…</strong>.</p>
+
+<p><strong><code class="language-plaintext highlighter-rouge">jekyll.code-snippets</code></strong> adds three snippets for Markdown files:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>You get</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">post</code></td>
+      <td>Full front matter with today’s date and time zone, and a drop-down of the nine site categories</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">postlink</code></td>
+      <td>A link to another post using <code class="language-plaintext highlighter-rouge">post_url</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">notice</code></td>
+      <td>A Minimal Mistakes notice box (info, warning, success…)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Here is what <code class="language-plaintext highlighter-rouge">post</code> expands to (Tab moves between the fields):</p>
+
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
+<span class="na">title</span><span class="pi">:</span> <span class="s2">"</span><span class="s">Post</span><span class="nv"> </span><span class="s">Title"</span>
+<span class="na">date</span><span class="pi">:</span> <span class="s">2026-11-16 09:45:00 -05:00</span>
+<span class="na">categories</span><span class="pi">:</span> <span class="pi">[</span><span class="s2">"</span><span class="s">Coding</span><span class="nv"> </span><span class="s">&amp;</span><span class="nv"> </span><span class="s">Automation"</span><span class="pi">]</span>
+<span class="na">tags</span><span class="pi">:</span> <span class="pi">[</span><span class="nv">tag-one</span><span class="pi">,</span> <span class="nv">tag-two</span><span class="pi">]</span>
+<span class="na">excerpt</span><span class="pi">:</span> <span class="s2">"</span><span class="s">One</span><span class="nv"> </span><span class="s">or</span><span class="nv"> </span><span class="s">two</span><span class="nv"> </span><span class="s">sentences</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">post</span><span class="nv"> </span><span class="s">lists</span><span class="nv"> </span><span class="s">and</span><span class="nv"> </span><span class="s">search</span><span class="nv"> </span><span class="s">results."</span>
+<span class="nn">---</span>
+
+<span class="s">Intro paragraph.</span>
+
+<span class="c1">## First Section</span>
+</code></pre></div></div>
+
+<p>To share these files with every copy of the repo, commit them:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cd</span> ~/dev/mysite
+git add .vscode <span class="o">&amp;&amp;</span> git commit <span class="nt">-m</span> <span class="s2">"Add VS Code workspace files"</span> <span class="o">&amp;&amp;</span> git push
+</code></pre></div></div>
+
+<h2 id="everyday-use">Everyday Use</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>To…</th>
+      <th>Do</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Open the site</td>
+      <td><code class="language-plaintext highlighter-rouge">cd ~/dev/mysite &amp;&amp; code .</code></td>
+    </tr>
+    <tr>
+      <td>Edit a dotfile</td>
+      <td><code class="language-plaintext highlighter-rouge">code ~/.bashrc</code>, <code class="language-plaintext highlighter-rouge">code ~/.ssh/config</code></td>
+    </tr>
+    <tr>
+      <td>Open a file by name</td>
+      <td><strong>Ctrl+P</strong>, type part of the name</td>
+    </tr>
+    <tr>
+      <td>Open a terminal (in Ubuntu, in the project)</td>
+      <td><strong>Ctrl+`</strong></td>
+    </tr>
+    <tr>
+      <td>Serve the site</td>
+      <td><strong>Ctrl+Shift+B</strong></td>
+    </tr>
+    <tr>
+      <td>Preview Markdown</td>
+      <td><strong>Ctrl+Shift+V</strong> (Liquid tags show as plain text, so use the served site for the real view)</td>
+    </tr>
+    <tr>
+      <td>Commit and push</td>
+      <td><strong>Ctrl+Shift+G</strong>, type a message, then <strong>Commit</strong> and <strong>Sync</strong></td>
+    </tr>
+    <tr>
+      <td>Start a new post</td>
+      <td>Create <code class="language-plaintext highlighter-rouge">_posts/YYYY-MM-DD-title.md</code>, type <code class="language-plaintext highlighter-rouge">post</code>, press <strong>Tab</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>After editing <code class="language-plaintext highlighter-rouge">~/.bashrc</code>, run <code class="language-plaintext highlighter-rouge">source ~/.bashrc</code> in the terminal to load the changes.</p>
+
+<h2 id="troubleshooting">Troubleshooting</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Symptom</th>
+      <th>Fix</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">code: command not found</code> in Ubuntu</td>
+      <td>Close and reopen the Ubuntu window after installing VS Code. WSL picks up the Windows PATH at startup.</td>
+    </tr>
+    <tr>
+      <td>Bottom-left says nothing about WSL</td>
+      <td>You opened the folder from Windows. Close it and run <code class="language-plaintext highlighter-rouge">code .</code> from Ubuntu instead.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">winget not found</code></td>
+      <td>Install <strong>App Installer</strong> from the Microsoft Store, or install VS Code by hand and re-run the script.</td>
+    </tr>
+    <tr>
+      <td>WSL distro not found</td>
+      <td>Run <code class="language-plaintext highlighter-rouge">wsl -l</code> and pass the exact name, e.g. <code class="language-plaintext highlighter-rouge">-Distro Ubuntu-24.04</code>.</td>
+    </tr>
+    <tr>
+      <td>Extensions panel shows “Install in WSL: Ubuntu” buttons</td>
+      <td>That extension is only on the Windows side. Click the button to add it to WSL.</td>
+    </tr>
+    <tr>
+      <td>Ctrl+Shift+B asks which task to run</td>
+      <td>Pick <strong>Jekyll: serve</strong>; the <code class="language-plaintext highlighter-rouge">.vscode/tasks.json</code> file may be missing. Re-run <code class="language-plaintext highlighter-rouge">setup-vscode-wsl.sh</code>.</td>
+    </tr>
+    <tr>
+      <td>A PowerShell script shows strange characters</td>
+      <td>Check that the status bar says <strong>UTF-8 with BOM</strong>. If not, click it and choose <strong>Save with Encoding → UTF-8 with BOM</strong>.</td>
+    </tr>
+  </tbody>
+</table>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#automation" class="page__taxonomy-item p-category" rel="tag">automation</a><span class="sep">, </span>
+    
+      <a href="/tags/#jekyll" class="page__taxonomy-item p-category" rel="tag">jekyll</a><span class="sep">, </span>
+    
+      <a href="/tags/#powershell" class="page__taxonomy-item p-category" rel="tag">powershell</a><span class="sep">, </span>
+    
+      <a href="/tags/#vscode" class="page__taxonomy-item p-category" rel="tag">vscode</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows11" class="page__taxonomy-item p-category" rel="tag">windows11</a><span class="sep">, </span>
+    
+      <a href="/tags/#wsl" class="page__taxonomy-item p-category" rel="tag">wsl</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-updated" datetime="2026-12-22">December 22, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Installing+VS+Code+for+WSL%20https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F16%2Finstalling-vscode-for-wsl.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F16%2Finstalling-vscode-for-wsl.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/11/16/installing-vscode-for-wsl.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Installing+VS+Code+for+WSL%20https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F16%2Finstalling-vscode-for-wsl.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/11/15/how-i-migrated-to-minimal-mistakes.html" class="pagination--pager" title="How I migrated to Minimal-Mistakes">Previous</a>
+    
+    
+      <a href="/2026/11/22/hickman-black-walnut-for-urbana.html" class="pagination--pager" title="The Hickman Black Walnut, and How to Get It to Urbana">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

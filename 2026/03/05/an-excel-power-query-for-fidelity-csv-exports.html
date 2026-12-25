@@ -1,0 +1,1047 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>An Excel power query for Fidelity csv exports | Highland Services</title>
+<meta name="description" content="This workbook provides an automated workflow for transforming Fidelity transaction history CSV exports into structured data suitable for GnuCash import or further processing.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="An Excel power query for Fidelity csv exports">
+<meta property="og:url" content="https://pspowell.github.io/2026/03/05/an-excel-power-query-for-fidelity-csv-exports.html">
+
+
+  <meta property="og:description" content="This workbook provides an automated workflow for transforming Fidelity transaction history CSV exports into structured data suitable for GnuCash import or further processing.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="An Excel power query for Fidelity csv exports">
+  <meta name="twitter:description" content="This workbook provides an automated workflow for transforming Fidelity transaction history CSV exports into structured data suitable for GnuCash import or further processing.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/03/05/an-excel-power-query-for-fidelity-csv-exports.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-03-05T15:26:42+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/03/05/an-excel-power-query-for-fidelity-csv-exports.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="An Excel power query for Fidelity csv exports">
+    <meta itemprop="description" content="This workbook provides an automated workflow for transforming Fidelity transaction history CSV exports into structured data suitable for GnuCash import or further processing.">
+    <meta itemprop="datePublished" content="2026-03-05T15:26:42+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/03/05/an-excel-power-query-for-fidelity-csv-exports.html" itemprop="url">An Excel power query for Fidelity csv exports
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-03-05T15:26:42+00:00">March 5, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          2 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#overview">Overview</a></li><li><a href="#what-the-workbook-does">What the Workbook Does</a></li><li><a href="#workbook-structure">Workbook Structure</a><ul><li><a href="#file-path-table">File Path Table</a></li><li><a href="#classification-rules-table">Classification Rules Table</a></li></ul></li><li><a href="#transaction-classification">Transaction Classification</a></li><li><a href="#how-to-use-the-workbook">How to Use the Workbook</a><ul><li><a href="#step-1--export-fidelity-history">Step 1 — Export Fidelity History</a></li><li><a href="#step-2--update-file-path">Step 2 — Update File Path</a></li><li><a href="#step-3--refresh-the-query">Step 3 — Refresh the Query</a></li><li><a href="#step-4--review-results">Step 4 — Review Results</a></li></ul></li><li><a href="#editing-classification-rules">Editing Classification Rules</a></li><li><a href="#accounting-model">Accounting Model</a></li><li><a href="#extending-the-system">Extending the System</a></li><li><a href="#why-this-approach-works">Why This Approach Works</a></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="overview">Overview</h2>
+
+<p>This workbook provides an automated workflow for transforming <strong>Fidelity
+transaction history CSV exports</strong> into structured data suitable for
+<strong>GnuCash import or further processing</strong>.</p>
+
+<p>The workbook uses:</p>
+
+<ul>
+  <li><strong>Excel Power Query</strong></li>
+  <li>A <strong>table-driven rules engine</strong></li>
+  <li>A configurable <strong>Transfer Account mapping</strong></li>
+  <li>A CSV export pipeline that can feed accounting systems.</li>
+</ul>
+
+<p>The workbook is available here:</p>
+
+<p><a href="/assets/Fidelity%20Activity%20Export.xlsx">Download the workbook</a></p>
+
+<hr />
+
+<h2 id="what-the-workbook-does">What the Workbook Does</h2>
+
+<p>The workbook:</p>
+
+<ol>
+  <li>Loads a Fidelity <strong>transaction history CSV</strong></li>
+  <li>Normalizes the <strong>Action</strong> field</li>
+  <li>Applies classification rules from a rules table</li>
+  <li>Assigns:</li>
+</ol>
+
+<ul>
+  <li>Group</li>
+  <li>GroupDetail</li>
+  <li>Transfer Account</li>
+</ul>
+
+<ol>
+  <li>Produces structured output suitable for:</li>
+</ol>
+
+<ul>
+  <li>GnuCash CSV import</li>
+  <li>auditing brokerage activity</li>
+  <li>automation scripts</li>
+</ul>
+
+<hr />
+
+<h2 id="workbook-structure">Workbook Structure</h2>
+
+<p>The workbook contains several important components.</p>
+
+<h3 id="file-path-table">File Path Table</h3>
+
+<p>Table name:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>pq_file_path
+</code></pre></div></div>
+
+<p>Columns:</p>
+
+<p>Column
+  ——–
+  Path</p>
+
+<p>Example value:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>C:\Users\Preston\Downloads\2021 Accounts_History.csv
+</code></pre></div></div>
+
+<p>Power Query reads this path to load the Fidelity CSV.</p>
+
+<p>To process a different file, simply change the value in this cell.</p>
+
+<hr />
+
+<h3 id="classification-rules-table">Classification Rules Table</h3>
+
+<p>Table name:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>pq_rules
+</code></pre></div></div>
+
+<p>Columns:</p>
+
+<p>Column            Purpose
+  —————– ——————————————–
+  Priority          rule evaluation order
+  MatchType         EQUALS or CONTAINS
+  Pattern           text to match against the Action field
+  Group             high-level classification
+  GroupDetail       detailed classification
+  TransferAccount   suggested opposite account for bookkeeping</p>
+
+<p>Rules are evaluated <strong>top-to-bottom by Priority</strong>.</p>
+
+<p>The first matching rule is applied.</p>
+
+<p>This allows rules to be modified without changing Power Query code.</p>
+
+<hr />
+
+<h2 id="transaction-classification">Transaction Classification</h2>
+
+<p>Each transaction is assigned:</p>
+
+<p>Column             Meaning
+  —————— —————————–
+  Group              main transaction category
+  GroupDetail        finer classification
+  Transfer Account   suggested balancing account</p>
+
+<p>Examples:</p>
+
+<hr />
+<p>Action                  Group                   Transfer Account
+  ———————– ———————– ———————————-
+  Dividend Received       INCOME_DIVIDEND         Income:Investment Income:Dividends</p>
+
+<p>Reinvest Dividend       REINVEST_DIVIDEND       Income:Investment Income:Dividends</p>
+
+<p>You Bought              BUY                     Assets:Investments:Fidelity:Cash</p>
+
+<p>You Sold                SELL                    Assets:Investments:Fidelity:Cash</p>
+
+<p>Transfer Of Assets ACAT ACAT_IN                 Assets:Investments:Other Brokerage
+  Receive</p>
+
+<p>Fee                     FEE                     Expenses:Investment Expenses:Fees
+  ———————————————————————————-</p>
+
+<hr />
+
+<h2 id="how-to-use-the-workbook">How to Use the Workbook</h2>
+
+<h3 id="step-1--export-fidelity-history">Step 1 — Export Fidelity History</h3>
+
+<p>Export the <strong>Account History CSV</strong> from Fidelity.</p>
+
+<p>Typical file name:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>2021 Accounts_History.csv
+</code></pre></div></div>
+
+<hr />
+
+<h3 id="step-2--update-file-path">Step 2 — Update File Path</h3>
+
+<p>Open the workbook.</p>
+
+<p>In the <code class="language-plaintext highlighter-rouge">pq_file_path</code> table, paste the full path to the CSV file.</p>
+
+<hr />
+
+<h3 id="step-3--refresh-the-query">Step 3 — Refresh the Query</h3>
+
+<p>Use:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Data → Refresh All
+</code></pre></div></div>
+
+<p>Power Query will:</p>
+
+<ul>
+  <li>load the CSV</li>
+  <li>classify transactions</li>
+  <li>output structured rows</li>
+</ul>
+
+<hr />
+
+<h3 id="step-4--review-results">Step 4 — Review Results</h3>
+
+<p>Check the output table for:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">Group</code></li>
+  <li><code class="language-plaintext highlighter-rouge">GroupDetail</code></li>
+  <li><code class="language-plaintext highlighter-rouge">Transfer Account</code></li>
+</ul>
+
+<p>If a row shows:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>UNKNOWN
+</code></pre></div></div>
+
+<p>add a rule to the <code class="language-plaintext highlighter-rouge">pq_rules</code> table.</p>
+
+<hr />
+
+<h2 id="editing-classification-rules">Editing Classification Rules</h2>
+
+<p>The rules table allows easy customization.</p>
+
+<p>To add a rule:</p>
+
+<ol>
+  <li>Insert a new row</li>
+  <li>Set a <strong>Priority</strong></li>
+  <li>Choose <strong>CONTAINS</strong> or <strong>EQUALS</strong></li>
+  <li>Enter the <strong>Pattern</strong></li>
+  <li>Define the resulting Group and TransferAccount</li>
+</ol>
+
+<p>Example:</p>
+
+<hr />
+<p>Priority       MatchType      Pattern        Group               TransferAccount
+  ————– ————– ————– ——————- ——————-
+  20             CONTAINS       REINVEST       REINVEST_DIVIDEND   Income:Investment
+                                                                   Income:Dividends</p>
+
+<hr />
+
+<hr />
+
+<h2 id="accounting-model">Accounting Model</h2>
+
+<p>The rules assume a <strong>brokerage cash hub model</strong>.</p>
+
+<p>Example accounts:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Assets:Investments:Fidelity:Cash
+Income:Investment Income:Dividends
+Income:Investment Income:Interest
+Income:Investment Income:Capital Gains
+Expenses:Investment Expenses:Fees
+Assets:Checking
+Assets:Investments:Other Brokerage
+</code></pre></div></div>
+
+<p>This structure works well with <strong>GnuCash investment accounting</strong>.</p>
+
+<hr />
+
+<h2 id="extending-the-system">Extending the System</h2>
+
+<p>The workbook can be expanded to include:</p>
+
+<ul>
+  <li>Symbol-based classification rules</li>
+  <li>automatic GnuCash import CSV generation</li>
+  <li>price extraction</li>
+  <li>dividend reporting</li>
+  <li>portfolio summaries</li>
+</ul>
+
+<p>Because the system is <strong>table-driven</strong>, most customization requires <strong>no
+Power Query edits</strong>.</p>
+
+<hr />
+
+<h2 id="why-this-approach-works">Why This Approach Works</h2>
+
+<p>Advantages:</p>
+
+<ul>
+  <li>consistent classification</li>
+  <li>reusable rules engine</li>
+  <li>editable logic without code</li>
+  <li>reliable import into accounting systems</li>
+</ul>
+
+<p>This makes the workbook a practical bridge between <strong>brokerage exports
+and double-entry accounting systems</strong>.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#accounting" class="page__taxonomy-item p-category" rel="tag">accounting</a><span class="sep">, </span>
+    
+      <a href="/tags/#excel" class="page__taxonomy-item p-category" rel="tag">excel</a><span class="sep">, </span>
+    
+      <a href="/tags/#fidelity" class="page__taxonomy-item p-category" rel="tag">fidelity</a><span class="sep">, </span>
+    
+      <a href="/tags/#gnucash" class="page__taxonomy-item p-category" rel="tag">gnucash</a><span class="sep">, </span>
+    
+      <a href="/tags/#powerquery" class="page__taxonomy-item p-category" rel="tag">powerquery</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-03-05T15:26:42+00:00">March 5, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=An+Excel+power+query+for+Fidelity+csv+exports%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Fan-excel-power-query-for-fidelity-csv-exports.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Fan-excel-power-query-for-fidelity-csv-exports.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/03/05/an-excel-power-query-for-fidelity-csv-exports.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=An+Excel+power+query+for+Fidelity+csv+exports%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Fan-excel-power-query-for-fidelity-csv-exports.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/03/05/investment-import-policy-block.html" class="pagination--pager" title="Investment Accounting and Fidelity Import Policy Block">Previous</a>
+    
+    
+      <a href="/2026/03/05/dax-overview-and-documentation.html" class="pagination--pager" title="DAX Explained (Data Analysis Expressions)">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

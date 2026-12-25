@@ -1,0 +1,984 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Fix Windows ISO Script (v3.1) | Highland Services</title>
+<meta name="description" content="Automated PowerShell tool for rebuilding Windows ISOs with TPM check removed and oscdimg integration.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Fix Windows ISO Script (v3.1)">
+<meta property="og:url" content="https://pspowell.github.io/fix-windows-iso/">
+
+
+  <meta property="og:description" content="Automated PowerShell tool for rebuilding Windows ISOs with TPM check removed and oscdimg integration.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Fix Windows ISO Script (v3.1)">
+  <meta name="twitter:description" content="Automated PowerShell tool for rebuilding Windows ISOs with TPM check removed and oscdimg integration.">
+  <meta name="twitter:url" content="https://pspowell.github.io/fix-windows-iso/">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-10-18T00:08:38+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/fix-windows-iso/">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Fix Windows ISO Script (v3.1)">
+    <meta itemprop="description" content="Automated PowerShell tool for rebuilding Windows ISOs with TPM check removed and oscdimg integration.">
+    <meta itemprop="datePublished" content="2025-10-18T00:08:38+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/fix-windows-iso/" itemprop="url">Fix Windows ISO Script (v3.1)
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-10-18T00:08:38+00:00">October 18, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          2 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#-fixwindowsiso_with_oscdimg_v31ps1">🧰 FixWindowsISO_with_Oscdimg_v3.1.ps1</a><ul><li><a href="#overview">Overview</a></li><li><a href="#️-key-features">⚙️ Key Features</a></li><li><a href="#-requirements">🪟 Requirements</a></li><li><a href="#-script-flow-summary">🧩 Script Flow Summary</a><ul><li><a href="#1-assert-admin">1. Assert-Admin</a></li><li><a href="#2-ensure-oscdimg">2. Ensure-Oscdimg</a></li><li><a href="#3-select-isoifneeded">3. Select-IsoIfNeeded</a></li><li><a href="#4-expand-iso">4. Expand-Iso</a></li><li><a href="#5-remove-appraiserres">5. Remove-AppraiserRes</a></li><li><a href="#6-build-iso">6. Build-Iso</a></li><li><a href="#7-cleanup">7. Cleanup</a></li></ul></li><li><a href="#-usage">🧾 Usage</a></li><li><a href="#-outputs">📁 Outputs</a></li><li><a href="#️-common-issues">⚠️ Common Issues</a></li><li><a href="#-design-notes">🧠 Design Notes</a></li><li><a href="#-licensing">🧩 Licensing</a></li><li><a href="#-author">🪙 Author</a></li></ul></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="-fixwindowsiso_with_oscdimg_v31ps1">🧰 FixWindowsISO_with_Oscdimg_v3.1.ps1</h2>
+
+<h3 id="overview">Overview</h3>
+<p><code class="language-plaintext highlighter-rouge">FixWindowsISO_with_Oscdimg_v3.1.ps1</code> automates the process of rebuilding a Windows installation ISO to <strong>bypass TPM and Secure Boot checks</strong>, while ensuring that <strong><code class="language-plaintext highlighter-rouge">oscdimg.exe</code></strong> is automatically installed, copied into the system, and safely cleaned up afterward.</p>
+
+<p>It performs the following tasks:</p>
+
+<ol>
+  <li>Ensures administrative privileges.</li>
+  <li>Locates or installs Microsoft’s <strong>OSCDIMG</strong> utility (from the ADK Deployment Tools).</li>
+  <li>Automatically copies <code class="language-plaintext highlighter-rouge">oscdimg.exe</code> into <code class="language-plaintext highlighter-rouge">C:\Windows\System32</code>.</li>
+  <li><strong>Uninstalls the ADK immediately after extracting</strong> (Option A cleanup).</li>
+  <li>Prompts for or accepts an existing Windows ISO.</li>
+  <li>Mounts and copies ISO contents to a working directory.</li>
+  <li>Removes the TPM enforcement component (<code class="language-plaintext highlighter-rouge">sources\appraiserres.dll</code>).</li>
+  <li>Rebuilds the ISO with proper boot sectors for BIOS/UEFI.</li>
+  <li>Cleans up all temporary files and logs build attempts.</li>
+</ol>
+
+<hr />
+
+<h3 id="️-key-features">⚙️ Key Features</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Automatic Elevation</strong></td>
+      <td>Script re-launches itself with Administrator privileges if needed.</td>
+    </tr>
+    <tr>
+      <td><strong>Winget-Based ADK Install</strong></td>
+      <td>Uses Winget to install <code class="language-plaintext highlighter-rouge">Microsoft.WindowsADK</code> and optionally <code class="language-plaintext highlighter-rouge">Microsoft.WindowsADK.PEAddon</code>.</td>
+    </tr>
+    <tr>
+      <td><strong>Automatic Cleanup</strong></td>
+      <td>Removes ADK tools right after copying <code class="language-plaintext highlighter-rouge">oscdimg.exe</code>.</td>
+    </tr>
+    <tr>
+      <td><strong>TPM Bypass</strong></td>
+      <td>Deletes <code class="language-plaintext highlighter-rouge">appraiserres.dll</code> from the ISO source tree.</td>
+    </tr>
+    <tr>
+      <td><strong>Smart Boot Strategy</strong></td>
+      <td>Automatically selects BIOS/UEFI boot images found in the ISO (<code class="language-plaintext highlighter-rouge">etfsboot.com</code>, <code class="language-plaintext highlighter-rouge">efisys.bin</code>, etc.).</td>
+    </tr>
+    <tr>
+      <td><strong>Robust Logging</strong></td>
+      <td>Each <code class="language-plaintext highlighter-rouge">oscdimg</code> build attempt logs stdout/stderr to <code class="language-plaintext highlighter-rouge">%TEMP%\Oscdimg-Logs-&lt;GUID&gt;</code>.</td>
+    </tr>
+    <tr>
+      <td><strong>Failsafe Cleanup</strong></td>
+      <td>Always removes temporary work directories, even after errors.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-requirements">🪟 Requirements</h3>
+
+<ul>
+  <li><strong>Windows 10/11</strong> (x64 recommended)</li>
+  <li><strong>PowerShell 5.1 or higher</strong></li>
+  <li><strong>Administrator rights</strong></li>
+  <li>Optional: Internet access for Winget-based ADK install</li>
+</ul>
+
+<hr />
+
+<h3 id="-script-flow-summary">🧩 Script Flow Summary</h3>
+
+<h4 id="1-assert-admin">1. <code class="language-plaintext highlighter-rouge">Assert-Admin</code></h4>
+<p>Ensures the script is running elevated. If not, it relaunches itself as Administrator.</p>
+
+<h4 id="2-ensure-oscdimg">2. <code class="language-plaintext highlighter-rouge">Ensure-Oscdimg</code></h4>
+<ul>
+  <li>Searches for <code class="language-plaintext highlighter-rouge">oscdimg.exe</code> in PATH, System32, and known ADK locations.</li>
+  <li>If not found:
+    <ul>
+      <li>Installs the Windows ADK via <code class="language-plaintext highlighter-rouge">winget install -e --id Microsoft.WindowsADK</code>.</li>
+      <li>Copies <code class="language-plaintext highlighter-rouge">oscdimg.exe</code> to System32.</li>
+      <li>Immediately uninstalls the ADK via <code class="language-plaintext highlighter-rouge">winget uninstall</code>.</li>
+    </ul>
+  </li>
+  <li>Fallback: instructs the user to install ADK manually.</li>
+</ul>
+
+<h4 id="3-select-isoifneeded">3. <code class="language-plaintext highlighter-rouge">Select-IsoIfNeeded</code></h4>
+<p>Prompts the user with a file dialog to select a <code class="language-plaintext highlighter-rouge">.iso</code> if not provided as a parameter.</p>
+
+<h4 id="4-expand-iso">4. <code class="language-plaintext highlighter-rouge">Expand-Iso</code></h4>
+<p>Mounts the ISO, copies its contents via <code class="language-plaintext highlighter-rouge">robocopy</code>, and dismounts it.</p>
+
+<h4 id="5-remove-appraiserres">5. <code class="language-plaintext highlighter-rouge">Remove-AppraiserRes</code></h4>
+<p>Deletes <code class="language-plaintext highlighter-rouge">sources\appraiserres.dll</code> (the TPM enforcement file).</p>
+
+<h4 id="6-build-iso">6. <code class="language-plaintext highlighter-rouge">Build-Iso</code></h4>
+<p>Rebuilds the ISO using <code class="language-plaintext highlighter-rouge">oscdimg.exe</code> with multiple strategies and logs all attempts.</p>
+
+<h4 id="7-cleanup">7. <code class="language-plaintext highlighter-rouge">Cleanup</code></h4>
+<p>Removes temporary directories and retains logs for review.</p>
+
+<hr />
+
+<h3 id="-usage">🧾 Usage</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">Set-ExecutionPolicy</span><span class="w"> </span><span class="nx">Bypass</span><span class="w"> </span><span class="nt">-Scope</span><span class="w"> </span><span class="nx">Process</span><span class="w"> </span><span class="nt">-Force</span><span class="w">
+</span><span class="o">.</span><span class="n">\FixWindowsISO_with_Oscdimg_v3.1.ps1</span><span class="w">
+</span></code></pre></div></div>
+
+<p>With parameters:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">.</span><span class="n">\FixWindowsISO_with_Oscdimg_v3.1.ps1</span><span class="w"> </span><span class="nt">-IsoPath</span><span class="w"> </span><span class="s2">"C:\ISOs\Win11_25H2_English_x64.iso"</span><span class="w"> </span><span class="nt">-OutputIsoPath</span><span class="w"> </span><span class="s2">"C:\ISOs\Win11_NoTPM.iso"</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h3 id="-outputs">📁 Outputs</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Path</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">%TEMP%\WinISO-Fix-&lt;GUID&gt;</code></td>
+      <td>Temporary expanded ISO contents.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">%TEMP%\Oscdimg-Logs-&lt;GUID&gt;</code></td>
+      <td>All oscdimg logs.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">&lt;OriginalDir&gt;\Win11_XXXX_NoTPM.iso</code></td>
+      <td>The rebuilt ISO.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="️-common-issues">⚠️ Common Issues</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Error</th>
+      <th>Cause</th>
+      <th>Solution</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Access is denied</code></td>
+      <td>ISO output file in use</td>
+      <td>Close any ISO viewers or Explorer windows.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Could not open boot sector file etfsboot.com</code></td>
+      <td>Missing BIOS boot file</td>
+      <td>Build will fall back to UEFI-only.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">oscdimg.exe not available</code></td>
+      <td>ADK install failed</td>
+      <td>Run manually: <code class="language-plaintext highlighter-rouge">winget install -e --id Microsoft.WindowsADK</code>.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">Mount-DiskImage</code> fails</td>
+      <td>ISO already mounted</td>
+      <td>Dismount manually, then retry.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3 id="-design-notes">🧠 Design Notes</h3>
+
+<ul>
+  <li><strong>Winget-first install</strong> ensures correct platform version.</li>
+  <li><strong>No bootstrapper downloads</strong> — avoids platform mismatch errors.</li>
+  <li><strong>Silent uninstall</strong> keeps the system clean.</li>
+  <li>Works on <strong>PowerShell 5.1 and 7.x</strong>.</li>
+</ul>
+
+<hr />
+
+<h3 id="-licensing">🧩 Licensing</h3>
+
+<p>Includes <code class="language-plaintext highlighter-rouge">oscdimg.exe</code> (© Microsoft) from the Windows ADK, used under its redistribution terms.</p>
+
+<hr />
+
+<h3 id="-author">🪙 Author</h3>
+
+<p><strong>Script + Documentation:</strong> Adapted with ChatGPT GPT‑5 for <strong>Preston S. Powell</strong>, October 2025.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#iso" class="page__taxonomy-item p-category" rel="tag">iso</a><span class="sep">, </span>
+    
+      <a href="/tags/#oscdimg" class="page__taxonomy-item p-category" rel="tag">oscdimg</a><span class="sep">, </span>
+    
+      <a href="/tags/#powershell" class="page__taxonomy-item p-category" rel="tag">powershell</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows" class="page__taxonomy-item p-category" rel="tag">windows</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#windows-pc-help" class="page__taxonomy-item p-category" rel="tag">Windows & PC Help</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-10-18T00:08:38+00:00">October 18, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Fix+Windows+ISO+Script+%28v3.1%29%20https%3A%2F%2Fpspowell.github.io%2Ffix-windows-iso%2F" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2Ffix-windows-iso%2F" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/fix-windows-iso/" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Fix+Windows+ISO+Script+%28v3.1%29%20https%3A%2F%2Fpspowell.github.io%2Ffix-windows-iso%2F" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/10/06/Flyby11-Upgrade-Tool.html" class="pagination--pager" title="Flyby11 – Upgrade Unsupported PCs to Windows 11">Previous</a>
+    
+    
+      <a href="/2025/10/18/Texas-Style-Smoked-Brisket-Guide.html" class="pagination--pager" title="Texas-Style Smoked Brisket Guide">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

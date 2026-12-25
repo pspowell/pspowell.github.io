@@ -1,0 +1,1157 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>How to Safely Reset Docker and DDEV on Windows (PowerShell-Friendly) | Highland Services</title>
+<meta name="description" content="When you’re first learning Docker and DDEV, it’s really common to get into a weird state and think, “I wish I could just start over without breaking anything.”">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="How to Safely Reset Docker and DDEV on Windows (PowerShell-Friendly)">
+<meta property="og:url" content="https://pspowell.github.io/2025/11/22/reset-docker-ddev-windows-powershell.html">
+
+
+  <meta property="og:description" content="When you’re first learning Docker and DDEV, it’s really common to get into a weird state and think, “I wish I could just start over without breaking anything.”">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="How to Safely Reset Docker and DDEV on Windows (PowerShell-Friendly)">
+  <meta name="twitter:description" content="When you’re first learning Docker and DDEV, it’s really common to get into a weird state and think, “I wish I could just start over without breaking anything.”">
+  <meta name="twitter:url" content="https://pspowell.github.io/2025/11/22/reset-docker-ddev-windows-powershell.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-11-22T15:44:48+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2025/11/22/reset-docker-ddev-windows-powershell.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="How to Safely Reset Docker and DDEV on Windows (PowerShell-Friendly)">
+    <meta itemprop="description" content="When you’re first learning Docker and DDEV, it’s really common to get into a weird state and think, “I wish I could just start over without breaking anything.”">
+    <meta itemprop="datePublished" content="2025-11-22T15:44:48+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2025/11/22/reset-docker-ddev-windows-powershell.html" itemprop="url">How to Safely Reset Docker and DDEV on Windows (PowerShell-Friendly)
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-11-22T15:44:48+00:00">November 22, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#mental-model-what-were-resetting-and-not-touching">Mental Model: What We’re Resetting (and Not Touching)</a></li><li><a href="#part-1--soft-reset-docker-with-powershell-recommended">Part 1 – Soft-Reset Docker with PowerShell (Recommended)</a><ul><li><a href="#1-stop-all-running-containers">1. Stop all running containers</a></li><li><a href="#2-remove-all-containers">2. Remove all containers</a></li><li><a href="#3-remove-all-images">3. Remove all images</a></li><li><a href="#4-remove-all-volumes">4. Remove all volumes</a></li><li><a href="#5-remove-unused-networks">5. Remove unused networks</a></li><li><a href="#result-of-the-soft-reset">Result of the Soft Reset</a></li></ul></li><li><a href="#part-2--using-docker-desktops-troubleshoot--reset-ui">Part 2 – Using Docker Desktop’s Troubleshoot / Reset UI</a><ul><li><a href="#21-finding-troubleshoot-in-docker-desktop">2.1 Finding “Troubleshoot” in Docker Desktop</a></li><li><a href="#22-the-important-buttons">2.2 The Important Buttons</a></li></ul></li><li><a href="#part-3--resetting-ddev-per-project-and-global">Part 3 – Resetting DDEV (Per-Project and Global)</a><ul><li><a href="#31-project-level-ddev-reset-one-site-only">3.1 Project-Level DDEV Reset (One Site Only)</a><ul><li><a href="#1-stop-the-project-and-unlist-it">1. Stop the project and unlist it</a></li><li><a href="#2-power-off-ddev-infrastructure">2. Power off DDEV infrastructure</a></li><li><a href="#3-remove-the-projects-ddev-config-folder">3. Remove the project’s .ddev config folder</a></li><li><a href="#4-reinitialize-ddev-for-this-project">4. Reinitialize DDEV for this project</a></li></ul></li><li><a href="#32-global-ddev-reset-all-projects">3.2 Global DDEV Reset (All Projects)</a><ul><li><a href="#1-delete-all-ddev-projects-containers-and-volumes">1. Delete all DDEV projects’ containers and volumes</a></li><li><a href="#2-turn-off-all-ddev-infrastructure">2. Turn off all DDEV infrastructure</a></li></ul></li></ul></li><li><a href="#part-4--verifying-that-youre-clean">Part 4 – Verifying That You’re Clean</a><ul><li><a href="#docker-checks">Docker checks</a></li><li><a href="#ddev-check">DDEV check</a></li></ul></li><li><a href="#part-5--one-shot-nuke-it-and-start-fresh-combo">Part 5 – One-Shot “Nuke It and Start Fresh” Combo</a></li><li><a href="#safety-recap">Safety Recap</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>When you’re first learning Docker and DDEV, it’s really common to get into a weird state and think, <em>“I wish I could just start over without breaking anything.”</em></p>
+
+<p>This guide shows you how to safely “reset”:</p>
+
+<ul>
+  <li>Docker Desktop</li>
+  <li>DDEV (per project and globally)</li>
+</ul>
+
+<p>…using <strong>Windows PowerShell–friendly commands</strong>, plus how to use Docker Desktop’s <strong>Troubleshoot / Reset</strong> options.</p>
+
+<p>The goal: a clean slate <strong>without</strong> damaging your Windows system or “core” Docker/DDEV install.</p>
+
+<hr />
+
+<h2 id="mental-model-what-were-resetting-and-not-touching">Mental Model: What We’re Resetting (and Not Touching)</h2>
+
+<p><strong>Docker Desktop</strong> manages:</p>
+
+<ul>
+  <li>Containers (running apps)</li>
+  <li>Images (templates for containers)</li>
+  <li>Volumes (persistent data: databases, caches, etc.)</li>
+  <li>Networks (how containers talk to each other)</li>
+</ul>
+
+<p><strong>DDEV</strong> is a wrapper around Docker that:</p>
+
+<ul>
+  <li>Lives in your project folder (mainly <code class="language-plaintext highlighter-rouge">.ddev/</code>)</li>
+  <li>Spins up and tears down Docker containers for you</li>
+  <li>Never needs registry hacks or manual OS-level cleanup</li>
+</ul>
+
+<p>In this guide we reset <strong>data and configs</strong>, not <strong>system binaries</strong>:</p>
+
+<ul>
+  <li>✅ Safe to delete: containers, images, volumes, networks, <code class="language-plaintext highlighter-rouge">.ddev</code> folders</li>
+  <li>🚫 Do <strong>not</strong> randomly delete: <code class="language-plaintext highlighter-rouge">C:\ProgramData\Docker</code>, WSL distros, or registry entries</li>
+</ul>
+
+<hr />
+
+<h2 id="part-1--soft-reset-docker-with-powershell-recommended">Part 1 – Soft-Reset Docker with PowerShell (Recommended)</h2>
+
+<p>This clears out <strong>everything Docker has created</strong> (containers / images / volumes / networks), but <strong>does not uninstall Docker Desktop</strong>.</p>
+
+<p>All commands below are <strong>PowerShell-friendly</strong>.</p>
+
+<h3 id="1-stop-all-running-containers">1. Stop all running containers</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker ps -q | ForEach-Object { docker stop $_ }
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Lists all running container IDs and stops each one.</li>
+  <li><strong>Why:</strong> You can’t remove a running container; this freezes everything in place.</li>
+</ul>
+
+<hr />
+
+<h3 id="2-remove-all-containers">2. Remove all containers</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker ps -aq | ForEach-Object { docker rm $_ }
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Lists <em>all</em> containers (running or stopped) and removes them.</li>
+  <li><strong>Why:</strong> This wipes container runtime state so you’re not dragging old projects along.</li>
+</ul>
+
+<hr />
+
+<h3 id="3-remove-all-images">3. Remove all images</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker images -q | ForEach-Object { docker rmi -f $_ }
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Gets every image ID and force-removes it.</li>
+  <li><strong>Why:</strong> Images are container templates; clearing them returns Docker to a nearly empty “just installed” feel.</li>
+</ul>
+
+<hr />
+
+<h3 id="4-remove-all-volumes">4. Remove all volumes</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker volume ls -q | ForEach-Object { docker volume rm $_ }
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Deletes every Docker-managed volume.</li>
+  <li><strong>Why:</strong> Volumes hold persistent data (MySQL DBs, caches, etc.). Wiping them ensures there’s no leftover DDEV or project data hiding.</li>
+</ul>
+
+<hr />
+
+<h3 id="5-remove-unused-networks">5. Remove unused networks</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker network prune -f
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Deletes networks that are no longer used by any container.</li>
+  <li><strong>Why:</strong> Cleans up old project networks and weird leftovers that can cause confusion.</li>
+</ul>
+
+<hr />
+
+<h3 id="result-of-the-soft-reset">Result of the Soft Reset</h3>
+
+<p>After steps 1–5:</p>
+
+<ul>
+  <li>No containers</li>
+  <li>No images</li>
+  <li>No user-created volumes</li>
+  <li>No stale networks</li>
+</ul>
+
+<p>Docker Desktop itself is still installed and healthy; you just removed its “stuff.”</p>
+
+<hr />
+
+<h2 id="part-2--using-docker-desktops-troubleshoot--reset-ui">Part 2 – Using Docker Desktop’s Troubleshoot / Reset UI</h2>
+
+<p>If you prefer clicking over typing—or want a one-click “big reset”—you can use Docker Desktop’s built-in Troubleshoot / Reset area.</p>
+
+<h3 id="21-finding-troubleshoot-in-docker-desktop">2.1 Finding “Troubleshoot” in Docker Desktop</h3>
+
+<p>Depending on your Docker Desktop version, you may <strong>not</strong> see “Settings → Troubleshooting” exactly as described in some docs. Here’s how to find it on Windows:</p>
+
+<ol>
+  <li><strong>Via the system tray (whale icon)</strong>
+    <ul>
+      <li>In the bottom-right tray, find the <strong>Docker whale</strong> icon.</li>
+      <li>Right-click it.</li>
+      <li>Look for a menu item named <strong>Troubleshoot</strong>.</li>
+      <li>If it’s not there directly, click <strong>Dashboard</strong> to open the main Docker window.</li>
+    </ul>
+  </li>
+  <li><strong>Inside Docker Desktop (Dashboard window)</strong>
+    <ul>
+      <li>Open <strong>Docker Desktop</strong> from the Start menu or tray.</li>
+      <li>In the top/right area of the window, look for an icon labeled <strong>Troubleshoot</strong> (often a life preserver, wrench, or bug icon).</li>
+      <li>Some versions put Troubleshoot directly in the top bar; others tuck it into a sidebar or menu.</li>
+    </ul>
+  </li>
+  <li><strong>Within Settings (some versions)</strong>
+    <ul>
+      <li>In some Docker Desktop builds, you open <strong>Settings</strong> (gear icon).</li>
+      <li>Then look for a <strong>Troubleshoot</strong> or <strong>Troubleshooting</strong> section/page.</li>
+    </ul>
+  </li>
+</ol>
+
+<p>Docker’s UI has shifted a bit between versions, but the keywords to look for are <strong>“Troubleshoot”</strong>, <strong>“Clean / Purge data”</strong>, and <strong>“Reset to factory defaults.”</strong></p>
+
+<hr />
+
+<h3 id="22-the-important-buttons">2.2 The Important Buttons</h3>
+
+<p>Inside the Troubleshoot / Reset area you typically find:</p>
+
+<ul>
+  <li><strong>Clean / Purge data</strong>
+    <ul>
+      <li><strong>What:</strong> Deletes containers, images, volumes, and other runtime data Docker has created.</li>
+      <li><strong>Why:</strong> GUI equivalent of the command-line cleanup; good when you want a fresh Docker environment without changing Docker’s configuration.</li>
+    </ul>
+  </li>
+  <li><strong>Reset to factory defaults</strong>
+    <ul>
+      <li><strong>What:</strong> Resets Docker Desktop settings back to install-time defaults, and often clears data as well.</li>
+      <li><strong>Why:</strong> Use when Docker is misconfigured or flaky and you want Docker Desktop itself to behave as if just installed.</li>
+    </ul>
+  </li>
+</ul>
+
+<p>Both options:</p>
+
+<ul>
+  <li>✅ Leave Docker Desktop itself installed</li>
+  <li>✅ Do <strong>not</strong> break Windows or remove system components</li>
+  <li>⚠️ Will remove all your current containers, images, etc.</li>
+</ul>
+
+<hr />
+
+<h2 id="part-3--resetting-ddev-per-project-and-global">Part 3 – Resetting DDEV (Per-Project and Global)</h2>
+
+<p>DDEV is safer to “reset” than you might think because:</p>
+
+<ul>
+  <li>DDEV config for each project lives in a <code class="language-plaintext highlighter-rouge">.ddev</code> folder <strong>inside that project</strong></li>
+  <li>DDEV’s global bits are just Docker resources and some simple settings</li>
+</ul>
+
+<p>You basically never need to “repair” DDEV at an OS level; you just clear its containers/volumes and delete <code class="language-plaintext highlighter-rouge">.ddev</code> when needed.</p>
+
+<hr />
+
+<h3 id="31-project-level-ddev-reset-one-site-only">3.1 Project-Level DDEV Reset (One Site Only)</h3>
+
+<p>Use this when <em>one particular project</em> is messed up and you want to start fresh.</p>
+
+<p>Run these <strong>inside the project directory</strong> (where <code class="language-plaintext highlighter-rouge">.ddev</code> exists).</p>
+
+<h4 id="1-stop-the-project-and-unlist-it">1. Stop the project and unlist it</h4>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ddev stop --unlist
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Stops that project’s containers and removes it from <code class="language-plaintext highlighter-rouge">ddev list</code>.</li>
+  <li><strong>Why:</strong> Avoids ghost entries and ensures DDEV no longer tracks it as an active project.</li>
+</ul>
+
+<hr />
+
+<h4 id="2-power-off-ddev-infrastructure">2. Power off DDEV infrastructure</h4>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ddev poweroff
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Stops global DDEV containers (router, bind mounts, etc.).</li>
+  <li><strong>Why:</strong> Ensures DDEV has nothing running that might hold onto volumes or ports.</li>
+</ul>
+
+<hr />
+
+<h4 id="3-remove-the-projects-ddev-config-folder">3. Remove the project’s <code class="language-plaintext highlighter-rouge">.ddev</code> config folder</h4>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Remove-Item -Recurse -Force .ddev
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Deletes the <code class="language-plaintext highlighter-rouge">.ddev</code> directory for this project.</li>
+  <li><strong>Why:</strong> This directory holds project-specific DDEV config and metadata.</li>
+  <li><strong>Safe because:</strong> It is local to your project. DDEV will recreate it from scratch.</li>
+</ul>
+
+<hr />
+
+<h4 id="4-reinitialize-ddev-for-this-project">4. Reinitialize DDEV for this project</h4>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ddev config
+ddev start
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong>
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">ddev config</code> guides you through setting up project type, docroot, etc.</li>
+      <li><code class="language-plaintext highlighter-rouge">ddev start</code> builds and runs fresh containers.</li>
+    </ul>
+  </li>
+  <li><strong>Why:</strong> Gives you a brand-new DDEV environment for that project.</li>
+</ul>
+
+<hr />
+
+<h3 id="32-global-ddev-reset-all-projects">3.2 Global DDEV Reset (All Projects)</h3>
+
+<p>Use this when you want to wipe all DDEV-managed containers and volumes on the machine, but <strong>keep your project files</strong>.</p>
+
+<h4 id="1-delete-all-ddev-projects-containers-and-volumes">1. Delete all DDEV projects’ containers and volumes</h4>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ddev delete --all --omit-snapshot
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Removes all containers and volumes for every DDEV project.</li>
+  <li><strong>Why:</strong> Clears all DDEV databases, caches, and runtime data.</li>
+  <li><strong>Safe:</strong> Your Git repos / project code stay untouched on disk.</li>
+</ul>
+
+<hr />
+
+<h4 id="2-turn-off-all-ddev-infrastructure">2. Turn off all DDEV infrastructure</h4>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ddev poweroff
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Shuts down DDEV’s global router and support containers.</li>
+  <li><strong>Why:</strong> Leaves DDEV in a fully “off” state, ready to be cleanly restarted.</li>
+</ul>
+
+<hr />
+
+<h2 id="part-4--verifying-that-youre-clean">Part 4 – Verifying That You’re Clean</h2>
+
+<p>It’s always nice to confirm that everything really is “back to zero.”</p>
+
+<h3 id="docker-checks">Docker checks</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker ps -a
+docker images
+docker volume ls
+</code></pre></div></div>
+
+<ul>
+  <li><strong>What:</strong> Show containers, images, and volumes.</li>
+  <li><strong>Expected:</strong> After a thorough cleanup, these should be empty or nearly empty.</li>
+</ul>
+
+<h3 id="ddev-check">DDEV check</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ddev list
+</code></pre></div></div>
+
+<ul>
+  <li><strong>Expected:</strong>
+    <ul>
+      <li>After <code class="language-plaintext highlighter-rouge">ddev delete --all --omit-snapshot</code>, you should see no active projects.</li>
+      <li>After <code class="language-plaintext highlighter-rouge">ddev poweroff</code>, no projects should be running.</li>
+    </ul>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="part-5--one-shot-nuke-it-and-start-fresh-combo">Part 5 – One-Shot “Nuke It and Start Fresh” Combo</h2>
+
+<p>If your goal is simply:</p>
+
+<blockquote>
+  <p>“Blow away all DDEV stuff and all Docker data so I can start completely fresh.”</p>
+</blockquote>
+
+<p>…then this is the compact, idiomatic sequence:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># Stop and clear all DDEV stuff
+ddev poweroff
+ddev delete --all --omit-snapshot
+
+# Clean Docker: containers, images, volumes, networks, build cache
+docker system prune -a --volumes -f
+</code></pre></div></div>
+
+<ul>
+  <li><strong><code class="language-plaintext highlighter-rouge">ddev poweroff</code></strong> – stops DDEV’s global containers</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">ddev delete --all --omit-snapshot</code></strong> – deletes all DDEV project containers/volumes</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">docker system prune -a --volumes -f</code></strong> – clears:
+    <ul>
+      <li>All stopped containers</li>
+      <li>All unused images</li>
+      <li>All unused networks</li>
+      <li>All dangling build cache</li>
+      <li>All Docker volumes</li>
+    </ul>
+  </li>
+</ul>
+
+<p>Result: a machine that’s effectively “Day 1” again for Docker + DDEV, but with your <strong>actual project folders and source code still sitting safely on disk</strong>.</p>
+
+<hr />
+
+<h2 id="safety-recap">Safety Recap</h2>
+
+<ul>
+  <li>You <strong>don’t</strong> need to reinstall Docker Desktop or DDEV to fix most problems.</li>
+  <li>You <strong>don’t</strong> need to touch Windows system folders or the registry.</li>
+  <li>Resetting via:
+    <ul>
+      <li>PowerShell commands</li>
+      <li>Docker Desktop’s <strong>Troubleshoot / Clean / Reset</strong> UI</li>
+      <li>DDEV’s own <code class="language-plaintext highlighter-rouge">delete</code> / <code class="language-plaintext highlighter-rouge">poweroff</code> / <code class="language-plaintext highlighter-rouge">.ddev</code> folder</li>
+    </ul>
+  </li>
+</ul>
+
+<p>…is fully supported, repeatable, and safe.</p>
+
+<p>Once you’re comfortable with this reset flow, Docker + DDEV become a lot less scary: worst case, you just wipe the sandbox and rebuild it.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#ddev" class="page__taxonomy-item p-category" rel="tag">ddev</a><span class="sep">, </span>
+    
+      <a href="/tags/#docker" class="page__taxonomy-item p-category" rel="tag">docker</a><span class="sep">, </span>
+    
+      <a href="/tags/#powershell" class="page__taxonomy-item p-category" rel="tag">powershell</a><span class="sep">, </span>
+    
+      <a href="/tags/#webdev" class="page__taxonomy-item p-category" rel="tag">webdev</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows" class="page__taxonomy-item p-category" rel="tag">windows</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-11-22T15:44:48+00:00">November 22, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=How+to+Safely+Reset+Docker+and+DDEV+on+Windows+%28PowerShell-Friendly%29%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F22%2Freset-docker-ddev-windows-powershell.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F22%2Freset-docker-ddev-windows-powershell.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2025/11/22/reset-docker-ddev-windows-powershell.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=How+to+Safely+Reset+Docker+and+DDEV+on+Windows+%28PowerShell-Friendly%29%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F22%2Freset-docker-ddev-windows-powershell.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/11/22/what-is-AI.html" class="pagination--pager" title="What Is AI? A Layman’s Guide to How AI Thinks, Gathers Information, and May One Day Act as Your Personal Digital Butler">Previous</a>
+    
+    
+      <a href="/2025/12/03/negotiating-dental-fees-without-insurance.html" class="pagination--pager" title="How to Negotiate Dental Fees When You Don’t Have Insurance">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

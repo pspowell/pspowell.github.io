@@ -1,0 +1,2870 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Exploring Agentic AI and Building a Personal Agent Stack | Highland Services</title>
+<meta name="description" content="This document is a running exploration of modern agentic AI systems and the practical path toward building a small personal agent stack.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Exploring Agentic AI and Building a Personal Agent Stack">
+<meta property="og:url" content="https://pspowell.github.io/2026/03/15/exploring-agentic-ai.html">
+
+
+  <meta property="og:description" content="This document is a running exploration of modern agentic AI systems and the practical path toward building a small personal agent stack.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Exploring Agentic AI and Building a Personal Agent Stack">
+  <meta name="twitter:description" content="This document is a running exploration of modern agentic AI systems and the practical path toward building a small personal agent stack.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/03/15/exploring-agentic-ai.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-03-15T16:30:09+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/03/15/exploring-agentic-ai.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Exploring Agentic AI and Building a Personal Agent Stack">
+    <meta itemprop="description" content="This document is a running exploration of modern agentic AI systems and the practical path toward building a small personal agent stack.">
+    <meta itemprop="datePublished" content="2026-03-15T16:30:09+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/03/15/exploring-agentic-ai.html" itemprop="url">Exploring Agentic AI and Building a Personal Agent Stack
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-03-15T16:30:09+00:00">March 15, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          21 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#topics">Topics</a></li><li><a href="#full-autonomous-ai-agents">Full Autonomous AI Agents</a><ul><li><a href="#opendevin">OpenDevin</a></li><li><a href="#autogpt-modern-versions">AutoGPT (modern versions)</a></li><li><a href="#metagpt">MetaGPT</a></li></ul></li><li><a href="#multi-agent-collaboration-systems">Multi-Agent Collaboration Systems</a><ul><li><a href="#crewai">CrewAI</a></li><li><a href="#microsoft-autogen">Microsoft AutoGen</a></li></ul></li><li><a href="#tool-using-agent-systems">Tool-Using Agent Systems</a><ul><li><a href="#langgraph">LangGraph</a></li><li><a href="#open-interpreter">Open Interpreter</a></li></ul></li><li><a href="#knowledge-and-research-agents">Knowledge and Research Agents</a><ul><li><a href="#llamaindex-agents">LlamaIndex Agents</a></li><li><a href="#superagi">SuperAGI</a></li></ul></li><li><a href="#experimental-systems">Experimental Systems</a><ul><li><a href="#babyagi-modern-versions">BabyAGI (modern versions)</a></li></ul></li><li><a href="#most-practical-systems-right-now">Most Practical Systems Right Now</a></li><li><a href="#langgraph-1">LangGraph</a></li><li><a href="#crewai-1">CrewAI</a></li><li><a href="#microsoft-autogen-1">Microsoft AutoGen</a></li><li><a href="#semantic-kernel">Semantic Kernel</a></li><li><a href="#llamaindex">LlamaIndex</a></li><li><a href="#haystack">Haystack</a></li><li><a href="#core-comparison">Core Comparison</a></li><li><a href="#key-insight">Key Insight</a></li><li><a href="#core-components-of-a-minimal-agent">Core Components of a Minimal Agent</a></li><li><a href="#minimal-conceptual-example">Minimal Conceptual Example</a></li><li><a href="#why-this-matters">Why This Matters</a></li><li><a href="#modern-improvements">Modern Improvements</a></li><li><a href="#opendevin-1">OpenDevin</a></li><li><a href="#langgraph-2">LangGraph</a></li><li><a href="#crewai-2">CrewAI</a></li><li><a href="#open-interpreter-1">Open Interpreter</a></li><li><a href="#autogen">AutoGen</a></li><li><a href="#emerging-combined-stack">Emerging Combined Stack</a></li><li><a href="#goal-layer">Goal Layer</a></li><li><a href="#planning-layer">Planning Layer</a></li><li><a href="#agent-execution-loop">Agent Execution Loop</a></li><li><a href="#tools-layer">Tools Layer</a></li><li><a href="#memory-layer">Memory Layer</a><ul><li><a href="#short-term-memory">Short-Term Memory</a></li><li><a href="#long-term-memory">Long-Term Memory</a></li></ul></li><li><a href="#why-this-architecture-matters">Why This Architecture Matters</a></li><li><a href="#framework-categories">Framework Categories</a></li><li><a href="#langgraph-3">LangGraph</a></li><li><a href="#crewai-3">CrewAI</a></li><li><a href="#autogen-1">AutoGen</a></li><li><a href="#semantic-kernel-1">Semantic Kernel</a></li><li><a href="#llamaindex-1">LlamaIndex</a></li><li><a href="#haystack-1">Haystack</a></li><li><a href="#capability-comparison-table">Capability Comparison Table</a></li><li><a href="#practical-rule-of-thumb">Practical Rule of Thumb</a></li><li><a href="#step-1--goal-intake">Step 1 — Goal Intake</a></li><li><a href="#step-2--planning">Step 2 — Planning</a></li><li><a href="#step-3--research-phase">Step 3 — Research Phase</a></li><li><a href="#step-4--analysis-phase">Step 4 — Analysis Phase</a></li><li><a href="#step-5--supplier-identification">Step 5 — Supplier Identification</a></li><li><a href="#step-6--action-phase">Step 6 — Action Phase</a></li><li><a href="#step-7--evaluation">Step 7 — Evaluation</a></li><li><a href="#workflow-summary">Workflow Summary</a></li><li><a href="#persistent-agents">Persistent Agents</a></li><li><a href="#hierarchical-agent-systems">Hierarchical Agent Systems</a></li><li><a href="#agent-operating-systems">Agent Operating Systems</a></li><li><a href="#autonomous-research-agents">Autonomous Research Agents</a></li><li><a href="#agent-economies">Agent Economies</a></li><li><a href="#self-improving-agents">Self-Improving Agents</a></li><li><a href="#key-long-term-shift">Key Long-Term Shift</a></li><li><a href="#local-machine-layer">Local Machine Layer</a></li><li><a href="#session--runtime-layer">Session / Runtime Layer</a></li><li><a href="#persistent-storage-layer">Persistent Storage Layer</a></li><li><a href="#cloud-services-layer">Cloud Services Layer</a></li><li><a href="#mental-model">Mental Model</a></li><li><a href="#building-the-stack-layer-by-layer">Building the Stack Layer by Layer</a><ul><li><a href="#layer-1--model-layer">Layer 1 — Model Layer</a></li><li><a href="#layer-2--orchestration-layer">Layer 2 — Orchestration Layer</a></li><li><a href="#layer-3--tool-layer">Layer 3 — Tool Layer</a></li><li><a href="#layer-4--memory-layer">Layer 4 — Memory Layer</a></li><li><a href="#layer-5--interface-layer">Layer 5 — Interface Layer</a></li></ul></li><li><a href="#can-agents-automatically-configure-the-stack">Can Agents Automatically Configure the Stack?</a></li><li><a href="#practical-build-order">Practical Build Order</a></li><li><a href="#suggested-project-layout">Suggested Project Layout</a></li><li><a href="#phase-a">Phase A — Minimal Agent</a><ul><li><a href="#stack">Stack</a></li><li><a href="#what-it-does">What It Does</a></li><li><a href="#architecture">Architecture</a></li><li><a href="#runnable-example">Runnable Example</a></li><li><a href="#run-it">Run It</a></li><li><a href="#why-this-matters-1">Why This Matters</a></li></ul></li><li><a href="#phase-b">Phase B — Add Persistent Memory</a><ul><li><a href="#updated-stack">Updated Stack</a></li><li><a href="#what-changes">What Changes</a></li><li><a href="#architecture-1">Architecture</a></li><li><a href="#runnable-example-1">Runnable Example</a></li><li><a href="#run-it-1">Run It</a></li><li><a href="#why-this-matters-2">Why This Matters</a></li></ul></li><li><a href="#phase-c">Phase C — Add a Real External Tool</a><ul><li><a href="#updated-stack-1">Updated Stack</a></li><li><a href="#architecture-2">Architecture</a></li><li><a href="#runnable-example-2">Runnable Example</a></li><li><a href="#run-it-2">Run It</a></li><li><a href="#why-this-matters-3">Why This Matters</a></li></ul></li><li><a href="#phase-d">Phase D — Expand the System</a><ul><li><a href="#why-this-build-order-is-important">Why This Build Order Is Important</a></li></ul></li><li><a href="#core-takeaway">Core Takeaway</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>This document is a running exploration of <strong>modern agentic AI systems</strong> and the practical path toward building a <strong>small personal agent stack</strong>.</p>
+
+<p>Traditional AI systems are primarily designed to answer prompts. Agentic AI systems go further: they pursue goals, break work into steps, use tools, remember context, and in some cases take actions in the real world.</p>
+
+<p>Agentic systems can:</p>
+
+<ul>
+  <li>plan tasks</li>
+  <li>use external tools</li>
+  <li>maintain memory</li>
+  <li>collaborate with other agents</li>
+  <li>evaluate their own work</li>
+  <li>iterate toward complex goals</li>
+</ul>
+
+<p>This document is intentionally <strong>topic-oriented</strong> so readers can jump directly to the sections most relevant to them.</p>
+
+<h3 id="topics">Topics</h3>
+
+<ul>
+  <li><a href="#topic-1">Topic 1 — Real Agentic AI Systems You Can Run Today</a></li>
+  <li><a href="#topic-2">Topic 2 — Most Powerful Open-Source Agent Frameworks</a></li>
+  <li><a href="#topic-3">Topic 3 — Building Your Own AI Agent in ~100 Lines of Python</a></li>
+  <li><a href="#topic-4">Topic 4 — The Most Advanced Agent Tools Available Today</a></li>
+  <li><a href="#topic-5">Topic 5 — Modern Agent Architecture</a></li>
+  <li><a href="#topic-6">Topic 6 — Comparison of Major Agent Frameworks</a></li>
+  <li><a href="#topic-7">Topic 7 — Real-World Agent Workflow Example</a></li>
+  <li><a href="#topic-8">Topic 8 — Where Agentic AI Is Going</a></li>
+  <li><a href="#topic-9">Topic 9 — Where an Agent Stack Actually Lives</a></li>
+  <li><a href="#topic-10">Topic 10 — Sample Walkthrough: Building a Small Personal Agent Stack</a></li>
+</ul>
+
+<hr />
+
+<h2 id="topic-1">Topic 1 — Real Agentic AI Systems You Can Run Today</h2>
+
+<p>These are <strong>working agent platforms</strong> you can study or run today. They differ in architecture and maturity, but they all help illustrate the move from prompt-response systems to <strong>goal-driven AI execution</strong>.</p>
+
+<h3 id="full-autonomous-ai-agents">Full Autonomous AI Agents</h3>
+
+<p>These attempt something close to <strong>end-to-end goal completion</strong>.</p>
+
+<h4 id="opendevin">OpenDevin</h4>
+
+<p>OpenDevin is one of the closest open-source efforts to reproduce the capabilities demonstrated by autonomous coding agents such as Devin.</p>
+
+<p>Capabilities include:</p>
+
+<ul>
+  <li>writing software</li>
+  <li>running code</li>
+  <li>debugging</li>
+  <li>browsing the web</li>
+  <li>interacting with files</li>
+  <li>executing terminal commands</li>
+</ul>
+
+<p>Example goal:</p>
+
+<blockquote>
+  <p>Build a website listing Ohio metal roofing suppliers.</p>
+</blockquote>
+
+<p>A system like this might:</p>
+
+<ol>
+  <li>research suppliers</li>
+  <li>generate code</li>
+  <li>run tests</li>
+  <li>fix bugs</li>
+  <li>deploy the application</li>
+</ol>
+
+<p>Repository<br />
+https://github.com/OpenDevin/OpenDevin</p>
+
+<h4 id="autogpt-modern-versions">AutoGPT (modern versions)</h4>
+
+<p>AutoGPT was one of the earliest agent systems to popularize the idea of autonomous task loops. Early versions were often unstable, but later versions became more structured.</p>
+
+<p>Capabilities include:</p>
+
+<ul>
+  <li>multi-step planning</li>
+  <li>task persistence</li>
+  <li>tool use</li>
+  <li>web research</li>
+  <li>long task execution</li>
+</ul>
+
+<p>Example task:</p>
+
+<blockquote>
+  <p>Research skylight panel replacements compatible with Regal Rib roofing.</p>
+</blockquote>
+
+<p>Repository<br />
+https://github.com/Significant-Gravitas/AutoGPT</p>
+
+<h4 id="metagpt">MetaGPT</h4>
+
+<p>MetaGPT models a task as if it were being handled by an entire <strong>AI software company</strong>.</p>
+
+<p>Typical roles include:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Agent Role</th>
+      <th>Responsibility</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CEO</td>
+      <td>defines project goal</td>
+    </tr>
+    <tr>
+      <td>Product Manager</td>
+      <td>writes requirements</td>
+    </tr>
+    <tr>
+      <td>Engineer</td>
+      <td>implements code</td>
+    </tr>
+    <tr>
+      <td>QA</td>
+      <td>tests output</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Example task:</p>
+
+<blockquote>
+  <p>Create a marketplace for building materials.</p>
+</blockquote>
+
+<p>Repository<br />
+https://github.com/geekan/MetaGPT</p>
+
+<h3 id="multi-agent-collaboration-systems">Multi-Agent Collaboration Systems</h3>
+
+<p>These systems use <strong>teams of specialized agents</strong> instead of one general-purpose agent.</p>
+
+<h4 id="crewai">CrewAI</h4>
+
+<p>CrewAI has become one of the most intuitive frameworks for modeling AI systems as teams.</p>
+
+<p>Example crew:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Researcher
+Engineer
+Writer
+Manager
+</code></pre></div></div>
+
+<p>Example goal:</p>
+
+<blockquote>
+  <p>Find compatible skylight panels for Regal Rib roofing.</p>
+</blockquote>
+
+<p>Possible workflow:</p>
+
+<ol>
+  <li>research agent gathers panel specifications</li>
+  <li>engineering agent compares profile compatibility</li>
+  <li>writer agent drafts supplier outreach emails</li>
+</ol>
+
+<p>Repository<br />
+https://github.com/joaomdmoura/crewAI</p>
+
+<h4 id="microsoft-autogen">Microsoft AutoGen</h4>
+
+<p>AutoGen is designed around <strong>agents talking to one another</strong> in structured loops.</p>
+
+<p>Typical interaction pattern:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User
+↓
+Planner
+↓
+Executor
+↓
+Critic
+</code></pre></div></div>
+
+<p>The system can use one agent to propose an approach, another to execute it, and another to evaluate or improve the result.</p>
+
+<p>Repository<br />
+https://github.com/microsoft/autogen</p>
+
+<h3 id="tool-using-agent-systems">Tool-Using Agent Systems</h3>
+
+<p>These systems are especially focused on letting the model <strong>act through tools</strong>.</p>
+
+<h4 id="langgraph">LangGraph</h4>
+
+<p>LangGraph is one of the most important frameworks in modern agent engineering because it combines LLM reasoning with <strong>structured workflow control</strong>.</p>
+
+<p>Capabilities include:</p>
+
+<ul>
+  <li>deterministic execution</li>
+  <li>branching workflows</li>
+  <li>retries</li>
+  <li>memory integration</li>
+  <li>tool execution</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/langchain-ai/langgraph</p>
+
+<h4 id="open-interpreter">Open Interpreter</h4>
+
+<p>Open Interpreter allows an AI system to interact with a computer environment more directly.</p>
+
+<p>Capabilities include:</p>
+
+<ul>
+  <li>running Python</li>
+  <li>executing shell commands</li>
+  <li>modifying files</li>
+  <li>launching applications</li>
+</ul>
+
+<p>Example task:</p>
+
+<blockquote>
+  <p>Analyze a spreadsheet and generate a dashboard.</p>
+</blockquote>
+
+<p>Repository<br />
+https://github.com/OpenInterpreter/open-interpreter</p>
+
+<h3 id="knowledge-and-research-agents">Knowledge and Research Agents</h3>
+
+<p>These systems emphasize <strong>retrieval and reasoning over information sources</strong>.</p>
+
+<h4 id="llamaindex-agents">LlamaIndex Agents</h4>
+
+<p>LlamaIndex focuses on connecting AI systems to documents, archives, and knowledge stores.</p>
+
+<p>Example use cases:</p>
+
+<ul>
+  <li>document analysis</li>
+  <li>research automation</li>
+  <li>internal knowledge assistants</li>
+  <li>engineering documentation lookup</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/run-llama/llama_index</p>
+
+<h4 id="superagi">SuperAGI</h4>
+
+<p>SuperAGI is more of an orchestration platform for managing multiple agent workflows.</p>
+
+<p>Features include:</p>
+
+<ul>
+  <li>dashboards</li>
+  <li>task monitoring</li>
+  <li>memory systems</li>
+  <li>tool integration</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/TransformerOptimus/SuperAGI</p>
+
+<h3 id="experimental-systems">Experimental Systems</h3>
+
+<h4 id="babyagi-modern-versions">BabyAGI (modern versions)</h4>
+
+<p>BabyAGI explored recursive task generation:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Task
+↓
+Agent executes
+↓
+Agent generates new tasks
+↓
+Loop
+</code></pre></div></div>
+
+<p>This style of self-expanding task tree was an influential idea in early agent experimentation.</p>
+
+<p>Repository<br />
+https://github.com/yoheinakajima/babyagi</p>
+
+<h3 id="most-practical-systems-right-now">Most Practical Systems Right Now</h3>
+
+<p>For real-world projects, the most practical and influential systems in this landscape include:</p>
+
+<ul>
+  <li>CrewAI</li>
+  <li>LangGraph</li>
+  <li>AutoGen</li>
+  <li>OpenDevin</li>
+  <li>Open Interpreter</li>
+</ul>
+
+<p>These represent the shift from <strong>chat-oriented AI</strong> toward <strong>goal-oriented automation systems</strong>.</p>
+
+<hr />
+
+<h2 id="topic-2">Topic 2 — Most Powerful Open-Source Agent Frameworks</h2>
+
+<p>Agent frameworks provide the infrastructure required to build reliable AI agents. They are the layer that helps coordinate:</p>
+
+<ul>
+  <li>reasoning</li>
+  <li>tool execution</li>
+  <li>memory</li>
+  <li>workflows</li>
+  <li>collaboration</li>
+  <li>monitoring</li>
+</ul>
+
+<p>The most important open-source frameworks today tend to fall into a few categories.</p>
+
+<h3 id="langgraph-1">LangGraph</h3>
+
+<p>LangGraph is arguably the most important modern framework for production-grade agent systems.</p>
+
+<p>It was built to solve a core problem:</p>
+
+<blockquote>
+  <p>LLM agents are powerful, but they are often unpredictable.</p>
+</blockquote>
+
+<p>LangGraph addresses that by combining:</p>
+
+<ul>
+  <li>deterministic workflows</li>
+  <li>graph-based execution</li>
+  <li>state tracking</li>
+  <li>LLM reasoning</li>
+</ul>
+
+<p>Instead of relying on a vague loop, it structures execution as a graph of states.</p>
+
+<p>Example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User Request
+↓
+Planning Node
+↓
+Tool Execution Node
+↓
+Evaluation Node
+↓
+Final Output
+</code></pre></div></div>
+
+<p>Each node can:</p>
+
+<ul>
+  <li>call a model</li>
+  <li>execute a tool</li>
+  <li>write memory</li>
+  <li>branch to another state</li>
+</ul>
+
+<p>That makes LangGraph well suited for:</p>
+
+<ul>
+  <li>research assistants</li>
+  <li>automation pipelines</li>
+  <li>coding agents</li>
+  <li>production orchestration</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/langchain-ai/langgraph</p>
+
+<h3 id="crewai-1">CrewAI</h3>
+
+<p>CrewAI specializes in <strong>collaborating teams of agents</strong>.</p>
+
+<p>It maps naturally to the idea of a human team, where each participant has:</p>
+
+<ul>
+  <li>a role</li>
+  <li>a goal</li>
+  <li>tools</li>
+  <li>responsibilities</li>
+</ul>
+
+<p>Example crew:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Agent</th>
+      <th>Role</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Researcher</td>
+      <td>finds information</td>
+    </tr>
+    <tr>
+      <td>Analyst</td>
+      <td>processes results</td>
+    </tr>
+    <tr>
+      <td>Writer</td>
+      <td>creates output</td>
+    </tr>
+    <tr>
+      <td>Manager</td>
+      <td>coordinates tasks</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>This makes CrewAI especially approachable for users who think in terms of delegated responsibilities.</p>
+
+<p>Repository<br />
+https://github.com/joaomdmoura/crewAI</p>
+
+<h3 id="microsoft-autogen-1">Microsoft AutoGen</h3>
+
+<p>AutoGen is one of the most flexible frameworks for <strong>agent-to-agent conversations</strong>.</p>
+
+<p>A common pattern is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User
+↓
+Planner Agent
+↓
+Executor Agent
+↓
+Critic Agent
+</code></pre></div></div>
+
+<p>That structure is useful when a task benefits from iterative refinement, debate, or review.</p>
+
+<p>AutoGen is especially strong for:</p>
+
+<ul>
+  <li>coding agents</li>
+  <li>complex reasoning loops</li>
+  <li>collaborative problem solving</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/microsoft/autogen</p>
+
+<h3 id="semantic-kernel">Semantic Kernel</h3>
+
+<p>Semantic Kernel is Microsoft’s enterprise-oriented orchestration framework.</p>
+
+<p>It emphasizes:</p>
+
+<ul>
+  <li>reliability</li>
+  <li>structured integrations</li>
+  <li>business workflows</li>
+  <li>internal tools and APIs</li>
+</ul>
+
+<p>Supported languages include:</p>
+
+<ul>
+  <li>Python</li>
+  <li>C#</li>
+  <li>Java</li>
+</ul>
+
+<p>It is especially relevant when an organization wants AI systems integrated with:</p>
+
+<ul>
+  <li>cloud platforms</li>
+  <li>internal services</li>
+  <li>databases</li>
+  <li>business systems</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/microsoft/semantic-kernel</p>
+
+<h3 id="llamaindex">LlamaIndex</h3>
+
+<p>LlamaIndex focuses on <strong>knowledge retrieval and reasoning</strong>.</p>
+
+<p>Its core value is helping agents connect to external knowledge sources and use them effectively. That makes it central to many <strong>RAG-oriented</strong> systems.</p>
+
+<p>Typical use cases include:</p>
+
+<ul>
+  <li>document assistants</li>
+  <li>research agents</li>
+  <li>engineering documentation search</li>
+  <li>enterprise knowledge bases</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/run-llama/llama_index</p>
+
+<h3 id="haystack">Haystack</h3>
+
+<p>Haystack is a strong framework for <strong>search-heavy AI systems</strong>.</p>
+
+<p>It is particularly useful for:</p>
+
+<ul>
+  <li>document pipelines</li>
+  <li>search-driven assistants</li>
+  <li>RAG systems</li>
+  <li>enterprise question answering</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/deepset-ai/haystack</p>
+
+<h3 id="core-comparison">Core Comparison</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Framework</th>
+      <th>Primary Strength</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LangGraph</td>
+      <td>workflow orchestration</td>
+    </tr>
+    <tr>
+      <td>CrewAI</td>
+      <td>multi-agent collaboration</td>
+    </tr>
+    <tr>
+      <td>AutoGen</td>
+      <td>structured agent conversation</td>
+    </tr>
+    <tr>
+      <td>Semantic Kernel</td>
+      <td>enterprise orchestration</td>
+    </tr>
+    <tr>
+      <td>LlamaIndex</td>
+      <td>knowledge retrieval</td>
+    </tr>
+    <tr>
+      <td>Haystack</td>
+      <td>search pipelines</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="key-insight">Key Insight</h3>
+
+<p>These frameworks are not always best thought of as direct competitors. In many real systems, they become <strong>complementary layers</strong> in a larger stack.</p>
+
+<hr />
+
+<h2 id="topic-3">Topic 3 — Building Your Own AI Agent in ~100 Lines of Python</h2>
+
+<p>One of the most useful things to understand is that an agent is not magic. At its core, an agent is often just a <strong>loop</strong>.</p>
+
+<p>A minimal agent usually follows a pattern like this:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Goal
+↓
+Plan
+↓
+Use tools
+↓
+Observe result
+↓
+Repeat until done
+</code></pre></div></div>
+
+<p>This is closely related to the <strong>ReAct pattern</strong>:</p>
+
+<blockquote>
+  <p>Reason → Act → Observe</p>
+</blockquote>
+
+<h3 id="core-components-of-a-minimal-agent">Core Components of a Minimal Agent</h3>
+
+<p>A small agent generally needs five things:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Component</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LLM</td>
+      <td>reasoning and planning</td>
+    </tr>
+    <tr>
+      <td>Tools</td>
+      <td>actions the agent can take</td>
+    </tr>
+    <tr>
+      <td>Memory</td>
+      <td>track previous results</td>
+    </tr>
+    <tr>
+      <td>Planner</td>
+      <td>determine next step</td>
+    </tr>
+    <tr>
+      <td>Loop</td>
+      <td>repeat until the task is complete</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="minimal-conceptual-example">Minimal Conceptual Example</h3>
+
+<p>A tiny agent can:</p>
+
+<ul>
+  <li>accept a goal</li>
+  <li>ask a model for the next step</li>
+  <li>execute an action</li>
+  <li>store the result</li>
+  <li>repeat</li>
+</ul>
+
+<p>Example behavior:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Step 1: Search population of Columbus Ohio
+Step 2: Write result to a file
+Step 3: Return DONE
+</code></pre></div></div>
+
+<p>That may not look glamorous, but conceptually it captures the essence of an agent.</p>
+
+<h3 id="why-this-matters">Why This Matters</h3>
+
+<p>Many people imagine agents as requiring huge frameworks from the start. In practice, most real systems begin with something much simpler:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>LLM
++ loop
++ tools
++ memory
+</code></pre></div></div>
+
+<p>Everything else is an engineering refinement of that core pattern.</p>
+
+<h3 id="modern-improvements">Modern Improvements</h3>
+
+<p>Production systems extend this pattern using:</p>
+
+<ul>
+  <li>structured tool calling</li>
+  <li>persistent memory</li>
+  <li>multi-step planning</li>
+  <li>self-reflection</li>
+  <li>retries</li>
+  <li>evaluation loops</li>
+</ul>
+
+<p>That gives us the modern agent stack, but the minimal loop remains the foundation.</p>
+
+<hr />
+
+<h2 id="topic-4">Topic 4 — The Most Advanced Agent Tools Available Today</h2>
+
+<p>While many frameworks and projects exist, a smaller set of tools stand out as especially important because they represent the leading edge of what agents can do in practice.</p>
+
+<h3 id="opendevin-1">OpenDevin</h3>
+
+<p>OpenDevin is one of the most visible open-source attempts to approximate an autonomous AI software engineer.</p>
+
+<p>Capabilities include:</p>
+
+<ul>
+  <li>browsing the web</li>
+  <li>writing code</li>
+  <li>running commands</li>
+  <li>editing files</li>
+  <li>debugging programs</li>
+</ul>
+
+<p>It is especially interesting because it treats software engineering as a multi-step autonomous workflow rather than a single prompt.</p>
+
+<p>Repository<br />
+https://github.com/OpenDevin/OpenDevin</p>
+
+<h3 id="langgraph-2">LangGraph</h3>
+
+<p>LangGraph is included here again because it is not just a framework in the abstract; it has become one of the most important <strong>practical tools</strong> for orchestrating reliable AI behavior.</p>
+
+<p>It supports:</p>
+
+<ul>
+  <li>long-running tasks</li>
+  <li>branching workflows</li>
+  <li>persistent state</li>
+  <li>controlled execution</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/langchain-ai/langgraph</p>
+
+<h3 id="crewai-2">CrewAI</h3>
+
+<p>CrewAI matters because it provides a very usable abstraction for <strong>delegated agent teams</strong>.</p>
+
+<p>This makes it attractive for users who want systems like:</p>
+
+<ul>
+  <li>researcher agents</li>
+  <li>analyst agents</li>
+  <li>writer agents</li>
+  <li>manager agents</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/joaomdmoura/crewAI</p>
+
+<h3 id="open-interpreter-1">Open Interpreter</h3>
+
+<p>Open Interpreter is especially important because it blurs the line between a model and a computer operator.</p>
+
+<p>It enables things like:</p>
+
+<ul>
+  <li>terminal execution</li>
+  <li>file editing</li>
+  <li>Python execution</li>
+  <li>local automation</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/OpenInterpreter/open-interpreter</p>
+
+<h3 id="autogen">AutoGen</h3>
+
+<p>AutoGen is powerful because it treats agent systems as <strong>conversations among specialized participants</strong>.</p>
+
+<p>That makes it strong for tasks where:</p>
+
+<ul>
+  <li>one agent proposes a plan</li>
+  <li>another executes it</li>
+  <li>another critiques it</li>
+  <li>the loop repeats until the result improves</li>
+</ul>
+
+<p>Repository<br />
+https://github.com/microsoft/autogen</p>
+
+<h3 id="emerging-combined-stack">Emerging Combined Stack</h3>
+
+<p>A modern stack often combines several of these:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>LLM
++ LangGraph
++ CrewAI
++ LlamaIndex
++ tools
+</code></pre></div></div>
+
+<p>The important shift is that these tools are moving AI away from <strong>answering questions</strong> and toward <strong>executing goals</strong>.</p>
+
+<hr />
+
+<h2 id="topic-5">Topic 5 — Modern Agent Architecture</h2>
+
+<p>Most modern agent systems follow a layered architecture. That architecture is important because it helps explain why agents behave differently from ordinary chat systems.</p>
+
+<p>A common mental model looks like this:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User / Goal
+↓
+Planner
+↓
+Agent Loop
+↓
+Tools
+↓
+Environment
+↓
+Memory
+</code></pre></div></div>
+
+<h3 id="goal-layer">Goal Layer</h3>
+
+<p>Everything starts with a goal.</p>
+
+<p>Example:</p>
+
+<blockquote>
+  <p>Identify compatible skylight panels for Regal Rib roofing and contact suppliers.</p>
+</blockquote>
+
+<p>The agent needs to convert that goal into smaller tasks.</p>
+
+<h3 id="planning-layer">Planning Layer</h3>
+
+<p>The planning layer breaks a high-level objective into steps.</p>
+
+<p>Example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>1. Identify Regal Rib panel profile
+2. Search skylight panel manufacturers
+3. Compare compatibility
+4. Collect supplier contacts
+5. Draft outreach email
+</code></pre></div></div>
+
+<p>Some systems plan once at the beginning. Others <strong>re-plan dynamically</strong> after each step.</p>
+
+<h3 id="agent-execution-loop">Agent Execution Loop</h3>
+
+<p>The execution loop is the core engine.</p>
+
+<p>Typical pattern:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Think
+↓
+Choose tool
+↓
+Execute
+↓
+Observe result
+↓
+Update memory
+↓
+Repeat
+</code></pre></div></div>
+
+<p>That loop is what makes the system feel agentic rather than conversational.</p>
+
+<h3 id="tools-layer">Tools Layer</h3>
+
+<p>Tools are what allow the agent to do things in the world.</p>
+
+<p>Examples include:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tool</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>web search</td>
+      <td>gather information</td>
+    </tr>
+    <tr>
+      <td>Python</td>
+      <td>calculations and analysis</td>
+    </tr>
+    <tr>
+      <td>browser</td>
+      <td>interact with websites</td>
+    </tr>
+    <tr>
+      <td>filesystem</td>
+      <td>read and write files</td>
+    </tr>
+    <tr>
+      <td>email</td>
+      <td>communicate externally</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Without tools, an agent is really just a chatbot with ambition. Tools turn it into an actor.</p>
+
+<h3 id="memory-layer">Memory Layer</h3>
+
+<p>Memory is what allows multi-step continuity.</p>
+
+<p>Two common forms:</p>
+
+<h4 id="short-term-memory">Short-Term Memory</h4>
+
+<p>Used for:</p>
+
+<ul>
+  <li>current context</li>
+  <li>recent steps</li>
+  <li>temporary task reasoning</li>
+</ul>
+
+<h4 id="long-term-memory">Long-Term Memory</h4>
+
+<p>Used for:</p>
+
+<ul>
+  <li>persistent knowledge</li>
+  <li>saved facts</li>
+  <li>execution histories</li>
+  <li>vector retrieval</li>
+</ul>
+
+<h3 id="why-this-architecture-matters">Why This Architecture Matters</h3>
+
+<p>A chat system usually looks like this:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Prompt → Response
+</code></pre></div></div>
+
+<p>An agent system looks more like this:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Goal → Plan → Act → Evaluate → Repeat
+</code></pre></div></div>
+
+<p>That difference is the heart of agentic AI.</p>
+
+<hr />
+
+<h2 id="topic-6">Topic 6 — Comparison of Major Agent Frameworks</h2>
+
+<p>Different frameworks solve different parts of the agent problem. Understanding that makes it easier to choose the right one.</p>
+
+<h3 id="framework-categories">Framework Categories</h3>
+
+<p>Most frameworks fall into a few broad categories.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>workflow orchestration</td>
+      <td>control execution flow</td>
+    </tr>
+    <tr>
+      <td>multi-agent coordination</td>
+      <td>organize teams of agents</td>
+    </tr>
+    <tr>
+      <td>knowledge systems</td>
+      <td>retrieval and reasoning</td>
+    </tr>
+    <tr>
+      <td>enterprise orchestration</td>
+      <td>reliability and integration</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="langgraph-3">LangGraph</h3>
+
+<p><strong>Category:</strong> workflow orchestration</p>
+
+<p>LangGraph is optimized for controlled, structured execution. It is best when the task requires:</p>
+
+<ul>
+  <li>state tracking</li>
+  <li>branching</li>
+  <li>retries</li>
+  <li>reliability</li>
+  <li>persistence</li>
+</ul>
+
+<p>Best use cases:</p>
+
+<ul>
+  <li>automation pipelines</li>
+  <li>research agents</li>
+  <li>coding workflows</li>
+</ul>
+
+<h3 id="crewai-3">CrewAI</h3>
+
+<p><strong>Category:</strong> multi-agent coordination</p>
+
+<p>CrewAI is best when you want a clear mental model of specialized roles.</p>
+
+<p>Best use cases:</p>
+
+<ul>
+  <li>research and writing teams</li>
+  <li>analysis pipelines</li>
+  <li>delegated task systems</li>
+</ul>
+
+<h3 id="autogen-1">AutoGen</h3>
+
+<p><strong>Category:</strong> agent conversation framework</p>
+
+<p>AutoGen shines when you want agents to critique, debate, and refine results.</p>
+
+<p>Best use cases:</p>
+
+<ul>
+  <li>collaborative reasoning</li>
+  <li>coding assistants</li>
+  <li>iterative problem solving</li>
+</ul>
+
+<h3 id="semantic-kernel-1">Semantic Kernel</h3>
+
+<p><strong>Category:</strong> enterprise orchestration</p>
+
+<p>Semantic Kernel is strongest when integration with business systems matters.</p>
+
+<p>Best use cases:</p>
+
+<ul>
+  <li>enterprise copilots</li>
+  <li>internal workflow automation</li>
+  <li>business process tooling</li>
+</ul>
+
+<h3 id="llamaindex-1">LlamaIndex</h3>
+
+<p><strong>Category:</strong> knowledge retrieval framework</p>
+
+<p>LlamaIndex is designed to connect models with documents and knowledge stores.</p>
+
+<p>Best use cases:</p>
+
+<ul>
+  <li>document analysis</li>
+  <li>research assistants</li>
+  <li>internal knowledge systems</li>
+</ul>
+
+<h3 id="haystack-1">Haystack</h3>
+
+<p><strong>Category:</strong> search and retrieval pipelines</p>
+
+<p>Haystack is especially valuable when search is central to the system.</p>
+
+<p>Best use cases:</p>
+
+<ul>
+  <li>enterprise search</li>
+  <li>knowledge discovery</li>
+  <li>support automation</li>
+</ul>
+
+<h3 id="capability-comparison-table">Capability Comparison Table</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Framework</th>
+      <th>Strength</th>
+      <th>Primary Role</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LangGraph</td>
+      <td>workflow control</td>
+      <td>execution engine</td>
+    </tr>
+    <tr>
+      <td>CrewAI</td>
+      <td>agent teams</td>
+      <td>task collaboration</td>
+    </tr>
+    <tr>
+      <td>AutoGen</td>
+      <td>agent conversation</td>
+      <td>reasoning loops</td>
+    </tr>
+    <tr>
+      <td>Semantic Kernel</td>
+      <td>enterprise orchestration</td>
+      <td>production systems</td>
+    </tr>
+    <tr>
+      <td>LlamaIndex</td>
+      <td>knowledge retrieval</td>
+      <td>RAG systems</td>
+    </tr>
+    <tr>
+      <td>Haystack</td>
+      <td>search pipelines</td>
+      <td>document discovery</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="practical-rule-of-thumb">Practical Rule of Thumb</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>If you want…</th>
+      <th>Use</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>reliable workflows</td>
+      <td>LangGraph</td>
+    </tr>
+    <tr>
+      <td>teams of agents</td>
+      <td>CrewAI</td>
+    </tr>
+    <tr>
+      <td>agent debates</td>
+      <td>AutoGen</td>
+    </tr>
+    <tr>
+      <td>enterprise systems</td>
+      <td>Semantic Kernel</td>
+    </tr>
+    <tr>
+      <td>document reasoning</td>
+      <td>LlamaIndex</td>
+    </tr>
+    <tr>
+      <td>search-heavy pipelines</td>
+      <td>Haystack</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="topic-7">Topic 7 — Real-World Agent Workflow Example</h2>
+
+<p>A practical workflow helps tie all the abstractions together.</p>
+
+<p>Suppose the system receives this goal:</p>
+
+<blockquote>
+  <p>Identify skylight panels compatible with Regal Rib roofing and contact suppliers.</p>
+</blockquote>
+
+<p>This is a good example because it is not a single-answer question. It requires:</p>
+
+<ul>
+  <li>research</li>
+  <li>analysis</li>
+  <li>memory</li>
+  <li>drafting communication</li>
+  <li>possibly taking action</li>
+</ul>
+
+<h3 id="step-1--goal-intake">Step 1 — Goal Intake</h3>
+
+<p>The request enters the system as a task:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Goal:
+Find compatible skylight panels for Regal Rib roofing
+and contact suppliers.
+</code></pre></div></div>
+
+<h3 id="step-2--planning">Step 2 — Planning</h3>
+
+<p>The planner decomposes the task:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>1. Identify Regal Rib panel profile
+2. Search skylight panel manufacturers
+3. Compare rib spacing compatibility
+4. Collect supplier contact information
+5. Draft supplier outreach email
+</code></pre></div></div>
+
+<h3 id="step-3--research-phase">Step 3 — Research Phase</h3>
+
+<p>The agent uses tools such as:</p>
+
+<ul>
+  <li>web search</li>
+  <li>document retrieval</li>
+  <li>image analysis</li>
+  <li>specification lookup</li>
+</ul>
+
+<p>Example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Search:
+"skylight panels compatible with 12 inch rib metal roofing"
+</code></pre></div></div>
+
+<h3 id="step-4--analysis-phase">Step 4 — Analysis Phase</h3>
+
+<p>The agent compares what it found.</p>
+
+<p>Example reasoning:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Regal Rib spacing = 12 inches
+
+Candidate compatible profiles:
+- AG Panel
+- PBR Panel
+- R Panel
+</code></pre></div></div>
+
+<h3 id="step-5--supplier-identification">Step 5 — Supplier Identification</h3>
+
+<p>The system compiles a structured list:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Supplier</th>
+      <th>Product Type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ABC Metal Roofing</td>
+      <td>skylight panel</td>
+    </tr>
+    <tr>
+      <td>Metal Sales</td>
+      <td>polycarbonate panel</td>
+    </tr>
+    <tr>
+      <td>Fabral</td>
+      <td>translucent panel</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="step-6--action-phase">Step 6 — Action Phase</h3>
+
+<p>Now the system can act.</p>
+
+<p>Example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Draft outreach email to suppliers
+</code></pre></div></div>
+
+<p>If the system is connected to an email capability, it could generate and send supplier messages, possibly with approval gates.</p>
+
+<h3 id="step-7--evaluation">Step 7 — Evaluation</h3>
+
+<p>The agent checks progress:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Goal progress: 80%
+
+Remaining tasks:
+- confirm compatibility
+- finalize supplier contact list
+</code></pre></div></div>
+
+<h3 id="workflow-summary">Workflow Summary</h3>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User Goal
+↓
+Planning
+↓
+Research Tools
+↓
+Analysis
+↓
+Action
+↓
+Evaluation
+↓
+Repeat
+</code></pre></div></div>
+
+<p>This is what distinguishes agentic AI from a normal chatbot.</p>
+
+<hr />
+
+<h2 id="topic-8">Topic 8 — Where Agentic AI Is Going</h2>
+
+<p>The systems we have now are probably the <strong>first generation</strong> of practical AI agents. Several trends point toward where the next generation is going.</p>
+
+<h3 id="persistent-agents">Persistent Agents</h3>
+
+<p>Most current agents are task-bounded:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User request → agent runs → task ends
+</code></pre></div></div>
+
+<p>Future agents are likely to run more continuously:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent runs continuously
+↓
+monitors environment
+↓
+detects events
+↓
+acts autonomously
+</code></pre></div></div>
+
+<p>Examples include:</p>
+
+<ul>
+  <li>monitoring markets</li>
+  <li>tracking infrastructure</li>
+  <li>watching data feeds</li>
+  <li>managing systems continuously</li>
+</ul>
+
+<h3 id="hierarchical-agent-systems">Hierarchical Agent Systems</h3>
+
+<p>Future systems are likely to involve agents coordinating other agents.</p>
+
+<p>Example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Manager Agent
+↓
+Research Agents
+↓
+Analysis Agents
+↓
+Execution Agents
+</code></pre></div></div>
+
+<p>This begins to resemble a digital organization.</p>
+
+<h3 id="agent-operating-systems">Agent Operating Systems</h3>
+
+<p>An emerging idea is that AI becomes the orchestrator for software, rather than merely one feature inside software.</p>
+
+<p>Example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User intent
+↓
+AI OS
+↓
+Apps and APIs
+↓
+Real-world actions
+</code></pre></div></div>
+
+<h3 id="autonomous-research-agents">Autonomous Research Agents</h3>
+
+<p>These systems can increasingly:</p>
+
+<ul>
+  <li>read papers</li>
+  <li>extract findings</li>
+  <li>compare sources</li>
+  <li>generate analyses</li>
+  <li>propose conclusions</li>
+</ul>
+
+<p>This is relevant to:</p>
+
+<ul>
+  <li>science</li>
+  <li>finance</li>
+  <li>intelligence analysis</li>
+  <li>technical research</li>
+</ul>
+
+<h3 id="agent-economies">Agent Economies</h3>
+
+<p>Some researchers are exploring ecosystems where agents exchange services or information.</p>
+
+<p>Example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent A needs data
+↓
+Agent B provides data
+↓
+Agent C performs analysis
+</code></pre></div></div>
+
+<p>This is still experimental, but conceptually important.</p>
+
+<h3 id="self-improving-agents">Self-Improving Agents</h3>
+
+<p>A future direction is agents that refine strategies over time:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Execute task
+↓
+Evaluate outcome
+↓
+Update strategy
+↓
+Try again
+</code></pre></div></div>
+
+<h3 id="key-long-term-shift">Key Long-Term Shift</h3>
+
+<p>The big transition is from:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Information tools
+</code></pre></div></div>
+
+<p>to</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Autonomous systems
+</code></pre></div></div>
+
+<p>That is the deeper significance of agentic AI.</p>
+
+<hr />
+
+<h2 id="topic-9">Topic 9 — Where an Agent Stack Actually Lives</h2>
+
+<p>One of the most confusing things for new builders is understanding where an “agent stack” actually exists.</p>
+
+<p>It is usually <strong>not one thing in one place</strong>. Instead, it is spread across multiple layers.</p>
+
+<h3 id="local-machine-layer">Local Machine Layer</h3>
+
+<p>This is what lives on your PC.</p>
+
+<p>Examples include:</p>
+
+<ul>
+  <li>Python environment</li>
+  <li>project files</li>
+  <li>source code</li>
+  <li>local databases</li>
+  <li>config files</li>
+  <li>installed frameworks</li>
+  <li>Docker containers</li>
+  <li>scripts and tools</li>
+</ul>
+
+<p>This is the part you control directly.</p>
+
+<h3 id="session--runtime-layer">Session / Runtime Layer</h3>
+
+<p>This exists only while the agent is running.</p>
+
+<p>Examples include:</p>
+
+<ul>
+  <li>current reasoning context</li>
+  <li>temporary plans</li>
+  <li>tool outputs from the current run</li>
+  <li>in-memory state</li>
+  <li>intermediate files</li>
+</ul>
+
+<p>This often disappears unless you save it.</p>
+
+<h3 id="persistent-storage-layer">Persistent Storage Layer</h3>
+
+<p>This is what survives across runs.</p>
+
+<p>Examples include:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">.env</code> files</li>
+  <li>SQLite or Postgres</li>
+  <li>vector databases</li>
+  <li>saved memory</li>
+  <li>logs</li>
+  <li>Git repositories</li>
+</ul>
+
+<p>This is what gives the system continuity.</p>
+
+<h3 id="cloud-services-layer">Cloud Services Layer</h3>
+
+<p>Many agent stacks also depend on external services.</p>
+
+<p>Examples include:</p>
+
+<ul>
+  <li>LLM APIs</li>
+  <li>email APIs</li>
+  <li>search APIs</li>
+  <li>hosted databases</li>
+  <li>cloud storage</li>
+</ul>
+
+<p>These are the outside services your stack can call.</p>
+
+<h3 id="mental-model">Mental Model</h3>
+
+<p>A useful metaphor is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Your PC = workshop
+Runtime = what is currently on the workbench
+Persistent storage = the shelves and filing cabinets
+Cloud APIs = outside vendors and tools
+</code></pre></div></div>
+
+<h3 id="building-the-stack-layer-by-layer">Building the Stack Layer by Layer</h3>
+
+<p>The easiest way to think about building an agent stack is in layers.</p>
+
+<h4 id="layer-1--model-layer">Layer 1 — Model Layer</h4>
+
+<p>This is the reasoning engine.</p>
+
+<p>Examples:</p>
+
+<ul>
+  <li>OpenAI</li>
+  <li>Anthropic</li>
+  <li>local model via Ollama</li>
+</ul>
+
+<p>Question:</p>
+
+<blockquote>
+  <p>What will do the reasoning?</p>
+</blockquote>
+
+<h4 id="layer-2--orchestration-layer">Layer 2 — Orchestration Layer</h4>
+
+<p>This manages the workflow.</p>
+
+<p>Examples:</p>
+
+<ul>
+  <li>plain Python</li>
+  <li>LangGraph</li>
+  <li>CrewAI</li>
+  <li>AutoGen</li>
+</ul>
+
+<p>Question:</p>
+
+<blockquote>
+  <p>How will tasks be coordinated?</p>
+</blockquote>
+
+<h4 id="layer-3--tool-layer">Layer 3 — Tool Layer</h4>
+
+<p>This gives the agent actions.</p>
+
+<p>Examples:</p>
+
+<ul>
+  <li>web search</li>
+  <li>filesystem access</li>
+  <li>Python execution</li>
+  <li>email</li>
+  <li>APIs</li>
+  <li>browser automation</li>
+</ul>
+
+<p>Question:</p>
+
+<blockquote>
+  <p>What can the agent actually do?</p>
+</blockquote>
+
+<h4 id="layer-4--memory-layer">Layer 4 — Memory Layer</h4>
+
+<p>This determines what persists.</p>
+
+<p>Examples:</p>
+
+<ul>
+  <li>JSON</li>
+  <li>SQLite</li>
+  <li>Postgres</li>
+  <li>vector DB</li>
+</ul>
+
+<p>Question:</p>
+
+<blockquote>
+  <p>What should survive between runs?</p>
+</blockquote>
+
+<h4 id="layer-5--interface-layer">Layer 5 — Interface Layer</h4>
+
+<p>This is how you interact with the system.</p>
+
+<p>Examples:</p>
+
+<ul>
+  <li>terminal</li>
+  <li>chat UI</li>
+  <li>web dashboard</li>
+  <li>scheduled jobs</li>
+</ul>
+
+<p>Question:</p>
+
+<blockquote>
+  <p>How will the user talk to the agent?</p>
+</blockquote>
+
+<h3 id="can-agents-automatically-configure-the-stack">Can Agents Automatically Configure the Stack?</h3>
+
+<p>Partially, yes.</p>
+
+<p>Modern coding agents can often help with:</p>
+
+<ul>
+  <li>project scaffolding</li>
+  <li>writing config files</li>
+  <li>installing packages</li>
+  <li>generating integration code</li>
+  <li>debugging errors</li>
+</ul>
+
+<p>But they still struggle with:</p>
+
+<ul>
+  <li>OS-specific issues</li>
+  <li>Windows path problems</li>
+  <li>permissions</li>
+  <li>authentication flows</li>
+  <li>credential setup</li>
+  <li>local environment quirks</li>
+</ul>
+
+<p>So today the realistic model is usually:</p>
+
+<blockquote>
+  <p>AI-assisted setup, not fully hands-off autonomous setup.</p>
+</blockquote>
+
+<h3 id="practical-build-order">Practical Build Order</h3>
+
+<p>A sensible progression is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>1. Pick one model
+2. Build one simple loop
+3. Add one or two tools
+4. Add persistence
+5. Add a nicer interface
+6. Add multiple agents later
+</code></pre></div></div>
+
+<p>That is much safer than beginning with a giant multi-agent stack.</p>
+
+<hr />
+
+<h2 id="topic-10">Topic 10 — Sample Walkthrough: Building a Small Personal Agent Stack</h2>
+
+<p>This section turns the ideas in the document into a <strong>practical walkthrough</strong>.</p>
+
+<p>The purpose is not to build a massive production system immediately. The purpose is to show how a useful personal stack can evolve step by step.</p>
+
+<p>We will use the phased progression discussed earlier:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Phase A — Minimal agent
+Phase B — Add persistent memory
+Phase C — Add a real external tool
+Phase D — Expand into multi-agent orchestration
+</code></pre></div></div>
+
+<h3 id="suggested-project-layout">Suggested Project Layout</h3>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>agent-stack/
+├─ phase-a-agent.py
+├─ phase-b-memory-agent.py
+├─ phase-c-tool-agent.py
+├─ agent_memory.db
+└─ .env
+</code></pre></div></div>
+
+<hr />
+
+<h3 id="phase-a">Phase A — Minimal Agent</h3>
+
+<p>This phase creates the smallest useful agent.</p>
+
+<h4 id="stack">Stack</h4>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Python
++
+LLM API
++
+simple reasoning loop
++
+terminal interface
+</code></pre></div></div>
+
+<h4 id="what-it-does">What It Does</h4>
+
+<p>This version can:</p>
+
+<ul>
+  <li>receive a goal</li>
+  <li>reason about the goal</li>
+  <li>suggest a next step</li>
+</ul>
+
+<p>It does <strong>not</strong> persist memory yet.</p>
+
+<h4 id="architecture">Architecture</h4>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User Goal
+↓
+Agent Loop
+↓
+LLM Reasoning
+↓
+Output
+</code></pre></div></div>
+
+<h4 id="runnable-example">Runnable Example</h4>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># /// script
+# dependencies = ["openai"]
+# ///
+</span>
+<span class="kn">from</span> <span class="n">openai</span> <span class="kn">import</span> <span class="n">OpenAI</span>
+
+<span class="n">client</span> <span class="o">=</span> <span class="nc">OpenAI</span><span class="p">()</span>
+
+<span class="n">goal</span> <span class="o">=</span> <span class="nf">input</span><span class="p">(</span><span class="sh">"</span><span class="s">Enter a goal for the agent: </span><span class="sh">"</span><span class="p">).</span><span class="nf">strip</span><span class="p">()</span>
+
+<span class="n">prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="sh">"""</span><span class="s">
+You are a simple AI agent.
+
+Goal:
+</span><span class="si">{</span><span class="n">goal</span><span class="si">}</span><span class="s">
+
+Suggest the single best next step toward completing this goal.
+Be concise and practical.
+</span><span class="sh">"""</span>
+
+<span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="p">.</span><span class="n">responses</span><span class="p">.</span><span class="nf">create</span><span class="p">(</span>
+    <span class="n">model</span><span class="o">=</span><span class="sh">"</span><span class="s">gpt-4.1</span><span class="sh">"</span><span class="p">,</span>
+    <span class="nb">input</span><span class="o">=</span><span class="n">prompt</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="se">\n</span><span class="s">Agent suggestion:</span><span class="se">\n</span><span class="sh">"</span><span class="p">)</span>
+<span class="nf">print</span><span class="p">(</span><span class="n">response</span><span class="p">.</span><span class="n">output_text</span><span class="p">)</span>
+</code></pre></div></div>
+
+<h4 id="run-it">Run It</h4>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv run phase-a-agent.py
+</code></pre></div></div>
+
+<h4 id="why-this-matters-1">Why This Matters</h4>
+
+<p>Even though it is tiny, this already demonstrates the core agent idea:</p>
+
+<blockquote>
+  <p>The system is reasoning about how to pursue a goal, not merely answering a question.</p>
+</blockquote>
+
+<hr />
+
+<h3 id="phase-b">Phase B — Add Persistent Memory</h3>
+
+<p>The next step is to give the agent continuity.</p>
+
+<h4 id="updated-stack">Updated Stack</h4>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Python
++
+LLM API
++
+agent loop
++
+SQLite memory
+</code></pre></div></div>
+
+<h4 id="what-changes">What Changes</h4>
+
+<p>Now the system can store:</p>
+
+<ul>
+  <li>previous goals</li>
+  <li>previous outputs</li>
+  <li>notes from past runs</li>
+</ul>
+
+<h4 id="architecture-1">Architecture</h4>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User Goal
+↓
+Agent Loop
+↓
+LLM Reasoning
+↓
+Memory Store (SQLite)
+↓
+Output
+</code></pre></div></div>
+
+<h4 id="runnable-example-1">Runnable Example</h4>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># /// script
+# dependencies = ["openai"]
+# ///
+</span>
+<span class="kn">import</span> <span class="n">sqlite3</span>
+<span class="kn">from</span> <span class="n">openai</span> <span class="kn">import</span> <span class="n">OpenAI</span>
+
+<span class="n">client</span> <span class="o">=</span> <span class="nc">OpenAI</span><span class="p">()</span>
+
+<span class="n">conn</span> <span class="o">=</span> <span class="n">sqlite3</span><span class="p">.</span><span class="nf">connect</span><span class="p">(</span><span class="sh">"</span><span class="s">agent_memory.db</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">cursor</span> <span class="o">=</span> <span class="n">conn</span><span class="p">.</span><span class="nf">cursor</span><span class="p">()</span>
+
+<span class="n">cursor</span><span class="p">.</span><span class="nf">execute</span><span class="p">(</span><span class="sh">"""</span><span class="s">
+CREATE TABLE IF NOT EXISTS memory (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    goal TEXT NOT NULL,
+    note TEXT NOT NULL
+)
+</span><span class="sh">"""</span><span class="p">)</span>
+<span class="n">conn</span><span class="p">.</span><span class="nf">commit</span><span class="p">()</span>
+
+<span class="n">goal</span> <span class="o">=</span> <span class="nf">input</span><span class="p">(</span><span class="sh">"</span><span class="s">Enter a goal for the agent: </span><span class="sh">"</span><span class="p">).</span><span class="nf">strip</span><span class="p">()</span>
+
+<span class="n">cursor</span><span class="p">.</span><span class="nf">execute</span><span class="p">(</span>
+    <span class="sh">"</span><span class="s">SELECT goal, note FROM memory ORDER BY id DESC LIMIT 5</span><span class="sh">"</span>
+<span class="p">)</span>
+<span class="n">recent_items</span> <span class="o">=</span> <span class="n">cursor</span><span class="p">.</span><span class="nf">fetchall</span><span class="p">()</span>
+
+<span class="n">recent_context</span> <span class="o">=</span> <span class="sh">"</span><span class="se">\n</span><span class="sh">"</span><span class="p">.</span><span class="nf">join</span><span class="p">(</span>
+    <span class="sa">f</span><span class="sh">"</span><span class="s">- Goal: </span><span class="si">{</span><span class="n">g</span><span class="si">}</span><span class="se">\n</span><span class="s">  Note: </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="sh">"</span> <span class="k">for</span> <span class="n">g</span><span class="p">,</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">recent_items</span>
+<span class="p">)</span> <span class="ow">or</span> <span class="sh">"</span><span class="s">No prior memory.</span><span class="sh">"</span>
+
+<span class="n">prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="sh">"""</span><span class="s">
+You are a simple AI agent.
+
+Current goal:
+</span><span class="si">{</span><span class="n">goal</span><span class="si">}</span><span class="s">
+
+Recent memory:
+</span><span class="si">{</span><span class="n">recent_context</span><span class="si">}</span><span class="s">
+
+Suggest the single best next step toward completing the current goal.
+Be concise and practical.
+</span><span class="sh">"""</span>
+
+<span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="p">.</span><span class="n">responses</span><span class="p">.</span><span class="nf">create</span><span class="p">(</span>
+    <span class="n">model</span><span class="o">=</span><span class="sh">"</span><span class="s">gpt-4.1</span><span class="sh">"</span><span class="p">,</span>
+    <span class="nb">input</span><span class="o">=</span><span class="n">prompt</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">suggestion</span> <span class="o">=</span> <span class="n">response</span><span class="p">.</span><span class="n">output_text</span><span class="p">.</span><span class="nf">strip</span><span class="p">()</span>
+
+<span class="n">cursor</span><span class="p">.</span><span class="nf">execute</span><span class="p">(</span>
+    <span class="sh">"</span><span class="s">INSERT INTO memory (goal, note) VALUES (?, ?)</span><span class="sh">"</span><span class="p">,</span>
+    <span class="p">(</span><span class="n">goal</span><span class="p">,</span> <span class="n">suggestion</span><span class="p">)</span>
+<span class="p">)</span>
+<span class="n">conn</span><span class="p">.</span><span class="nf">commit</span><span class="p">()</span>
+
+<span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="se">\n</span><span class="s">Agent suggestion:</span><span class="se">\n</span><span class="sh">"</span><span class="p">)</span>
+<span class="nf">print</span><span class="p">(</span><span class="n">suggestion</span><span class="p">)</span>
+
+<span class="n">conn</span><span class="p">.</span><span class="nf">close</span><span class="p">()</span>
+</code></pre></div></div>
+
+<h4 id="run-it-1">Run It</h4>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv run phase-b-memory-agent.py
+</code></pre></div></div>
+
+<h4 id="why-this-matters-2">Why This Matters</h4>
+
+<p>This is the point where the system starts to feel less like a stateless prompt and more like a persistent assistant.</p>
+
+<hr />
+
+<h3 id="phase-c">Phase C — Add a Real External Tool</h3>
+
+<p>Now we add a capability that allows the system to do something beyond thinking and remembering.</p>
+
+<p>For a safe introductory example, the tool will <strong>draft and simulate sending</strong> an email rather than actually sending one. That keeps the example simple while still showing the mechanics.</p>
+
+<h4 id="updated-stack-1">Updated Stack</h4>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Python
++
+LLM API
++
+agent loop
++
+SQLite memory
++
+tool execution
+</code></pre></div></div>
+
+<h4 id="architecture-2">Architecture</h4>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User Goal
+↓
+Agent Reasoning
+↓
+Draft Message
+↓
+Tool Call
+↓
+Stored Result
+</code></pre></div></div>
+
+<h4 id="runnable-example-2">Runnable Example</h4>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># /// script
+# dependencies = ["openai"]
+# ///
+</span>
+<span class="kn">import</span> <span class="n">sqlite3</span>
+<span class="kn">from</span> <span class="n">openai</span> <span class="kn">import</span> <span class="n">OpenAI</span>
+
+<span class="n">client</span> <span class="o">=</span> <span class="nc">OpenAI</span><span class="p">()</span>
+
+<span class="n">conn</span> <span class="o">=</span> <span class="n">sqlite3</span><span class="p">.</span><span class="nf">connect</span><span class="p">(</span><span class="sh">"</span><span class="s">agent_memory.db</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">cursor</span> <span class="o">=</span> <span class="n">conn</span><span class="p">.</span><span class="nf">cursor</span><span class="p">()</span>
+
+<span class="n">cursor</span><span class="p">.</span><span class="nf">execute</span><span class="p">(</span><span class="sh">"""</span><span class="s">
+CREATE TABLE IF NOT EXISTS memory (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    goal TEXT NOT NULL,
+    note TEXT NOT NULL
+)
+</span><span class="sh">"""</span><span class="p">)</span>
+<span class="n">conn</span><span class="p">.</span><span class="nf">commit</span><span class="p">()</span>
+
+
+<span class="k">def</span> <span class="nf">send_email</span><span class="p">(</span><span class="n">to</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">subject</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">body</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="se">\n</span><span class="s">--- EMAIL TOOL (SIMULATED) ---</span><span class="sh">"</span><span class="p">)</span>
+    <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="s">To:</span><span class="sh">"</span><span class="p">,</span> <span class="n">to</span><span class="p">)</span>
+    <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="s">Subject:</span><span class="sh">"</span><span class="p">,</span> <span class="n">subject</span><span class="p">)</span>
+    <span class="nf">print</span><span class="p">(</span><span class="n">body</span><span class="p">)</span>
+    <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="s">--- END EMAIL TOOL ---</span><span class="se">\n</span><span class="sh">"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="sa">f</span><span class="sh">"</span><span class="s">Simulated email sent to </span><span class="si">{</span><span class="n">to</span><span class="si">}</span><span class="s"> with subject </span><span class="sh">'</span><span class="si">{</span><span class="n">subject</span><span class="si">}</span><span class="sh">'"</span>
+
+
+<span class="n">goal</span> <span class="o">=</span> <span class="nf">input</span><span class="p">(</span><span class="sh">"</span><span class="s">Enter a goal for the agent: </span><span class="sh">"</span><span class="p">).</span><span class="nf">strip</span><span class="p">()</span>
+
+<span class="n">cursor</span><span class="p">.</span><span class="nf">execute</span><span class="p">(</span>
+    <span class="sh">"</span><span class="s">SELECT goal, note FROM memory ORDER BY id DESC LIMIT 5</span><span class="sh">"</span>
+<span class="p">)</span>
+<span class="n">recent_items</span> <span class="o">=</span> <span class="n">cursor</span><span class="p">.</span><span class="nf">fetchall</span><span class="p">()</span>
+
+<span class="n">recent_context</span> <span class="o">=</span> <span class="sh">"</span><span class="se">\n</span><span class="sh">"</span><span class="p">.</span><span class="nf">join</span><span class="p">(</span>
+    <span class="sa">f</span><span class="sh">"</span><span class="s">- Goal: </span><span class="si">{</span><span class="n">g</span><span class="si">}</span><span class="se">\n</span><span class="s">  Note: </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="sh">"</span> <span class="k">for</span> <span class="n">g</span><span class="p">,</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">recent_items</span>
+<span class="p">)</span> <span class="ow">or</span> <span class="sh">"</span><span class="s">No prior memory.</span><span class="sh">"</span>
+
+<span class="n">prompt</span> <span class="o">=</span> <span class="sa">f</span><span class="sh">"""</span><span class="s">
+You are a practical AI agent.
+
+Current goal:
+</span><span class="si">{</span><span class="n">goal</span><span class="si">}</span><span class="s">
+
+Recent memory:
+</span><span class="si">{</span><span class="n">recent_context</span><span class="si">}</span><span class="s">
+
+A tool is available:
+
+send_email(to, subject, body)
+
+If drafting an email would help move the goal forward, produce:
+TO: ...
+SUBJECT: ...
+BODY:
+</span><span class="gp">...</span>
+
+<span class="s">Otherwise, produce:
+NEXT_STEP: ...
+
+Be practical and concise.
+</span><span class="sh">"""</span>
+
+<span class="n">response</span> <span class="o">=</span> <span class="n">client</span><span class="p">.</span><span class="n">responses</span><span class="p">.</span><span class="nf">create</span><span class="p">(</span>
+    <span class="n">model</span><span class="o">=</span><span class="sh">"</span><span class="s">gpt-4.1</span><span class="sh">"</span><span class="p">,</span>
+    <span class="nb">input</span><span class="o">=</span><span class="n">prompt</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">decision</span> <span class="o">=</span> <span class="n">response</span><span class="p">.</span><span class="n">output_text</span><span class="p">.</span><span class="nf">strip</span><span class="p">()</span>
+<span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="se">\n</span><span class="s">Agent output:</span><span class="se">\n</span><span class="sh">"</span><span class="p">)</span>
+<span class="nf">print</span><span class="p">(</span><span class="n">decision</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">decision</span><span class="p">.</span><span class="nf">startswith</span><span class="p">(</span><span class="sh">"</span><span class="s">TO:</span><span class="sh">"</span><span class="p">):</span>
+    <span class="n">lines</span> <span class="o">=</span> <span class="n">decision</span><span class="p">.</span><span class="nf">splitlines</span><span class="p">()</span>
+    <span class="n">to</span> <span class="o">=</span> <span class="n">lines</span><span class="p">[</span><span class="mi">0</span><span class="p">].</span><span class="nf">replace</span><span class="p">(</span><span class="sh">"</span><span class="s">TO:</span><span class="sh">"</span><span class="p">,</span> <span class="sh">""</span><span class="p">).</span><span class="nf">strip</span><span class="p">()</span>
+    <span class="n">subject</span> <span class="o">=</span> <span class="n">lines</span><span class="p">[</span><span class="mi">1</span><span class="p">].</span><span class="nf">replace</span><span class="p">(</span><span class="sh">"</span><span class="s">SUBJECT:</span><span class="sh">"</span><span class="p">,</span> <span class="sh">""</span><span class="p">).</span><span class="nf">strip</span><span class="p">()</span>
+
+    <span class="n">body_lines</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">body_started</span> <span class="o">=</span> <span class="bp">False</span>
+    <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">lines</span><span class="p">[</span><span class="mi">2</span><span class="p">:]:</span>
+        <span class="k">if</span> <span class="n">line</span><span class="p">.</span><span class="nf">startswith</span><span class="p">(</span><span class="sh">"</span><span class="s">BODY:</span><span class="sh">"</span><span class="p">):</span>
+            <span class="n">body_started</span> <span class="o">=</span> <span class="bp">True</span>
+            <span class="n">body_lines</span><span class="p">.</span><span class="nf">append</span><span class="p">(</span><span class="n">line</span><span class="p">.</span><span class="nf">replace</span><span class="p">(</span><span class="sh">"</span><span class="s">BODY:</span><span class="sh">"</span><span class="p">,</span> <span class="sh">""</span><span class="p">).</span><span class="nf">lstrip</span><span class="p">())</span>
+        <span class="k">elif</span> <span class="n">body_started</span><span class="p">:</span>
+            <span class="n">body_lines</span><span class="p">.</span><span class="nf">append</span><span class="p">(</span><span class="n">line</span><span class="p">)</span>
+
+    <span class="n">body</span> <span class="o">=</span> <span class="sh">"</span><span class="se">\n</span><span class="sh">"</span><span class="p">.</span><span class="nf">join</span><span class="p">(</span><span class="n">body_lines</span><span class="p">).</span><span class="nf">strip</span><span class="p">()</span>
+    <span class="n">tool_result</span> <span class="o">=</span> <span class="nf">send_email</span><span class="p">(</span><span class="n">to</span><span class="p">,</span> <span class="n">subject</span><span class="p">,</span> <span class="n">body</span><span class="p">)</span>
+    <span class="n">note</span> <span class="o">=</span> <span class="sa">f</span><span class="sh">"</span><span class="si">{</span><span class="n">decision</span><span class="si">}</span><span class="se">\n\n</span><span class="s">Tool result: </span><span class="si">{</span><span class="n">tool_result</span><span class="si">}</span><span class="sh">"</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">note</span> <span class="o">=</span> <span class="n">decision</span>
+
+<span class="n">cursor</span><span class="p">.</span><span class="nf">execute</span><span class="p">(</span>
+    <span class="sh">"</span><span class="s">INSERT INTO memory (goal, note) VALUES (?, ?)</span><span class="sh">"</span><span class="p">,</span>
+    <span class="p">(</span><span class="n">goal</span><span class="p">,</span> <span class="n">note</span><span class="p">)</span>
+<span class="p">)</span>
+<span class="n">conn</span><span class="p">.</span><span class="nf">commit</span><span class="p">()</span>
+<span class="n">conn</span><span class="p">.</span><span class="nf">close</span><span class="p">()</span>
+</code></pre></div></div>
+
+<h4 id="run-it-2">Run It</h4>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv run phase-c-tool-agent.py
+</code></pre></div></div>
+
+<h4 id="why-this-matters-3">Why This Matters</h4>
+
+<p>At this point the system becomes an <strong>action-capable agent</strong>.</p>
+
+<p>The conceptual shift is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>LLM reasoning
+→ tool execution
+</code></pre></div></div>
+
+<p>That is the moment where the system stops being just a smart text generator and becomes something more operational.</p>
+
+<hr />
+
+<h3 id="phase-d">Phase D — Expand the System</h3>
+
+<p>Only after the single-agent version works reliably does it make sense to expand into a larger stack.</p>
+
+<p>Possible additions include:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>LangGraph → workflow orchestration
+CrewAI → specialized agent teams
+vector databases → richer memory
+web search tools → automated research
+approval gates → human review before actions
+</code></pre></div></div>
+
+<p>The architecture might evolve into:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User Interface
+↓
+Agent Framework
+↓
+Planner Agent
+↓
+Worker Agents
+↓
+Tools and APIs
+↓
+Persistent Memory
+</code></pre></div></div>
+
+<h4 id="why-this-build-order-is-important">Why This Build Order Is Important</h4>
+
+<p>Many people try to begin here:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>LangGraph
+CrewAI
+AutoGen
+vector DB
+search API
+browser tools
+email APIs
+</code></pre></div></div>
+
+<p>But a more realistic and durable path is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Python
++
+LLM
++
+one tool
+</code></pre></div></div>
+
+<p>Then grow the system gradually.</p>
+
+<h3 id="core-takeaway">Core Takeaway</h3>
+
+<p>Most strong agent stacks do not begin as giant systems. They begin small, prove one capability at a time, and expand only after each layer works.</p>
+
+<hr />
+
+<h2 id="final-thoughts">Final Thoughts</h2>
+
+<p>Agentic AI represents a shift from software that merely responds to software that can <strong>pursue goals, coordinate actions, and complete tasks</strong>.</p>
+
+<p>The most useful way to understand this space is not just through hype or tool lists, but through a layered view:</p>
+
+<ul>
+  <li>what agent systems exist</li>
+  <li>how the frameworks differ</li>
+  <li>how agent architecture works</li>
+  <li>where the stack actually lives</li>
+  <li>how to build a small version yourself</li>
+</ul>
+
+<p>This document is intended to grow over time and can later be reorganized for the best final narrative flow.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#agentic-ai" class="page__taxonomy-item p-category" rel="tag">agentic-ai</a><span class="sep">, </span>
+    
+      <a href="/tags/#agents" class="page__taxonomy-item p-category" rel="tag">agents</a><span class="sep">, </span>
+    
+      <a href="/tags/#ai" class="page__taxonomy-item p-category" rel="tag">ai</a><span class="sep">, </span>
+    
+      <a href="/tags/#automation" class="page__taxonomy-item p-category" rel="tag">automation</a><span class="sep">, </span>
+    
+      <a href="/tags/#python" class="page__taxonomy-item p-category" rel="tag">python</a><span class="sep">, </span>
+    
+      <a href="/tags/#software" class="page__taxonomy-item p-category" rel="tag">software</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#ai-chat-tools" class="page__taxonomy-item p-category" rel="tag">AI & Chat Tools</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-03-15T16:30:09+00:00">March 15, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Exploring+Agentic+AI+and+Building+a+Personal+Agent+Stack%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F15%2Fexploring-agentic-ai.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F15%2Fexploring-agentic-ai.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/03/15/exploring-agentic-ai.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Exploring+Agentic+AI+and+Building+a+Personal+Agent+Stack%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F15%2Fexploring-agentic-ai.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/03/14/Jekyll-Markdown-Syntax-Reference.html" class="pagination--pager" title="Jekyll Markdown Syntax Reference">Previous</a>
+    
+    
+      <a href="/2026/03/16/the-robocall-was-the-first-ai-most-people-met.html" class="pagination--pager" title="The Robocall Was the First AI Most People Met">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

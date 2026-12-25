@@ -1,0 +1,986 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Introduction to Playwright | Highland Services</title>
+<meta name="description" content="Playwright is a modern browser automation framework developed by Microsoft that allows developers to control Chromium, Firefox, and WebKit using a single API. While it is widely used for end-to-end testing, it is also…">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Introduction to Playwright">
+<meta property="og:url" content="https://pspowell.github.io/2026/03/13/introduction-to-playwright.html">
+
+
+  <meta property="og:description" content="Playwright is a modern browser automation framework developed by Microsoft that allows developers to control Chromium, Firefox, and WebKit using a single API. While it is widely used for end-to-end testing, it is also…">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Introduction to Playwright">
+  <meta name="twitter:description" content="Playwright is a modern browser automation framework developed by Microsoft that allows developers to control Chromium, Firefox, and WebKit using a single API. While it is widely used for end-to-end testing, it is also…">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/03/13/introduction-to-playwright.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-03-13T17:15:19+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/03/13/introduction-to-playwright.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Introduction to Playwright">
+    <meta itemprop="description" content="Playwright is a modern browser automation framework developed by Microsoft that allows developers to control Chromium, Firefox, and WebKit using a single API. While it is widely used for end-to-end testing, it is also…">
+    <meta itemprop="datePublished" content="2026-03-13T17:15:19+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/03/13/introduction-to-playwright.html" itemprop="url">Introduction to Playwright
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-03-13T17:15:19+00:00">March 13, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          3 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#official-playwright-documentation-and-examples">Official Playwright Documentation and Examples</a></li><li><a href="#playwright-github-repositories">Playwright GitHub Repositories</a></li><li><a href="#playwright-code-generation-tool">Playwright Code Generation Tool</a></li><li><a href="#community-example-repositories">Community Example Repositories</a></li><li><a href="#curated-playwright-resource-lists">Curated Playwright Resource Lists</a></li><li><a href="#why-playwright-is-useful-for-automation">Why Playwright Is Useful for Automation</a></li><li><a href="#example-basic-playwright-script">Example: Basic Playwright Script</a></li><li><a href="#advanced-trick-playwright--har-replay">Advanced Trick: Playwright + HAR Replay</a><ul><li><a href="#typical-workflow">Typical workflow</a></li><li><a href="#har-recording-example">HAR recording example</a></li><li><a href="#using-har-with-playwright">Using HAR with Playwright</a></li><li><a href="#using-har-analysis-to-generate-scripts">Using HAR Analysis to Generate Scripts</a></li></ul></li><li><a href="#next-steps">Next Steps</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>Playwright is a modern browser automation framework developed by Microsoft that allows developers to control Chromium, Firefox, and WebKit using a single API. While it is widely used for end-to-end testing, it is also extremely useful for automation workflows such as downloading reports, navigating authenticated websites, capturing screenshots, or performing scripted data collection.</p>
+
+<p>Compared to older tools like Selenium, Playwright tends to be faster, more reliable, and easier to script because it has built-in support for modern web features such as automatic waiting, download handling, and browser context isolation. It also includes powerful tools like <strong>code generation</strong>, which can record your interactions with a website and automatically generate working automation scripts.</p>
+
+<p>For practical automation tasks—such as logging into a website, exporting CSV files, renaming them, and saving them to structured directories—Playwright provides a clean and maintainable approach that behaves much like a real browser user.</p>
+
+<p>Below is a curated <strong>jump list of resources and examples</strong> to explore Playwright and learn how to build automation workflows.</p>
+
+<hr />
+
+<h2 id="official-playwright-documentation-and-examples">Official Playwright Documentation and Examples</h2>
+
+<ul>
+  <li>
+    <p><a href="https://playwright.dev/docs/examples">https://playwright.dev/docs/examples</a><br />
+Official Playwright examples covering login automation, screenshots, form automation, downloads, and multi-tab workflows.</p>
+  </li>
+  <li>
+    <p><a href="https://playwright.dev/showcase">https://playwright.dev/showcase</a><br />
+A showcase of companies and projects using Playwright in production.</p>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="playwright-github-repositories">Playwright GitHub Repositories</h2>
+
+<ul>
+  <li>
+    <p><a href="https://github.com/microsoft/playwright">https://github.com/microsoft/playwright</a><br />
+The main Playwright source repository.</p>
+  </li>
+  <li>
+    <p><a href="https://github.com/microsoft/playwright/tree/main/examples">https://github.com/microsoft/playwright/tree/main/examples</a><br />
+Example test suites demonstrating real Playwright workflows.</p>
+  </li>
+  <li>
+    <p><a href="https://github.com/microsoft/playwright-python/tree/main/examples">https://github.com/microsoft/playwright-python/tree/main/examples</a><br />
+Python-specific examples for browser automation and testing.</p>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="playwright-code-generation-tool">Playwright Code Generation Tool</h2>
+
+<p>Playwright includes a built-in recorder that generates scripts based on your browser actions.</p>
+
+<p>Example command:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>playwright codegen https://example.com
+</code></pre></div></div>
+
+<p>This opens a browser, records your interactions, and generates automation code automatically.</p>
+
+<hr />
+
+<h2 id="community-example-repositories">Community Example Repositories</h2>
+
+<ul>
+  <li>
+    <p><a href="https://github.com/checkly/playwright-examples">https://github.com/checkly/playwright-examples</a><br />
+A collection of practical Playwright automation examples.</p>
+  </li>
+  <li>
+    <p><a href="https://github.com/scrapy-plugins/scrapy-playwright">https://github.com/scrapy-plugins/scrapy-playwright</a><br />
+Demonstrates using Playwright with Scrapy for dynamic web scraping.</p>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="curated-playwright-resource-lists">Curated Playwright Resource Lists</h2>
+
+<ul>
+  <li><a href="https://github.com/mxschmitt/awesome-playwright">https://github.com/mxschmitt/awesome-playwright</a><br />
+A curated list of Playwright tutorials, tools, examples, and integrations.</li>
+</ul>
+
+<hr />
+
+<h2 id="why-playwright-is-useful-for-automation">Why Playwright Is Useful for Automation</h2>
+
+<p>Playwright is especially well suited for workflows that involve:</p>
+
+<ul>
+  <li>automated login sequences</li>
+  <li>downloading files such as CSV or PDF reports</li>
+  <li>navigating authenticated dashboards</li>
+  <li>taking screenshots or generating PDFs</li>
+  <li>automating repetitive browser tasks</li>
+  <li>testing complex web applications</li>
+</ul>
+
+<p>Because it controls a real browser and supports modern web APIs, Playwright can reliably automate workflows that would be difficult with simple HTTP scripts.</p>
+
+<hr />
+
+<h2 id="example-basic-playwright-script">Example: Basic Playwright Script</h2>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">from</span> <span class="n">playwright.sync_api</span> <span class="kn">import</span> <span class="n">sync_playwright</span>
+
+<span class="k">with</span> <span class="nf">sync_playwright</span><span class="p">()</span> <span class="k">as</span> <span class="n">p</span><span class="p">:</span>
+    <span class="n">browser</span> <span class="o">=</span> <span class="n">p</span><span class="p">.</span><span class="n">chromium</span><span class="p">.</span><span class="nf">launch</span><span class="p">()</span>
+    <span class="n">page</span> <span class="o">=</span> <span class="n">browser</span><span class="p">.</span><span class="nf">new_page</span><span class="p">()</span>
+    <span class="n">page</span><span class="p">.</span><span class="nf">goto</span><span class="p">(</span><span class="sh">"</span><span class="s">https://example.com</span><span class="sh">"</span><span class="p">)</span>
+    <span class="n">page</span><span class="p">.</span><span class="nf">screenshot</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="sh">"</span><span class="s">example.png</span><span class="sh">"</span><span class="p">)</span>
+    <span class="n">browser</span><span class="p">.</span><span class="nf">close</span><span class="p">()</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="advanced-trick-playwright--har-replay">Advanced Trick: Playwright + HAR Replay</h2>
+
+<p>A powerful technique for building automation quickly is combining <strong>Playwright with HAR (HTTP Archive) recordings</strong>. A HAR file records the network activity of a browser session, including API requests, responses, headers, and timing information.</p>
+
+<p>By analyzing or replaying HAR files, developers can understand the exact sequence of requests required to reproduce a workflow.</p>
+
+<h3 id="typical-workflow">Typical workflow</h3>
+
+<ol>
+  <li>Record a normal browser session using the <strong>Network tab</strong> in developer tools.</li>
+  <li>Export the session as a <strong>HAR file</strong>.</li>
+  <li>Analyze the requests to identify important API calls.</li>
+  <li>Use Playwright to reproduce the same actions automatically.</li>
+</ol>
+
+<p>This technique is especially useful when studying complex workflows such as:</p>
+
+<ul>
+  <li>exporting reports</li>
+  <li>submitting multi-step forms</li>
+  <li>navigating dashboards</li>
+  <li>interacting with authenticated applications</li>
+</ul>
+
+<h3 id="har-recording-example">HAR recording example</h3>
+
+<p>Open developer tools and record a session:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>F12 → Network → Preserve log → perform workflow → Save all as HAR
+</code></pre></div></div>
+
+<h3 id="using-har-with-playwright">Using HAR with Playwright</h3>
+
+<p>Playwright can load HAR recordings and use them for <strong>request routing or replay</strong>.</p>
+
+<p>Example:</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">from</span> <span class="n">playwright.sync_api</span> <span class="kn">import</span> <span class="n">sync_playwright</span>
+
+<span class="k">with</span> <span class="nf">sync_playwright</span><span class="p">()</span> <span class="k">as</span> <span class="n">p</span><span class="p">:</span>
+    <span class="n">browser</span> <span class="o">=</span> <span class="n">p</span><span class="p">.</span><span class="n">chromium</span><span class="p">.</span><span class="nf">launch</span><span class="p">()</span>
+    <span class="n">context</span> <span class="o">=</span> <span class="n">browser</span><span class="p">.</span><span class="nf">new_context</span><span class="p">()</span>
+
+    <span class="c1"># Replay network responses from a HAR file
+</span>    <span class="n">context</span><span class="p">.</span><span class="nf">route_from_har</span><span class="p">(</span><span class="sh">"</span><span class="s">session.har</span><span class="sh">"</span><span class="p">)</span>
+
+    <span class="n">page</span> <span class="o">=</span> <span class="n">context</span><span class="p">.</span><span class="nf">new_page</span><span class="p">()</span>
+    <span class="n">page</span><span class="p">.</span><span class="nf">goto</span><span class="p">(</span><span class="sh">"</span><span class="s">https://example.com</span><span class="sh">"</span><span class="p">)</span>
+
+    <span class="n">browser</span><span class="p">.</span><span class="nf">close</span><span class="p">()</span>
+</code></pre></div></div>
+
+<p>This allows developers to:</p>
+
+<ul>
+  <li>simulate backend responses</li>
+  <li>replay previously captured workflows</li>
+  <li>debug automation scripts</li>
+  <li>build tests without requiring live servers</li>
+</ul>
+
+<h3 id="using-har-analysis-to-generate-scripts">Using HAR Analysis to Generate Scripts</h3>
+
+<p>An additional technique is to use AI or scripting tools to <strong>analyze HAR files and extract the workflow timeline</strong>, then convert that into Playwright steps.</p>
+
+<p>For example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>User action
+↓
+API request
+↓
+Server response
+↓
+File download
+</code></pre></div></div>
+
+<p>From that sequence, a Playwright script can be constructed that reproduces the same process automatically.</p>
+
+<p>This approach can significantly speed up automation development when working with large or complex web applications.</p>
+
+<hr />
+
+<h2 id="next-steps">Next Steps</h2>
+
+<p>A typical learning path for Playwright is:</p>
+
+<ol>
+  <li>Run <strong>Playwright codegen</strong> to record a workflow.</li>
+  <li>Review and clean up the generated script.</li>
+  <li>Add automation logic such as file downloads or data extraction.</li>
+  <li>Integrate the script into scheduled automation tasks.</li>
+</ol>
+
+<p>With a small amount of scripting, Playwright can become a powerful tool for automating routine browser workflows.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#automation" class="page__taxonomy-item p-category" rel="tag">automation</a><span class="sep">, </span>
+    
+      <a href="/tags/#browser-automation" class="page__taxonomy-item p-category" rel="tag">browser-automation</a><span class="sep">, </span>
+    
+      <a href="/tags/#playwright" class="page__taxonomy-item p-category" rel="tag">playwright</a><span class="sep">, </span>
+    
+      <a href="/tags/#python" class="page__taxonomy-item p-category" rel="tag">python</a><span class="sep">, </span>
+    
+      <a href="/tags/#testing" class="page__taxonomy-item p-category" rel="tag">testing</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-03-13T17:15:19+00:00">March 13, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Introduction+to+Playwright%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F13%2Fintroduction-to-playwright.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F13%2Fintroduction-to-playwright.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/03/13/introduction-to-playwright.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Introduction+to+Playwright%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F13%2Fintroduction-to-playwright.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/recipes/fudgy-bourbon-balls/" class="pagination--pager" title="Fudgy Bourbon Balls (Classic Christmas)">Previous</a>
+    
+    
+      <a href="/2026/03/14/Jekyll-Markdown-Syntax-Reference.html" class="pagination--pager" title="Jekyll Markdown Syntax Reference">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

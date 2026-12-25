@@ -1,0 +1,845 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Fixing Date Taken/Modified on Google Takeout Photos with ExifTool | Highland Services</title>
+<meta name="description" content="When you export photos from Google Takeout, each image file is accompanied by a .json sidecar file containing metadata - including the original photoTakenTime - but the image itself (especially PNGs) often has no…">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Fixing Date Taken/Modified on Google Takeout Photos with ExifTool">
+<meta property="og:url" content="https://pspowell.github.io/2026/09/14/fix-google-takeout-photo-dates.html">
+
+
+  <meta property="og:description" content="When you export photos from Google Takeout, each image file is accompanied by a .json sidecar file containing metadata - including the original photoTakenTime - but the image itself (especially PNGs) often has no…">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Fixing Date Taken/Modified on Google Takeout Photos with ExifTool">
+  <meta name="twitter:description" content="When you export photos from Google Takeout, each image file is accompanied by a .json sidecar file containing metadata - including the original photoTakenTime - but the image itself (especially PNGs) often has no…">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/09/14/fix-google-takeout-photo-dates.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-09-14T13:13:27+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/09/14/fix-google-takeout-photo-dates.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Fixing Date Taken/Modified on Google Takeout Photos with ExifTool">
+    <meta itemprop="description" content="When you export photos from Google Takeout, each image file is accompanied by a .json sidecar file containing metadata - including the original photoTakenTime - but the image itself (especially PNGs) often has no…">
+    <meta itemprop="datePublished" content="2026-09-14T13:13:27+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/09/14/fix-google-takeout-photo-dates.html" itemprop="url">Fixing Date Taken/Modified on Google Takeout Photos with ExifTool
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-09-14T13:13:27+00:00">September 14, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          3 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#why-exiftool">Why ExifTool</a></li><li><a href="#steps">Steps</a><ul><li><a href="#1-install-exiftool">1. Install ExifTool</a></li><li><a href="#2-keep-json-and-photo-pairs-together">2. Keep JSON and photo pairs together</a></li><li><a href="#3-run-exiftool-on-the-folder">3. Run ExifTool on the folder</a></li><li><a href="#4-verify-a-sample">4. Verify a sample</a></li><li><a href="#5-optional-batch-script-for-large-libraries">5. Optional: batch script for large libraries</a></li></ul></li><li><a href="#notes">Notes</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>When you export photos from Google Takeout, each image file is accompanied by a <code class="language-plaintext highlighter-rouge">.json</code> sidecar file containing metadata - including the original <code class="language-plaintext highlighter-rouge">photoTakenTime</code> - but the image itself (especially PNGs) often has no embedded date. This means Windows shows the wrong “Date taken” or “Date modified,” and files sort incorrectly.</p>
+
+<p>The fix: use <strong>ExifTool</strong> to read the timestamp out of each JSON sidecar and write it into both the image’s EXIF data and the filesystem’s date fields.</p>
+
+<h2 id="why-exiftool">Why ExifTool</h2>
+
+<p>Google’s Takeout JSON sidecars contain a <code class="language-plaintext highlighter-rouge">photoTakenTime.timestamp</code> field (Unix epoch seconds, UTC). ExifTool can read that value directly out of the JSON and write it into the image’s <code class="language-plaintext highlighter-rouge">DateTimeOriginal</code> EXIF tag, as well as set the file’s Windows “Date Modified” field to match.</p>
+
+<h2 id="steps">Steps</h2>
+
+<h3 id="1-install-exiftool">1. Install ExifTool</h3>
+
+<p>Download the Windows executable from <a href="https://exiftool.org">exiftool.org</a> (the “Windows Executable” zip). Rename <code class="language-plaintext highlighter-rouge">exiftool(-k).exe</code> to <code class="language-plaintext highlighter-rouge">exiftool.exe</code> and place it somewhere on your PATH, e.g. <code class="language-plaintext highlighter-rouge">C:\Dev\tools\</code>.</p>
+
+<p>Alternatively, install via a package manager:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">winget</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nx">oliverbetz.exiftool</span><span class="w">
+</span><span class="c"># or</span><span class="w">
+</span><span class="n">choco</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nx">exiftool</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="2-keep-json-and-photo-pairs-together">2. Keep JSON and photo pairs together</h3>
+
+<p>Google Takeout names each sidecar <code class="language-plaintext highlighter-rouge">&lt;imagefilename&gt;.supplemental-metadata.json</code> (e.g. <code class="language-plaintext highlighter-rouge">IMG_1234.jpg.supplemental-metadata.json</code> for <code class="language-plaintext highlighter-rouge">IMG_1234.jpg</code>). Make sure each photo still sits next to its matching sidecar - don’t rename files before running ExifTool, since it matches JSON to image by filename.</p>
+
+<h3 id="3-run-exiftool-on-the-folder">3. Run ExifTool on the folder</h3>
+
+<p>In PowerShell, <code class="language-plaintext highlighter-rouge">cd</code> into the folder and run:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">exiftool</span><span class="w"> </span><span class="nt">-r</span><span class="w"> </span><span class="nt">-ext</span><span class="w"> </span><span class="nx">jpg</span><span class="w"> </span><span class="nt">-ext</span><span class="w"> </span><span class="nx">jpeg</span><span class="w"> </span><span class="nt">-d</span><span class="w"> </span><span class="o">%</span><span class="nx">s</span><span class="w"> </span><span class="nt">-tagsfromfile</span><span class="w"> </span><span class="s2">"%d%f.%e.supplemental-metadata.json"</span><span class="w"> </span><span class="s2">"-DateTimeOriginal&lt;PhotoTakenTimeTimestamp"</span><span class="w"> </span><span class="s2">"-FileModifyDate&lt;PhotoTakenTimeTimestamp"</span><span class="w"> </span><span class="nt">-overwrite_original</span><span class="w"> </span><span class="o">.</span><span class="w">
+</span></code></pre></div></div>
+
+<p>What each piece does:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">-tagsfromfile "%d%f.%e.supplemental-metadata.json"</code> pairs each image with its sidecar. <code class="language-plaintext highlighter-rouge">%d</code> is the directory, <code class="language-plaintext highlighter-rouge">%f</code> the filename without extension, <code class="language-plaintext highlighter-rouge">%e</code> the extension - this is the option that actually understands per-file substitution and can parse a JSON sidecar as its source (a plain <code class="language-plaintext highlighter-rouge">-json=</code> argument does not do this substitution).</li>
+  <li><code class="language-plaintext highlighter-rouge">-d %s</code> tells ExifTool that a bare number coming from the source should be interpreted as Unix epoch seconds. This is required - without it, ExifTool tries to read the raw digits as a formatted date string and fails (e.g. a “Month ‘43’ out of range” error).</li>
+  <li><code class="language-plaintext highlighter-rouge">-DateTimeOriginal&lt;PhotoTakenTimeTimestamp</code> writes the converted timestamp into the image’s EXIF date-taken field.</li>
+  <li><code class="language-plaintext highlighter-rouge">-FileModifyDate&lt;PhotoTakenTimeTimestamp</code> sets the actual filesystem “Date modified” timestamp - this is a real file attribute, not embedded metadata, and gets set directly.</li>
+  <li><code class="language-plaintext highlighter-rouge">-r</code> recurses into subfolders; <code class="language-plaintext highlighter-rouge">-overwrite_original</code> writes changes in place without keeping <code class="language-plaintext highlighter-rouge">_original</code> backup copies.</li>
+</ul>
+
+<p>For PNGs, which don’t reliably carry EXIF, use <code class="language-plaintext highlighter-rouge">XMP:DateCreated</code> instead of <code class="language-plaintext highlighter-rouge">DateTimeOriginal</code>:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">exiftool</span><span class="w"> </span><span class="nt">-r</span><span class="w"> </span><span class="nt">-ext</span><span class="w"> </span><span class="nx">png</span><span class="w"> </span><span class="nt">-d</span><span class="w"> </span><span class="o">%</span><span class="nx">s</span><span class="w"> </span><span class="nt">-tagsfromfile</span><span class="w"> </span><span class="s2">"%d%f.%e.supplemental-metadata.json"</span><span class="w"> </span><span class="s2">"-XMP:DateCreated&lt;PhotoTakenTimeTimestamp"</span><span class="w"> </span><span class="s2">"-FileModifyDate&lt;PhotoTakenTimeTimestamp"</span><span class="w"> </span><span class="nt">-overwrite_original</span><span class="w"> </span><span class="o">.</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="4-verify-a-sample">4. Verify a sample</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">exiftool</span><span class="w"> </span><span class="nt">-DateTimeOriginal</span><span class="w"> </span><span class="nt">-FileModifyDate</span><span class="w"> </span><span class="nx">IMG_1234.jpg</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Compare the output against the <code class="language-plaintext highlighter-rouge">photoTakenTime.timestamp</code> in the matching <code class="language-plaintext highlighter-rouge">.supplemental-metadata.json</code> file to confirm it matches. Google’s timestamp is UTC epoch seconds; ExifTool converts it to your local system’s date/time formatting, so double-check the value looks sane.</p>
+
+<h3 id="5-optional-batch-script-for-large-libraries">5. Optional: batch script for large libraries</h3>
+
+<p>For thousands of files across many albums, wrap the ExifTool commands above in a PowerShell script that runs both the JPEG/TIFF pass and the PNG pass, with a <code class="language-plaintext highlighter-rouge">-DryRun</code> mode (writing to <code class="language-plaintext highlighter-rouge">*_TEST.*</code> copies first instead of overwriting originals) to confirm the dates land correctly before committing. Also worth logging any files where no matching sidecar was found - Google sometimes truncates long filenames when generating the JSON sidecar, which breaks the automatic pairing and needs a manual fix-up.</p>
+
+<h2 id="notes">Notes</h2>
+
+<ul>
+  <li><strong>PNG limitation</strong>: PNGs don’t natively support EXIF the way JPEGs do. The reliable fix for Windows purposes is <code class="language-plaintext highlighter-rouge">FileModifyDate</code>, since that’s the field Explorer’s date columns actually reflect for PNGs.</li>
+  <li><strong>Don’t use the <code class="language-plaintext highlighter-rouge">#</code> modifier here</strong>: it’s tempting to add <code class="language-plaintext highlighter-rouge">#</code> to the destination tag (e.g. <code class="language-plaintext highlighter-rouge">-DateTimeOriginal&lt;PhotoTakenTimeTimestamp#</code>) to force a “raw value” write, but that’s the wrong tool for epoch conversion - it skips ExifTool’s date parsing entirely and writes the raw digits as if they were already a formatted date, producing invalid results. Use <code class="language-plaintext highlighter-rouge">-d %s</code> instead.</li>
+  <li><strong>Alternative tool</strong>: <a href="https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper"><code class="language-plaintext highlighter-rouge">google-photos-takeout-helper</code></a> (npm/GitHub) automates this entire JSON to EXIF and filesystem-date process across a full Takeout export, including fixing mismatched filenames. Worth using instead of hand-rolling matching logic for a large library.</li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#exiftool" class="page__taxonomy-item p-category" rel="tag">exiftool</a><span class="sep">, </span>
+    
+      <a href="/tags/#google-takeout" class="page__taxonomy-item p-category" rel="tag">google-takeout</a><span class="sep">, </span>
+    
+      <a href="/tags/#photos" class="page__taxonomy-item p-category" rel="tag">photos</a><span class="sep">, </span>
+    
+      <a href="/tags/#powershell" class="page__taxonomy-item p-category" rel="tag">powershell</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows" class="page__taxonomy-item p-category" rel="tag">windows</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#windows-pc-help" class="page__taxonomy-item p-category" rel="tag">Windows & PC Help</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-09-14T13:13:27+00:00">September 14, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Fixing+Date+Taken%2FModified+on+Google+Takeout+Photos+with+ExifTool%20https%3A%2F%2Fpspowell.github.io%2F2026%2F09%2F14%2Ffix-google-takeout-photo-dates.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F09%2F14%2Ffix-google-takeout-photo-dates.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/09/14/fix-google-takeout-photo-dates.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Fixing+Date+Taken%2FModified+on+Google+Takeout+Photos+with+ExifTool%20https%3A%2F%2Fpspowell.github.io%2F2026%2F09%2F14%2Ffix-google-takeout-photo-dates.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/08/23/charred-corn-syrup.html" class="pagination--pager" title="Charred Corn Syrup">Previous</a>
+    
+    
+      <a href="/2026/09/14/exiftool-user-guide.html" class="pagination--pager" title="ExifTool User Guide">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

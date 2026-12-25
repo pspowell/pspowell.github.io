@@ -1,0 +1,1031 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Fidelity Import Classification Table (Machine-Friendly) | Highland Services</title>
+<meta name="description" content="This document provides a machine-friendly mapping table of common Fidelity activity/action strings to import handling groups for your Python → GnuCash pipeline.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Fidelity Import Classification Table (Machine-Friendly)">
+<meta property="og:url" content="https://pspowell.github.io/2026/03/05/fidelity-import-classification-table.html">
+
+
+  <meta property="og:description" content="This document provides a machine-friendly mapping table of common Fidelity activity/action strings to import handling groups for your Python → GnuCash pipeline.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Fidelity Import Classification Table (Machine-Friendly)">
+  <meta name="twitter:description" content="This document provides a machine-friendly mapping table of common Fidelity activity/action strings to import handling groups for your Python → GnuCash pipeline.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/03/05/fidelity-import-classification-table.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-03-05T14:11:37+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/03/05/fidelity-import-classification-table.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Fidelity Import Classification Table (Machine-Friendly)">
+    <meta itemprop="description" content="This document provides a machine-friendly mapping table of common Fidelity activity/action strings to import handling groups for your Python → GnuCash pipeline.">
+    <meta itemprop="datePublished" content="2026-03-05T14:11:37+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/03/05/fidelity-import-classification-table.html" itemprop="url">Fidelity Import Classification Table (Machine-Friendly)
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-03-05T14:11:37+00:00">March 5, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          3 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#purpose">Purpose</a></li><li><a href="#normalization-rules">Normalization Rules</a></li><li><a href="#policy-groups">Policy Groups</a></li><li><a href="#machine-friendly-mapping-python-dict">Machine-Friendly Mapping (Python dict)</a></li><li><a href="#keyword-regex-fallbacks">Keyword / Regex Fallbacks</a></li><li><a href="#how-the-importer-should-use-the-group">How the Importer Should Use the Group</a></li><li><a href="#extension-points">Extension Points</a></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="purpose">Purpose</h2>
+
+<p>This document provides a <strong>machine-friendly mapping table</strong> of common Fidelity activity/action strings to import handling groups for your Python → GnuCash pipeline.</p>
+
+<p>It is designed to be:</p>
+
+<ul>
+  <li>copy/pasteable into code</li>
+  <li>easy to extend</li>
+  <li>resilient to minor wording differences via normalization rules</li>
+</ul>
+
+<hr />
+
+<h2 id="normalization-rules">Normalization Rules</h2>
+
+<p>Before matching, the importer should:</p>
+
+<ol>
+  <li>Trim whitespace</li>
+  <li>Convert to uppercase</li>
+  <li>Collapse internal whitespace to single spaces</li>
+  <li>Optionally remove punctuation (commas, periods) when matching</li>
+  <li>Match by:
+    <ul>
+      <li>exact key</li>
+      <li>then keyword/regex fallbacks</li>
+    </ul>
+  </li>
+</ol>
+
+<p>Pseudo:</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">norm</span><span class="p">(</span><span class="n">s</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="p">(</span><span class="n">s</span> <span class="ow">or</span> <span class="sh">""</span><span class="p">).</span><span class="nf">strip</span><span class="p">().</span><span class="nf">upper</span><span class="p">()</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="sh">"</span><span class="s"> </span><span class="sh">"</span><span class="p">.</span><span class="nf">join</span><span class="p">(</span><span class="n">s</span><span class="p">.</span><span class="nf">split</span><span class="p">())</span>
+    <span class="k">return</span> <span class="n">s</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="policy-groups">Policy Groups</h2>
+
+<p>Each action maps to a group plus metadata that tells the importer what to do.</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">INCOME_DIVIDEND</code></li>
+  <li><code class="language-plaintext highlighter-rouge">INCOME_INTEREST</code></li>
+  <li><code class="language-plaintext highlighter-rouge">INCOME_CAPGAIN_DIST</code></li>
+  <li><code class="language-plaintext highlighter-rouge">REINVEST_DIVIDEND</code></li>
+  <li><code class="language-plaintext highlighter-rouge">REINVEST_CAPGAIN</code></li>
+  <li><code class="language-plaintext highlighter-rouge">BUY</code></li>
+  <li><code class="language-plaintext highlighter-rouge">SELL</code></li>
+  <li><code class="language-plaintext highlighter-rouge">TRANSFER_INTERNAL</code></li>
+  <li><code class="language-plaintext highlighter-rouge">TRANSFER_EXTERNAL_IN</code></li>
+  <li><code class="language-plaintext highlighter-rouge">TRANSFER_EXTERNAL_OUT</code></li>
+  <li><code class="language-plaintext highlighter-rouge">ACAT_IN</code></li>
+  <li><code class="language-plaintext highlighter-rouge">ACAT_OUT</code></li>
+  <li><code class="language-plaintext highlighter-rouge">FEE</code></li>
+  <li><code class="language-plaintext highlighter-rouge">TAX_WITHHOLDING</code></li>
+  <li><code class="language-plaintext highlighter-rouge">CORP_SPLIT</code></li>
+  <li><code class="language-plaintext highlighter-rouge">CORP_MERGER</code></li>
+  <li><code class="language-plaintext highlighter-rouge">CORP_SPINOFF</code></li>
+  <li><code class="language-plaintext highlighter-rouge">ADJUSTMENT</code></li>
+  <li><code class="language-plaintext highlighter-rouge">UNKNOWN</code></li>
+</ul>
+
+<hr />
+
+<h2 id="machine-friendly-mapping-python-dict">Machine-Friendly Mapping (Python dict)</h2>
+
+<p>Use this as your first-pass classifier (exact/normalized matches).</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">FIDELITY_ACTION_MAP</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="c1"># --- Income: Dividends / Distributions ---
+</span>    <span class="sh">"</span><span class="s">DIVIDEND</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_DIVIDEND</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Dividends</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">DIVIDEND RECEIVED</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_DIVIDEND</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Dividends</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">ORDINARY DIVIDEND</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_DIVIDEND</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Dividends</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">QUALIFIED DIVIDEND</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_DIVIDEND</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Dividends</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">NON-QUALIFIED DIVIDEND</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_DIVIDEND</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Dividends</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">DIVIDEND (ORDINARY)</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_DIVIDEND</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Dividends</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">DIVIDEND (QUALIFIED)</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_DIVIDEND</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Dividends</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># Capital gain distributions (funds/ETFs)
+</span>    <span class="sh">"</span><span class="s">LONG TERM CAPITAL GAIN DISTRIBUTION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_CAPGAIN_DIST</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Capital Gains</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">SHORT TERM CAPITAL GAIN DISTRIBUTION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_CAPGAIN_DIST</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Capital Gains</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">CAPITAL GAIN DISTRIBUTION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_CAPGAIN_DIST</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Capital Gains</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">LT CAP GAIN DISTRIBUTION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_CAPGAIN_DIST</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Capital Gains</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">ST CAP GAIN DISTRIBUTION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_CAPGAIN_DIST</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Capital Gains</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- Income: Interest ---
+</span>    <span class="sh">"</span><span class="s">INTEREST</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_INTEREST</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Interest</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">MONEY MARKET INTEREST</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_INTEREST</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Interest</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">CREDIT INTEREST</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">INCOME_INTEREST</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">income_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Income:Investment Income:Interest</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- Reinvestment ---
+</span>    <span class="sh">"</span><span class="s">REINVEST DIVIDEND</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">REINVEST_DIVIDEND</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">DIVIDEND REINVESTMENT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">REINVEST_DIVIDEND</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">REINVESTMENT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">REINVEST_DIVIDEND</span><span class="sh">"</span><span class="p">},</span>  <span class="c1"># generic, often dividend
+</span>    <span class="sh">"</span><span class="s">REINVEST</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">REINVEST_DIVIDEND</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="sh">"</span><span class="s">CAPITAL GAIN REINVESTMENT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">REINVEST_CAPGAIN</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">REINVEST CAPITAL GAIN</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">REINVEST_CAPGAIN</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- Buys / Sells ---
+</span>    <span class="sh">"</span><span class="s">BUY</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">BUY</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">YOU BOUGHT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">BUY</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">PURCHASE</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">BUY</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">AUTOMATIC INVESTMENT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">BUY</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">OPENING TRANSACTION BUY</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">BUY</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="sh">"</span><span class="s">SELL</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">SELL</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">YOU SOLD</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">SELL</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">REDEMPTION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">SELL</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">CLOSE POSITION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">SELL</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- Fees ---
+</span>    <span class="sh">"</span><span class="s">FEE</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">FEE</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">expense_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Expenses:Investment Expenses:Fees</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">SERVICE FEE</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">FEE</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">expense_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Expenses:Investment Expenses:Fees</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">ACCOUNT FEE</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">FEE</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">expense_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Expenses:Investment Expenses:Fees</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">COMMISSION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">FEE</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">expense_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Expenses:Investment Expenses:Commissions</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">REGULATORY FEE</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">FEE</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">expense_account</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">Expenses:Investment Expenses:Fees</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- Taxes / Withholding (often for dividends in taxable accounts) ---
+</span>    <span class="sh">"</span><span class="s">TAX WITHHOLDING</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TAX_WITHHOLDING</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">FEDERAL TAX WITHHELD</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TAX_WITHHOLDING</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">STATE TAX WITHHELD</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TAX_WITHHOLDING</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">BACKUP WITHHOLDING</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TAX_WITHHOLDING</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- Internal transfers (journal between Fidelity sub-accounts) ---
+</span>    <span class="sh">"</span><span class="s">JOURNAL</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_INTERNAL</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">INTERNAL TRANSFER</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_INTERNAL</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">TRANSFER</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_INTERNAL</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- External cash movements (bank ↔ brokerage) ---
+</span>    <span class="sh">"</span><span class="s">DEPOSIT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_EXTERNAL_IN</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">CASH RECEIVED</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_EXTERNAL_IN</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">CONTRIBUTION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_EXTERNAL_IN</span><span class="sh">"</span><span class="p">},</span>  <span class="c1"># may be IRA contribution depending on account type
+</span>
+    <span class="sh">"</span><span class="s">WITHDRAWAL</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_EXTERNAL_OUT</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">CASH DISBURSEMENT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_EXTERNAL_OUT</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">DISTRIBUTION</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">TRANSFER_EXTERNAL_OUT</span><span class="sh">"</span><span class="p">},</span>  <span class="c1"># may be IRA distribution depending on account type
+</span>
+    <span class="c1"># --- ACAT / TOA (Transfers of Assets) ---
+</span>    <span class="sh">"</span><span class="s">ACAT RECEIVE</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ACAT_IN</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">TRANSFER OF ASSETS ACAT RECEIVE</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ACAT_IN</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">TOA ACAT RECEIVE</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ACAT_IN</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="sh">"</span><span class="s">ACAT DELIVER</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ACAT_OUT</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">TRANSFER OF ASSETS ACAT DELIVER</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ACAT_OUT</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">TOA ACAT DELIVER</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ACAT_OUT</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- Corporate actions ---
+</span>    <span class="sh">"</span><span class="s">STOCK SPLIT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">CORP_SPLIT</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">REVERSE SPLIT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">CORP_SPLIT</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">MERGER</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">CORP_MERGER</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">SPINOFF</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">CORP_SPINOFF</span><span class="sh">"</span><span class="p">},</span>
+
+    <span class="c1"># --- Adjustments / catch-alls ---
+</span>    <span class="sh">"</span><span class="s">ADJUSTMENT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ADJUSTMENT</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">CASH ADJUSTMENT</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ADJUSTMENT</span><span class="sh">"</span><span class="p">},</span>
+    <span class="sh">"</span><span class="s">MISCELLANEOUS</span><span class="sh">"</span><span class="p">:</span> <span class="p">{</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">ADJUSTMENT</span><span class="sh">"</span><span class="p">},</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="keyword-regex-fallbacks">Keyword / Regex Fallbacks</h2>
+
+<p>After the dict match, apply fallbacks. This helps when Fidelity wording varies.</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">FALLBACK_RULES</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="c1"># order matters
+</span>    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bACAT\b.*\bRECEIVE\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">ACAT_IN</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bACAT\b.*\bDELIVER\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">ACAT_OUT</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bTRANSFER OF ASSETS\b.*\bRECEIVE\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">ACAT_IN</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bTRANSFER OF ASSETS\b.*\bDELIVER\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">ACAT_OUT</span><span class="sh">"</span><span class="p">),</span>
+
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bDIVIDEND\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">INCOME_DIVIDEND</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bINTEREST\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">INCOME_INTEREST</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bCAPITAL GAIN\b.*\bDISTRIBUTION\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">INCOME_CAPGAIN_DIST</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bREINVEST\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">REINVEST_DIVIDEND</span><span class="sh">"</span><span class="p">),</span>
+
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bYOU BOUGHT\b|\bBUY\b|\bPURCHASE\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">BUY</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bYOU SOLD\b|\bSELL\b|\bREDEMPTION\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">SELL</span><span class="sh">"</span><span class="p">),</span>
+
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bFEE\b|\bCOMMISSION\b|\bREGULATORY\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">FEE</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bTAX\b.*\bWITHHOLD\b|\bBACKUP WITHHOLD\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">TAX_WITHHOLDING</span><span class="sh">"</span><span class="p">),</span>
+
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bDEPOSIT\b|\bCASH RECEIVED\b|\bCONTRIBUTION\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">TRANSFER_EXTERNAL_IN</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bWITHDRAW\b|\bDISTRIBUTION\b|\bDISBURSEMENT\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">TRANSFER_EXTERNAL_OUT</span><span class="sh">"</span><span class="p">),</span>
+
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bSPLIT\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">CORP_SPLIT</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bMERGER\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">CORP_MERGER</span><span class="sh">"</span><span class="p">),</span>
+    <span class="p">(</span><span class="sa">r</span><span class="sh">"</span><span class="s">\bSPINOFF\b|\bSPIN-OFF\b</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">CORP_SPINOFF</span><span class="sh">"</span><span class="p">),</span>
+<span class="p">]</span>
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="how-the-importer-should-use-the-group">How the Importer Should Use the Group</h2>
+
+<p>Recommended handling by group:</p>
+
+<ul>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">INCOME_*</code><br />
+Credit income, debit brokerage cash (or directly to security if statement shows immediate reinvestment).</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">REINVEST_*</code><br />
+Create (a) income leg and (b) buy leg. If you only have one line item, synthesize the missing leg.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">BUY</code> / <code class="language-plaintext highlighter-rouge">SELL</code><br />
+Use cash account as the counter-account, and record shares in the security account.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">ACAT_*</code><br />
+Record as asset transfer between brokerages/accounts. <strong>No income. No gain/loss.</strong> Preserve basis when available.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">TRANSFER_EXTERNAL_*</code><br />
+Record movement between brokerage cash and external account (Bank/Checking, etc.).</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">FEE</code><br />
+Debit expense account, credit brokerage cash.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">TAX_WITHHOLDING</code><br />
+Treat as expense (or tax) reducing cash; link to the related dividend when possible.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">CORP_*</code><br />
+Share quantity adjustments. No income. Often requires custom logic (ratio, new CUSIP, etc.).</p>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="extension-points">Extension Points</h2>
+
+<ol>
+  <li>Add new strings observed in your exports into <code class="language-plaintext highlighter-rouge">FIDELITY_ACTION_MAP</code>.</li>
+  <li>Add broker-specific variants into fallback rules.</li>
+  <li>Emit an <code class="language-plaintext highlighter-rouge">unknown_actions.csv</code> report when no rule matches so you can iteratively improve coverage.</li>
+</ol>
+
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#fidelity" class="page__taxonomy-item p-category" rel="tag">fidelity</a><span class="sep">, </span>
+    
+      <a href="/tags/#finance" class="page__taxonomy-item p-category" rel="tag">finance</a><span class="sep">, </span>
+    
+      <a href="/tags/#gnucash" class="page__taxonomy-item p-category" rel="tag">gnucash</a><span class="sep">, </span>
+    
+      <a href="/tags/#imports" class="page__taxonomy-item p-category" rel="tag">imports</a><span class="sep">, </span>
+    
+      <a href="/tags/#mapping" class="page__taxonomy-item p-category" rel="tag">mapping</a><span class="sep">, </span>
+    
+      <a href="/tags/#python" class="page__taxonomy-item p-category" rel="tag">python</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-03-05T14:11:37+00:00">March 5, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Fidelity+Import+Classification+Table+%28Machine-Friendly%29%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Ffidelity-import-classification-table.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Ffidelity-import-classification-table.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/03/05/fidelity-import-classification-table.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Fidelity+Import+Classification+Table+%28Machine-Friendly%29%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F05%2Ffidelity-import-classification-table.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/03/05/chat-policy-block.html" class="pagination--pager" title="Chat Policy Block — Investment Account Handling">Previous</a>
+    
+    
+      <a href="/2026/03/05/fidelity-transaction-import-policy.html" class="pagination--pager" title="Fidelity Transaction Import Policy (Rollup Model)">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

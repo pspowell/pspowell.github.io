@@ -1,0 +1,1000 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>PowerShell + VS Code Starter Repos with Git, Debug, and Linting | Highland Services</title>
+<meta name="description" content="Here are two ready-to-clone PowerShell development starters for Windows 11 and VS Code. Both include Git integration, PSScriptAnalyzer, Pester, and pre-wired debugging configurations.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="PowerShell + VS Code Starter Repos with Git, Debug, and Linting">
+<meta property="og:url" content="https://pspowell.github.io/2025/11/01/PowerShell-VSCode-Starter.html">
+
+
+  <meta property="og:description" content="Here are two ready-to-clone PowerShell development starters for Windows 11 and VS Code. Both include Git integration, PSScriptAnalyzer, Pester, and pre-wired debugging configurations.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="PowerShell + VS Code Starter Repos with Git, Debug, and Linting">
+  <meta name="twitter:description" content="Here are two ready-to-clone PowerShell development starters for Windows 11 and VS Code. Both include Git integration, PSScriptAnalyzer, Pester, and pre-wired debugging configurations.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2025/11/01/PowerShell-VSCode-Starter.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-11-01T12:31:01+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2025/11/01/PowerShell-VSCode-Starter.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="PowerShell + VS Code Starter Repos with Git, Debug, and Linting">
+    <meta itemprop="description" content="Here are two ready-to-clone PowerShell development starters for Windows 11 and VS Code. Both include Git integration, PSScriptAnalyzer, Pester, and pre-wired debugging configurations.">
+    <meta itemprop="datePublished" content="2025-11-01T12:31:01+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2025/11/01/PowerShell-VSCode-Starter.html" itemprop="url">PowerShell + VS Code Starter Repos with Git, Debug, and Linting
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-11-01T12:31:01+00:00">November 1, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          2 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#overview">Overview</a></li><li><a href="#️-vs-code--powershell-setup">⚙️ VS Code + PowerShell Setup</a><ul><li><a href="#install-the-essentials">Install the essentials</a></li><li><a href="#recommended-vs-code-extensions">Recommended VS Code extensions</a></li></ul></li><li><a href="#-git-configuration">🧠 Git Configuration</a></li><li><a href="#-powershell-developer-modules">🧩 PowerShell Developer Modules</a></li><li><a href="#-project-structure-module-version">🧱 Project Structure (Module Version)</a></li><li><a href="#-in-editor-intelligence">🧭 In-Editor Intelligence</a></li><li><a href="#-key-vs-code-settings">🧰 Key VS Code Settings</a></li><li><a href="#-quick-start">🚀 Quick Start</a></li><li><a href="#-signing-commits-optional">🪪 Signing Commits (Optional)</a></li><li><a href="#-daily-workflow">✅ Daily Workflow</a></li><li><a href="#-download-links">📦 Download Links</a></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="overview">Overview</h2>
+
+<p>Here are two <strong>ready-to-clone PowerShell development starters</strong> for Windows 11 and VS Code.<br />
+Both include Git integration, PSScriptAnalyzer, Pester, and pre-wired debugging configurations.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>Download</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Module Scaffold</strong></td>
+      <td><a href="/assets/PowerShellModuleStarter-PrestonPowell.zip">PowerShellModuleStarter-PrestonPowell.zip</a></td>
+      <td>Full PowerShell module structure with manifest (<code class="language-plaintext highlighter-rouge">.psd1</code>, <code class="language-plaintext highlighter-rouge">.psm1</code>), <code class="language-plaintext highlighter-rouge">public/</code> and <code class="language-plaintext highlighter-rouge">private/</code> folders, and tests.</td>
+    </tr>
+    <tr>
+      <td><strong>Scripts-Only Scaffold</strong></td>
+      <td><a href="/assets/PowerShellScriptsStarter-PrestonPowell.zip">PowerShellScriptsStarter-PrestonPowell.zip</a></td>
+      <td>Lightweight script workspace — no module manifest, perfect for utilities and admin scripts.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="️-vs-code--powershell-setup">⚙️ VS Code + PowerShell Setup</h2>
+
+<h3 id="install-the-essentials">Install the essentials</h3>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># PowerShell 7</span><span class="w">
+</span><span class="n">winget</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">--id</span><span class="w"> </span><span class="nx">Microsoft.Powershell</span><span class="w"> </span><span class="nt">--source</span><span class="w"> </span><span class="nx">winget</span><span class="w">
+
+</span><span class="c"># Git for Windows</span><span class="w">
+</span><span class="n">winget</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">--id</span><span class="w"> </span><span class="nx">Git.Git</span><span class="w"> </span><span class="nt">--source</span><span class="w"> </span><span class="nx">winget</span><span class="w">
+
+</span><span class="c"># VS Code</span><span class="w">
+</span><span class="n">winget</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">--id</span><span class="w"> </span><span class="nx">Microsoft.VisualStudioCode</span><span class="w"> </span><span class="nt">--source</span><span class="w"> </span><span class="nx">winget</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="recommended-vs-code-extensions">Recommended VS Code extensions</h3>
+<ul>
+  <li><strong>PowerShell</strong> (Microsoft) – language service, IntelliSense, debugger</li>
+  <li><strong>GitLens</strong> – blame annotations, hovers, CodeLens, and repo history</li>
+  <li><strong>Pester Test Explorer</strong> – test runner integration</li>
+  <li><em>(Optional)</em> <strong>Markdown All in One</strong> and <strong>EditorConfig</strong></li>
+</ul>
+
+<hr />
+
+<h2 id="-git-configuration">🧠 Git Configuration</h2>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config <span class="nt">--global</span> user.name  <span class="s2">"Preston Powell"</span>
+git config <span class="nt">--global</span> user.email <span class="s2">"you@example.com"</span>
+git config <span class="nt">--global</span> init.defaultBranch main
+git config <span class="nt">--global</span> core.autocrlf <span class="nb">true</span>
+</code></pre></div></div>
+
+<p>Generate an SSH key for GitHub:</p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ssh-keygen <span class="nt">-t</span> ed25519 <span class="nt">-C</span> <span class="s2">"you@example.com"</span>
+<span class="nb">type</span> <span class="nv">$env</span>:USERPROFILE<span class="se">\.</span>ssh<span class="se">\i</span>d_ed25519.pub
+</code></pre></div></div>
+<p>Add the printed key under <strong>GitHub → Settings → SSH and GPG keys</strong>.</p>
+
+<hr />
+
+<h2 id="-powershell-developer-modules">🧩 PowerShell Developer Modules</h2>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">Set-ExecutionPolicy</span><span class="w"> </span><span class="nt">-Scope</span><span class="w"> </span><span class="nx">CurrentUser</span><span class="w"> </span><span class="nx">RemoteSigned</span><span class="w"> </span><span class="nt">-Force</span><span class="w">
+</span><span class="n">Install-Module</span><span class="w"> </span><span class="nx">PSScriptAnalyzer</span><span class="w"> </span><span class="nt">-Scope</span><span class="w"> </span><span class="nx">CurrentUser</span><span class="w"> </span><span class="nt">-Force</span><span class="w">
+</span><span class="n">Install-Module</span><span class="w"> </span><span class="nx">Pester</span><span class="w"> </span><span class="nt">-Scope</span><span class="w"> </span><span class="nx">CurrentUser</span><span class="w"> </span><span class="nt">-Force</span><span class="w">
+</span><span class="n">Install-Module</span><span class="w"> </span><span class="nx">PSReadLine</span><span class="w"> </span><span class="nt">-Scope</span><span class="w"> </span><span class="nx">CurrentUser</span><span class="w"> </span><span class="nt">-Force</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="-project-structure-module-version">🧱 Project Structure (Module Version)</h2>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>MyPowerShellProject/
+├─ .vscode/
+│  ├─ launch.json
+│  └─ tasks.json
+├─ src/
+│  ├─ MyModule.psd1
+│  ├─ MyModule.psm1
+│  ├─ public/
+│  │  └─ Get-Greeting.ps1
+│  └─ private/
+├─ tests/
+│  └─ MyModule.Tests.ps1
+├─ PSScriptAnalyzerSettings.psd1
+├─ .editorconfig
+├─ .gitattributes
+├─ .gitignore
+└─ README.md
+</code></pre></div></div>
+
+<p>Run tests:</p>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">Invoke-Pester</span><span class="w"> </span><span class="nt">-Path</span><span class="w"> </span><span class="nx">tests</span><span class="w"> </span><span class="nt">-Output</span><span class="w"> </span><span class="nx">Detailed</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="-in-editor-intelligence">🧭 In-Editor Intelligence</h2>
+
+<p><strong>Blame annotations (GitLens)</strong><br />
+→ See who changed each line and when (<code class="language-plaintext highlighter-rouge">Ctrl+Shift+P → GitLens: Toggle Line Blame</code>).</p>
+
+<p><strong>Hover tooltips</strong><br />
+→ Hover a symbol for PowerShell docs, or a line for Git commit info.</p>
+
+<p><strong>CodeLens</strong><br />
+→ Inline annotations above functions showing references, tests, and authorship.</p>
+
+<p><strong>Inline diff / history</strong><br />
+→ <code class="language-plaintext highlighter-rouge">Alt+L</code> shows line history; <code class="language-plaintext highlighter-rouge">Alt+D</code> shows diff with previous revision.</p>
+
+<hr />
+
+<h2 id="-key-vs-code-settings">🧰 Key VS Code Settings</h2>
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
+  </span><span class="nl">"powershell.powerShellDefaultVersion"</span><span class="p">:</span><span class="w"> </span><span class="s2">"PowerShell"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"powershell.codeLens.enable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"powershell.scriptAnalysis.enable"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"gitlens.currentLine.enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"gitlens.lineBlame.annotations.enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"editor.formatOnSave"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"editor.renderLineHighlight"</span><span class="p">:</span><span class="w"> </span><span class="s2">"gutter"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"files.eol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"</span><span class="se">\r\n</span><span class="s2">"</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="-quick-start">🚀 Quick Start</h2>
+
+<ol>
+  <li><strong>Download</strong> a ZIP from <code class="language-plaintext highlighter-rouge">/assets/</code> and extract it.</li>
+  <li><strong>Open in VS Code</strong> (<code class="language-plaintext highlighter-rouge">code .</code>).</li>
+  <li>Run:
+    <div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">pwsh</span><span class="w"> </span><span class="nt">-NoProfile</span><span class="w"> </span><span class="nt">-Command</span><span class="w"> </span><span class="s2">"Install-Module PSScriptAnalyzer,Pester -Scope CurrentUser -Force"</span><span class="w">
+</span></code></pre></div>    </div>
+  </li>
+  <li>Run tests:
+    <div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">Invoke-Pester</span><span class="w"> </span><span class="nt">-Path</span><span class="w"> </span><span class="nx">tests</span><span class="w"> </span><span class="nt">-Output</span><span class="w"> </span><span class="nx">Detailed</span><span class="w">
+</span></code></pre></div>    </div>
+  </li>
+  <li>Optionally initialize Git:
+    <div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">.</span><span class="n">\bootstrap.ps1</span><span class="w"> </span><span class="nt">-UserName</span><span class="w"> </span><span class="s2">"Preston Powell"</span><span class="w"> </span><span class="nt">-UserEmail</span><span class="w"> </span><span class="s2">"you@example.com"</span><span class="w">
+</span></code></pre></div>    </div>
+  </li>
+</ol>
+
+<hr />
+
+<h2 id="-signing-commits-optional">🪪 Signing Commits (Optional)</h2>
+
+<p>Generate a GPG key:</p>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gpg</span><span class="w"> </span><span class="nt">--full-generate-key</span><span class="w">
+</span><span class="n">gpg</span><span class="w"> </span><span class="nt">--list-secret-keys</span><span class="w"> </span><span class="nt">--keyid-format</span><span class="w"> </span><span class="nx">LONG</span><span class="w">
+</span><span class="n">git</span><span class="w"> </span><span class="nx">config</span><span class="w"> </span><span class="nt">--global</span><span class="w"> </span><span class="nx">user.signingkey</span><span class="w"> </span><span class="err">&lt;</span><span class="nx">KEYID</span><span class="err">&gt;</span><span class="w">
+</span><span class="n">git</span><span class="w"> </span><span class="nx">config</span><span class="w"> </span><span class="nt">--global</span><span class="w"> </span><span class="nx">commit.gpgsign</span><span class="w"> </span><span class="nx">true</span><span class="w">
+</span></code></pre></div></div>
+<p>Export public key for GitHub:</p>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gpg</span><span class="w"> </span><span class="nt">--armor</span><span class="w"> </span><span class="nt">--export</span><span class="w"> </span><span class="nx">you</span><span class="err">@</span><span class="nx">example.com</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="-daily-workflow">✅ Daily Workflow</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Task</th>
+      <th>Command</th>
+      <th>Shortcut</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Run current script</td>
+      <td>F5</td>
+      <td>Debug start</td>
+    </tr>
+    <tr>
+      <td>Toggle blame</td>
+      <td>Ctrl + Shift + P → GitLens</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Run tests</td>
+      <td>Ctrl + Shift +B</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Format code</td>
+      <td>Ctrl + S (auto) or “Format task”</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>Commit &amp; push</td>
+      <td>Source Control panel</td>
+      <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="-download-links">📦 Download Links</h2>
+
+<ul>
+  <li><a href="/assets/PowerShellModuleStarter-PrestonPowell.zip">Module Starter ZIP</a></li>
+  <li><a href="/assets/PowerShellScriptsStarter-PrestonPowell.zip">Scripts-Only Starter ZIP</a></li>
+</ul>
+
+<hr />
+
+<p><em>Created November 2025 by Preston Powell — a complete PowerShell + VS Code development foundation.</em></p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#git" class="page__taxonomy-item p-category" rel="tag">Git</a><span class="sep">, </span>
+    
+      <a href="/tags/#pester" class="page__taxonomy-item p-category" rel="tag">Pester</a><span class="sep">, </span>
+    
+      <a href="/tags/#powershell" class="page__taxonomy-item p-category" rel="tag">PowerShell</a><span class="sep">, </span>
+    
+      <a href="/tags/#scriptanalyzer" class="page__taxonomy-item p-category" rel="tag">ScriptAnalyzer</a><span class="sep">, </span>
+    
+      <a href="/tags/#vscode" class="page__taxonomy-item p-category" rel="tag">VSCode</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-11-01T12:31:01+00:00">November 1, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=PowerShell+%2B+VS+Code+Starter+Repos+with+Git%2C+Debug%2C+and+Linting%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F01%2FPowerShell-VSCode-Starter.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F01%2FPowerShell-VSCode-Starter.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2025/11/01/PowerShell-VSCode-Starter.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=PowerShell+%2B+VS+Code+Starter+Repos+with+Git%2C+Debug%2C+and+Linting%20https%3A%2F%2Fpspowell.github.io%2F2025%2F11%2F01%2FPowerShell-VSCode-Starter.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/10/31/covered-calls-and-market-crashes.html" class="pagination--pager" title="What Happens to a Covered Call if the Market Crashes">Previous</a>
+    
+    
+      <a href="/2025/11/03/Toggle-Start-FullScreen.html" class="pagination--pager" title="Toggle Windows Start Full-Screen Mode with PowerShell">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

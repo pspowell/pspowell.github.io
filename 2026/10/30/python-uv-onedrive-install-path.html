@@ -1,0 +1,1464 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Python + uv + OneDrive: full install &amp; setup (Windows 11) | Highland Services</title>
+<meta name="description" content="This guide assumes Windows 11 + PowerShell.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Python + uv + OneDrive: full install &amp; setup (Windows 11)">
+<meta property="og:url" content="https://pspowell.github.io/2026/10/30/python-uv-onedrive-install-path.html">
+
+
+  <meta property="og:description" content="This guide assumes Windows 11 + PowerShell.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Python + uv + OneDrive: full install &amp; setup (Windows 11)">
+  <meta name="twitter:description" content="This guide assumes Windows 11 + PowerShell.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/10/30/python-uv-onedrive-install-path.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-10-30T07:46:54+00:00">
+
+
+
+  <meta property="article:modified_time" content="2026-10-29T00:00:00+00:00">
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/10/30/python-uv-onedrive-install-path.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Python + uv + OneDrive: full install &amp; setup (Windows 11)">
+    <meta itemprop="description" content="This guide assumes Windows 11 + PowerShell.">
+    <meta itemprop="datePublished" content="2026-10-30T07:46:54+00:00">
+    <meta itemprop="dateModified" content="2026-10-29T00:00:00+00:00">
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/10/30/python-uv-onedrive-install-path.html" itemprop="url">Python + uv + OneDrive: full install &amp; setup (Windows 11)
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-10-30T07:46:54+00:00">October 30, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          14 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#goals">Goals</a></li><li><a href="#reset">Quick setup: one script</a><ul><li><a href="#run-reset">Run it</a></li><li><a href="#reset-drive">Choosing the drive</a></li><li><a href="#after-reset">After it finishes</a></li></ul></li><li><a href="#manual-setup">Manual setup</a><ul><li><a href="#recommended-folder-layout">Recommended folder layout</a></li></ul></li><li><a href="#step-1-install-uv">Step 1 — Install uv</a><ul><li><a href="#option-a-install-uv-with-winget">Option A: Install uv with WinGet</a></li><li><a href="#option-b-install-uv-with-astrals-powershell-installer">Option B: Install uv with Astral’s PowerShell installer</a></li></ul></li><li><a href="#step-2-configure-uv-python-install-dir">Step 2 — Configure uv to install Python in C:\Dev\uv-python</a><ul><li><a href="#create-directories">2.1 Create the directories</a></li><li><a href="#set-persistent-env-vars">2.2 Set persistent env vars (User scope)</a></li><li><a href="#confirm-env-vars">2.3 Confirm they’re loaded</a></li></ul></li><li><a href="#step-3-install-python-with-uv">Step 3 — Install Python with uv (and verify the path)</a></li><li><a href="#step-4-update-path">Step 4 — Update PATH so python shims work everywhere</a><ul><li><a href="#update-shell">4.1 Add uv shims to PATH automatically</a></li><li><a href="#force-replace-shim">4.2 If you get “Executable already exists … not managed by uv”</a></li></ul></li><li><a href="#step-5-onedrive-project-external-venv">Step 5 — OneDrive project with an external venv</a><ul><li><a href="#init-project">5.1 Init the project</a></li><li><a href="#external-venv">5.2 Put the venv outside OneDrive</a></li></ul></li><li><a href="#workflows">Workflows</a><ul><li><a href="#quick-script">Quick script session</a></li><li><a href="#maintained-tool">Maintained tool session</a></li><li><a href="#profile-helper">Optional: set the venv path automatically from the folder name</a></li></ul></li><li><a href="#upgrading">Upgrading</a><ul><li><a href="#upgrade-python">Python patch releases</a></li><li><a href="#upgrade-minor">New minor versions</a></li><li><a href="#upgrade-uv">uv itself</a></li></ul></li><li><a href="#troubleshooting">Troubleshooting</a><ul><li><a href="#python-installed-into-appdata">Python installed into AppData instead of C:\Dev\uv-python</a></li><li><a href="#local-bin-warning-persists">.local\bin warning persists</a></li><li><a href="#where-prints-nothing">where python prints nothing</a></li><li><a href="#app-control-blocked">“An Application Control policy has blocked this file” (os error 4551)</a></li></ul></li><li><a href="#references">References</a><ul><li><a href="#uv-options">uv commands and options used here</a></li></ul></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="goals">Goals</h2>
+
+<p>You want:</p>
+
+<ul>
+  <li>Your <strong>project files</strong> (code, <code class="language-plaintext highlighter-rouge">pyproject.toml</code>, docs) in <strong>OneDrive</strong> for sync/backup.</li>
+  <li>Your <strong>virtual environment</strong> and <strong>caches</strong> <em>outside</em> OneDrive (to avoid sync thrash, file-locking, long paths, and “sync pending” headaches).</li>
+  <li><code class="language-plaintext highlighter-rouge">uv</code> to manage <strong>Python installs</strong> and <strong>dependencies</strong>, with installs landing in <code class="language-plaintext highlighter-rouge">C:\Dev\uv-python</code> (or D: if desired).</li>
+</ul>
+
+<p>This guide assumes <strong>Windows 11 + PowerShell</strong>.</p>
+
+<hr />
+
+<h2 id="reset">Quick setup: one script</h2>
+
+<p>The fastest way to get this setup is one PowerShell script. It works on a fresh PC, and on one that already has Python from several sources (python.org installers, the Microsoft Store, an older uv setup, stray PATH entries): it wipes those and starts clean, which is usually faster than untangling them.</p>
+
+<p><strong>Script:</strong> <a href="/assets/Reset-UvPython.ps1">Reset-UvPython.ps1</a></p>
+
+<p>It removes every Python it can find, then does the manual steps further down for you:</p>
+
+<ol>
+  <li><strong>Inventory:</strong> lists python.org installs and the <code class="language-plaintext highlighter-rouge">py</code> launcher, Store/MSIX Python packages, uv-managed Pythons, shims in <code class="language-plaintext highlighter-rouge">.local\bin</code>, leftover folders, and Python entries on PATH.</li>
+  <li><strong>Remove:</strong> runs each installer’s own uninstaller, removes Store packages, runs <code class="language-plaintext highlighter-rouge">uv python uninstall --all</code>, deletes leftover folders (<code class="language-plaintext highlighter-rouge">%LOCALAPPDATA%\Programs\Python</code>, <code class="language-plaintext highlighter-rouge">%APPDATA%\Python</code>, the pip cache, uv’s AppData Python folder), empties <code class="language-plaintext highlighter-rouge">C:\Dev\venvs</code>, and cleans PATH. It also clears <code class="language-plaintext highlighter-rouge">PYTHONHOME</code> and <code class="language-plaintext highlighter-rouge">PYTHONPATH</code> if they’re set.</li>
+  <li><strong>Install:</strong> asks which drive should hold the <code class="language-plaintext highlighter-rouge">Dev</code> folder (only if you have more than one fixed drive), installs uv if needed, sets <code class="language-plaintext highlighter-rouge">UV_PYTHON_INSTALL_DIR</code> and <code class="language-plaintext highlighter-rouge">UV_CACHE_DIR</code>, then installs the latest stable Python (or the version you pass with <code class="language-plaintext highlighter-rouge">-Version</code>) and runs <code class="language-plaintext highlighter-rouge">uv python update-shell</code>.</li>
+</ol>
+
+<p>At the end it checks whether Windows blocks uv’s <code class="language-plaintext highlighter-rouge">python3.&lt;minor&gt;.exe</code> launcher. If it does, the script prints the PATH fix from <a href="#app-control-blocked">Troubleshooting</a>.</p>
+
+<p>It does <strong>not</strong> touch your project folders, Anaconda/Miniconda (it only reports them), or Python that’s bundled inside other apps.</p>
+
+<h3 id="run-reset">Run it</h3>
+
+<p>Download the script (it lands in your Downloads folder), then run it from PowerShell. Use <strong>Run as administrator</strong> if any Python was installed “for all users”:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cd</span><span class="w"> </span><span class="s2">"</span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">USERPROFILE</span><span class="s2">\Downloads"</span><span class="w">
+</span><span class="n">Unblock-File</span><span class="w"> </span><span class="o">.</span><span class="nx">\Reset-UvPython.ps1</span><span class="w">                       </span><span class="c"># clears the "downloaded from internet" flag</span><span class="w">
+</span><span class="n">powershell</span><span class="w"> </span><span class="nt">-ExecutionPolicy</span><span class="w"> </span><span class="nx">Bypass</span><span class="w"> </span><span class="nt">-File</span><span class="w"> </span><span class="o">.</span><span class="nx">\Reset-UvPython.ps1</span><span class="w"> </span><span class="nt">-DryRun</span><span class="w">   </span><span class="c"># preview only</span><span class="w">
+</span><span class="n">powershell</span><span class="w"> </span><span class="nt">-ExecutionPolicy</span><span class="w"> </span><span class="nx">Bypass</span><span class="w"> </span><span class="nt">-File</span><span class="w"> </span><span class="o">.</span><span class="nx">\Reset-UvPython.ps1</span><span class="w">           </span><span class="c"># do it (asks you to type YES)</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Options:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Default</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-Version</code></td>
+      <td>latest stable</td>
+      <td>Pin a specific version instead, e.g. <code class="language-plaintext highlighter-rouge">-Version 3.13</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-DevRoot</code></td>
+      <td>ask (see below)</td>
+      <td>Root for <code class="language-plaintext highlighter-rouge">uv-python</code>, <code class="language-plaintext highlighter-rouge">uv-cache</code>, <code class="language-plaintext highlighter-rouge">venvs</code>, e.g. <code class="language-plaintext highlighter-rouge">D:\Dev</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-KeepVenvs</code></td>
+      <td>off</td>
+      <td>Don’t empty <code class="language-plaintext highlighter-rouge">C:\Dev\venvs</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-DryRun</code></td>
+      <td>off</td>
+      <td>Show what would happen, change nothing</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-Force</code></td>
+      <td>off</td>
+      <td>Skip the prompts: YES and drive choice (uses the default drive)</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="reset-drive">Choosing the drive</h3>
+
+<p>If you don’t pass <code class="language-plaintext highlighter-rouge">-DevRoot</code> and the PC has more than one fixed drive, the script lists them with their free space and asks which one should hold the <code class="language-plaintext highlighter-rouge">Dev</code> folder:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>== Which drive should hold the Dev folder?
+   1) C:  Windows           112.4 GB free of 475.8 GB  [system, has \Dev, default]
+   2) D:  Data              801.0 GB free of 931.5 GB
+   Enter a number, or press Enter for C:
+</code></pre></div></div>
+
+<p>The default is the drive that already has a <code class="language-plaintext highlighter-rouge">\Dev</code> folder, or <code class="language-plaintext highlighter-rouge">C:</code> if none does. With one fixed drive, it uses <code class="language-plaintext highlighter-rouge">C:\Dev</code> without asking. Everything in this article that says <code class="language-plaintext highlighter-rouge">C:\Dev</code> then means <code class="language-plaintext highlighter-rouge">&lt;drive&gt;:\Dev</code>. The script sets <code class="language-plaintext highlighter-rouge">UV_PYTHON_INSTALL_DIR</code> and <code class="language-plaintext highlighter-rouge">UV_CACHE_DIR</code> to match, and you use the same drive for <code class="language-plaintext highlighter-rouge">UV_PROJECT_ENVIRONMENT</code> and the <code class="language-plaintext highlighter-rouge">uvenv</code> helper.</p>
+
+<p>If you move to a different drive, the script creates nothing on the old drive. It removes the old uv Python install and cache (wherever <code class="language-plaintext highlighter-rouge">UV_PYTHON_INSTALL_DIR</code> and <code class="language-plaintext highlighter-rouge">UV_CACHE_DIR</code> pointed) and empties the old <code class="language-plaintext highlighter-rouge">venvs</code> folder (unless you pass <code class="language-plaintext highlighter-rouge">-KeepVenvs</code>). It deletes the old <code class="language-plaintext highlighter-rouge">Dev</code> folder only if that leaves it empty. Projects and anything else there are kept; move those yourself.</p>
+
+<h3 id="after-reset">After it finishes</h3>
+
+<ol>
+  <li>Open a <strong>new</strong> PowerShell window and run the check the script prints at the end (e.g. <code class="language-plaintext highlighter-rouge">python3.14 --version</code>).</li>
+  <li>In <strong>Settings &gt; Apps &gt; Advanced app settings &gt; App execution aliases</strong>, turn off <code class="language-plaintext highlighter-rouge">python.exe</code> and <code class="language-plaintext highlighter-rouge">python3.exe</code> (App Installer) so typing <code class="language-plaintext highlighter-rouge">python</code> doesn’t open the Microsoft Store.</li>
+  <li>Rebuild each project’s venv: set <code class="language-plaintext highlighter-rouge">UV_PROJECT_ENVIRONMENT</code>, then run <code class="language-plaintext highlighter-rouge">uv sync</code>.</li>
+  <li>If you use uv tools, rebuild them: <code class="language-plaintext highlighter-rouge">uv tool upgrade --all --reinstall</code>.</li>
+</ol>
+
+<blockquote>
+  <p>Always run <code class="language-plaintext highlighter-rouge">-DryRun</code> first. If an uninstaller fails, the script says so. Remove that entry from <strong>Settings &gt; Apps</strong> and re-run.</p>
+</blockquote>
+
+<hr />
+
+<p>Prefer to do it by hand, or want to know exactly what the script sets up? The manual steps follow. After either route, see <a href="#workflows">Workflows</a> for day-to-day use.</p>
+
+<hr />
+
+<h2 id="manual-setup">Manual setup</h2>
+
+<h3 id="recommended-folder-layout">Recommended folder layout</h3>
+
+<p>Keep the <em>project</em> in OneDrive, but keep the <em>venv + caches + Python installs</em> in a local, non-synced location.</p>
+
+<p>Example:</p>
+
+<ul>
+  <li><strong>Project (synced):</strong>
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">C:\Users\&lt;you&gt;\OneDrive\Projects\myapp\</code></li>
+    </ul>
+  </li>
+  <li><strong>Virtualenv root (NOT synced):</strong>
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">C:\Dev\venvs\</code></li>
+    </ul>
+  </li>
+  <li><strong>uv cache (NOT synced):</strong>
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">C:\Dev\uv-cache\</code></li>
+    </ul>
+  </li>
+  <li><strong>uv managed Python installs (NOT synced):</strong>
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">C:\Dev\uv-python\</code></li>
+    </ul>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="step-1-install-uv">Step 1 — Install uv</h2>
+
+<h3 id="option-a-install-uv-with-winget">Option A: Install uv with WinGet</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">winget</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">--id</span><span class="o">=</span><span class="n">astral-sh.uv</span><span class="w"> </span><span class="nt">-e</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="option-b-install-uv-with-astrals-powershell-installer">Option B: Install uv with Astral’s PowerShell installer</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">powershell</span><span class="w"> </span><span class="nt">-ExecutionPolicy</span><span class="w"> </span><span class="nx">ByPass</span><span class="w"> </span><span class="nt">-c</span><span class="w"> </span><span class="s2">"irm https://astral.sh/uv/install.ps1 | iex"</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Verify:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nt">--version</span><span class="w">
+</span><span class="n">uvx</span><span class="w"> </span><span class="nt">--version</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="step-2-configure-uv-python-install-dir">Step 2 — Configure uv to install Python in C:\Dev\uv-python</h2>
+
+<p><strong>Do this BEFORE running <code class="language-plaintext highlighter-rouge">uv python install ...</code>.</strong></p>
+
+<h3 id="create-directories">2.1 Create the directories</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">New-Item</span><span class="w"> </span><span class="nt">-ItemType</span><span class="w"> </span><span class="nx">Directory</span><span class="w"> </span><span class="nt">-Force</span><span class="w"> </span><span class="nx">C:\Dev\uv-python</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">Out-Null</span><span class="w">
+</span><span class="nx">New-Item</span><span class="w"> </span><span class="nt">-ItemType</span><span class="w"> </span><span class="nx">Directory</span><span class="w"> </span><span class="nt">-Force</span><span class="w"> </span><span class="nx">C:\Dev\uv-cache</span><span class="w">  </span><span class="o">|</span><span class="w"> </span><span class="n">Out-Null</span><span class="w">
+</span><span class="nx">New-Item</span><span class="w"> </span><span class="nt">-ItemType</span><span class="w"> </span><span class="nx">Directory</span><span class="w"> </span><span class="nt">-Force</span><span class="w"> </span><span class="nx">C:\Dev\venvs</span><span class="w">     </span><span class="o">|</span><span class="w"> </span><span class="n">Out-Null</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="set-persistent-env-vars">2.2 Set persistent env vars (User scope)</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">[</span><span class="n">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">"UV_PYTHON_INSTALL_DIR"</span><span class="p">,</span><span class="w"> </span><span class="s2">"C:\Dev\uv-python"</span><span class="p">,</span><span class="w"> </span><span class="s2">"User"</span><span class="p">)</span><span class="w">
+</span><span class="p">[</span><span class="n">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">"UV_CACHE_DIR"</span><span class="p">,</span><span class="w">          </span><span class="s2">"C:\Dev\uv-cache"</span><span class="p">,</span><span class="w">  </span><span class="s2">"User"</span><span class="p">)</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Then <strong>close PowerShell and open a new window</strong> so the variables are loaded.</p>
+
+<h3 id="confirm-env-vars">2.3 Confirm they’re loaded</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">echo</span><span class="w"> </span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PYTHON_INSTALL_DIR</span><span class="w">
+</span><span class="n">echo</span><span class="w"> </span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_CACHE_DIR</span><span class="w">
+</span></code></pre></div></div>
+
+<p>You should see:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">C:\Dev\uv-python</code></li>
+  <li><code class="language-plaintext highlighter-rouge">C:\Dev\uv-cache</code></li>
+</ul>
+
+<blockquote>
+  <p>If you’re in the middle of a session and don’t want to restart, set session vars too:</p>
+
+  <div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PYTHON_INSTALL_DIR</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"C:\Dev\uv-python"</span><span class="w">
+</span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_CACHE_DIR</span><span class="w">          </span><span class="o">=</span><span class="w"> </span><span class="s2">"C:\Dev\uv-cache"</span><span class="w">
+</span></code></pre></div>  </div>
+</blockquote>
+
+<hr />
+
+<h2 id="step-3-install-python-with-uv">Step 3 — Install Python with uv (and verify the path)</h2>
+
+<p>Install the latest stable Python:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">install</span><span class="w">
+</span></code></pre></div></div>
+
+<p>With no version, uv installs the newest stable CPython it knows about, so this article doesn’t go stale as new versions ship. To pin a specific version instead, name it: <code class="language-plaintext highlighter-rouge">uv python install 3.13</code>. You can install several side by side.</p>
+
+<blockquote>
+  <p>Run this outside any project folder. If the current folder has a <code class="language-plaintext highlighter-rouge">.python-version</code> file, uv installs that version instead.</p>
+</blockquote>
+
+<p>Verify it landed in <code class="language-plaintext highlighter-rouge">C:\Dev\uv-python</code>:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">list</span><span class="w">
+</span></code></pre></div></div>
+
+<p>You should see a line with a path like:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">C:\Dev\uv-python\cpython-3.&lt;minor&gt;.&lt;patch&gt;-windows-x86_64-none\python.exe</code></li>
+</ul>
+
+<p>You’ll also see a <code class="language-plaintext highlighter-rouge">cpython-3.&lt;minor&gt;-windows-x86_64-none</code> folder. That is a junction uv maintains that points at the newest installed patch of that minor version, so venvs built from it pick up patch upgrades automatically (see <a href="#upgrading">Upgrading</a>).</p>
+
+<hr />
+
+<h2 id="step-4-update-path">Step 4 — Update PATH so python shims work everywhere</h2>
+
+<p><code class="language-plaintext highlighter-rouge">uv python install</code> puts a <strong>versioned</strong> executable (e.g., <code class="language-plaintext highlighter-rouge">python3.14.exe</code>) into:</p>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">C:\Users\&lt;you&gt;\.local\bin</code></li>
+</ul>
+
+<p>If that directory isn’t on PATH, uv will warn.</p>
+
+<p>Plain <code class="language-plaintext highlighter-rouge">python</code> / <code class="language-plaintext highlighter-rouge">python3</code> shims are only installed if you add the still-experimental <code class="language-plaintext highlighter-rouge">--default</code> flag (<code class="language-plaintext highlighter-rouge">uv python install --default</code>). Without it, <code class="language-plaintext highlighter-rouge">python</code> resolves to whatever else is on PATH (often the Microsoft Store alias). Inside projects this doesn’t matter — use <code class="language-plaintext highlighter-rouge">uv run python</code>.</p>
+
+<h3 id="update-shell">4.1 Add uv shims to PATH automatically</h3>
+
+<p>Run once:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">update-shell</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Then <strong>close PowerShell and open a new one</strong>.</p>
+
+<p>Verify (in PowerShell, plain <code class="language-plaintext highlighter-rouge">where</code> is an alias for <code class="language-plaintext highlighter-rouge">Where-Object</code>, so use <code class="language-plaintext highlighter-rouge">where.exe</code> or <code class="language-plaintext highlighter-rouge">Get-Command</code>):</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">list</span><span class="w"> </span><span class="nt">--only-installed</span><span class="w">   </span><span class="c"># which versions you have</span><span class="w">
+</span><span class="n">Get-Command</span><span class="w"> </span><span class="nx">python3.</span><span class="o">*</span><span class="w">            </span><span class="c"># the versioned executables on PATH</span><span class="w">
+</span><span class="n">Get-Command</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nt">-All</span><span class="w">          </span><span class="c"># only uv's if you used --default</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Then run the versioned one it found, e.g. <code class="language-plaintext highlighter-rouge">python3.14 --version</code>.</p>
+
+<h3 id="force-replace-shim">4.2 If you get “Executable already exists … not managed by uv”</h3>
+
+<p>If <code class="language-plaintext highlighter-rouge">C:\Users\&lt;you&gt;\.local\bin\python3.&lt;minor&gt;.exe</code> already exists and uv refuses to overwrite it, force replace:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">--force</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="step-5-onedrive-project-external-venv">Step 5 — OneDrive project with an external venv</h2>
+
+<p>Assume your OneDrive project folder is:</p>
+
+<p><code class="language-plaintext highlighter-rouge">C:\Users\&lt;you&gt;\OneDrive\Projects\myapp</code></p>
+
+<h3 id="init-project">5.1 Init the project</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cd</span><span class="w"> </span><span class="s2">"C:\Users\&lt;you&gt;\OneDrive\Projects\myapp"</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">init</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="external-venv">5.2 Put the venv outside OneDrive</h3>
+
+<p>Set <code class="language-plaintext highlighter-rouge">UV_PROJECT_ENVIRONMENT</code> per project, in the session:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PROJECT_ENVIRONMENT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"C:\Dev\venvs\myapp"</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">sync</span><span class="w">
+</span></code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">uv sync</code> creates the venv if it doesn’t exist, so a separate <code class="language-plaintext highlighter-rouge">uv venv</code> isn’t needed.</p>
+
+<blockquote>
+  <p><strong>Don’t</strong> set <code class="language-plaintext highlighter-rouge">UV_PROJECT_ENVIRONMENT</code> at User scope. An absolute path is used as-is for <em>every</em> project, so each project’s <code class="language-plaintext highlighter-rouge">uv sync</code> would overwrite the same venv (and remove the other projects’ packages). Keep it one path per project, set per session.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="workflows">Workflows</h2>
+
+<p>Two kinds of sessions cover most work: a <strong>quick script</strong> you write once (or occasionally rerun), and a <strong>maintained tool</strong> you keep improving and use day to day.</p>
+
+<h3 id="quick-script">Quick script session</h3>
+
+<p>For a single <code class="language-plaintext highlighter-rouge">.py</code> file there’s no project and no venv to manage. uv stores the script’s dependencies in the file itself (inline metadata, PEP 723) and builds a throwaway environment in the uv cache (<code class="language-plaintext highlighter-rouge">C:\Dev\uv-cache</code>), so nothing lands in OneDrive except the script.</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cd</span><span class="w"> </span><span class="s2">"C:\Users\&lt;you&gt;\OneDrive\Projects\scripts"</span><span class="w">
+
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">init</span><span class="w"> </span><span class="nt">--script</span><span class="w"> </span><span class="nx">tidy_photos.py</span><span class="w">                 </span><span class="c"># creates the file with a metadata header</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">add</span><span class="w"> </span><span class="nt">--script</span><span class="w"> </span><span class="nx">tidy_photos.py</span><span class="w"> </span><span class="nx">pillow</span><span class="w"> </span><span class="nx">rich</span><span class="w">      </span><span class="c"># records dependencies in that header</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">run</span><span class="w"> </span><span class="nx">tidy_photos.py</span><span class="w">                           </span><span class="c"># runs it (builds/reuses the cached env)</span><span class="w">
+</span></code></pre></div></div>
+
+<p>The top of the file now looks like this:</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># /// script
+# requires-python = "&gt;=3.&lt;minor&gt;"   # the Python you had when you created it
+# dependencies = [
+#     "pillow&gt;=&lt;latest&gt;",
+#     "rich&gt;=&lt;latest&gt;",
+# ]
+# ///
+</span></code></pre></div></div>
+
+<p>Useful extras:</p>
+
+<ul>
+  <li><strong>One-off dependency without editing the file:</strong> <code class="language-plaintext highlighter-rouge">uv run --with requests tidy_photos.py</code></li>
+  <li><strong>Pin exact versions for later reruns:</strong> <code class="language-plaintext highlighter-rouge">uv lock --script tidy_photos.py</code> (writes <code class="language-plaintext highlighter-rouge">tidy_photos.py.lock</code> next to it)</li>
+  <li><strong>Edit in VS Code:</strong> run <code class="language-plaintext highlighter-rouge">uv sync --script tidy_photos.py</code> to build the env, then <code class="language-plaintext highlighter-rouge">uv python find --script tidy_photos.py</code> and paste that path into <em>Python: Select Interpreter</em></li>
+</ul>
+
+<p>When a script grows a second file, tests, or a settings file, promote it to a tool (below).</p>
+
+<h3 id="maintained-tool">Maintained tool session</h3>
+
+<p>For something you’ll keep using and changing, make it a real package with a command-line entry point, a lockfile, and dev tools. The source stays in OneDrive; the venv goes in <code class="language-plaintext highlighter-rouge">C:\Dev\venvs</code>.</p>
+
+<p><strong>One-time setup:</strong></p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cd</span><span class="w"> </span><span class="s2">"C:\Users\&lt;you&gt;\OneDrive\Projects"</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">init</span><span class="w"> </span><span class="nt">--package</span><span class="w"> </span><span class="nx">mytool</span><span class="w">   </span><span class="c"># src\mytool\ layout + [project.scripts] entry point</span><span class="w">
+</span><span class="n">cd</span><span class="w"> </span><span class="nx">mytool</span><span class="w">
+
+</span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PROJECT_ENVIRONMENT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"C:\Dev\venvs\mytool"</span><span class="w">   </span><span class="c"># or run the uvenv helper below</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">add</span><span class="w"> </span><span class="nx">httpx</span><span class="w"> </span><span class="nx">typer</span><span class="w">                   </span><span class="c"># runtime dependencies</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">add</span><span class="w"> </span><span class="nt">--dev</span><span class="w"> </span><span class="nx">pytest</span><span class="w"> </span><span class="nx">ruff</span><span class="w">             </span><span class="c"># dev-only tools</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">sync</span><span class="w">
+</span><span class="n">git</span><span class="w"> </span><span class="nx">init</span><span class="p">;</span><span class="w"> </span><span class="n">git</span><span class="w"> </span><span class="nx">add</span><span class="w"> </span><span class="o">.</span><span class="p">;</span><span class="w"> </span><span class="n">git</span><span class="w"> </span><span class="nx">commit</span><span class="w"> </span><span class="nt">-m</span><span class="w"> </span><span class="s2">"Initial mytool"</span><span class="w">
+</span></code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">uv init</code> writes a <code class="language-plaintext highlighter-rouge">.python-version</code> file pinning the project to the Python minor version you have now. Commit it with <code class="language-plaintext highlighter-rouge">pyproject.toml</code> and <code class="language-plaintext highlighter-rouge">uv.lock</code>, so the tool doesn’t silently change Python versions under you. There’s no <code class="language-plaintext highlighter-rouge">.venv</code> folder to ignore, because it lives outside the project.</p>
+
+<p><strong>Each work session:</strong></p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cd</span><span class="w"> </span><span class="s2">"C:\Users\&lt;you&gt;\OneDrive\Projects\mytool"</span><span class="w">
+</span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PROJECT_ENVIRONMENT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"C:\Dev\venvs\mytool"</span><span class="w">   </span><span class="c"># or: uvenv</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">sync</span><span class="w">                    </span><span class="c"># bring the venv in line with uv.lock</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">run</span><span class="w"> </span><span class="nx">mytool</span><span class="w"> </span><span class="nt">--help</span><span class="w">       </span><span class="c"># run the tool from source</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">run</span><span class="w"> </span><span class="nx">pytest</span><span class="w">              </span><span class="c"># test</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">run</span><span class="w"> </span><span class="nx">ruff</span><span class="w"> </span><span class="nx">check</span><span class="w"> </span><span class="nt">--fix</span><span class="w"> </span><span class="o">.</span><span class="w">  </span><span class="c"># lint</span><span class="w">
+</span></code></pre></div></div>
+
+<p><strong>Put it on your PATH for everyday use:</strong></p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">tool</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">--editable</span><span class="w"> </span><span class="o">.</span><span class="w">   </span><span class="c"># 'mytool' now works from any folder</span><span class="w">
+</span></code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">--editable</code> means code changes take effect immediately, without reinstalling. Add <code class="language-plaintext highlighter-rouge">--force</code> to reinstall after changing dependencies or entry points. The tool gets its own venv under <code class="language-plaintext highlighter-rouge">%APPDATA%\uv\tools</code> (outside OneDrive). To keep it with the rest of the layout, set <code class="language-plaintext highlighter-rouge">UV_TOOL_DIR</code> to <code class="language-plaintext highlighter-rouge">C:\Dev\uv-tools</code> at User scope.</p>
+
+<p><strong>Maintenance:</strong></p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">lock</span><span class="w"> </span><span class="nt">--upgrade</span><span class="w">      </span><span class="c"># move all dependencies to their newest allowed versions</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">sync</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">run</span><span class="w"> </span><span class="nx">pytest</span><span class="w">          </span><span class="c"># confirm nothing broke, then commit uv.lock</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">build</span><span class="w">               </span><span class="c"># optional: wheel + sdist in .\dist for sharing</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="profile-helper">Optional: set the venv path automatically from the folder name</h3>
+
+<p>Add this to your PowerShell profile (<code class="language-plaintext highlighter-rouge">notepad $PROFILE</code>). Run <code class="language-plaintext highlighter-rouge">uvenv</code> from any project folder and it points uv at <code class="language-plaintext highlighter-rouge">C:\Dev\venvs\&lt;folder-name&gt;</code>:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kr">function</span><span class="w"> </span><span class="nf">uvenv</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="nv">$name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Split-Path</span><span class="w"> </span><span class="nt">-Leaf</span><span class="w"> </span><span class="p">(</span><span class="n">Get-Location</span><span class="p">)</span><span class="w">
+    </span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PROJECT_ENVIRONMENT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"C:\Dev\venvs\</span><span class="nv">$name</span><span class="s2">"</span><span class="w">
+    </span><span class="n">Write-Host</span><span class="w"> </span><span class="s2">"UV_PROJECT_ENVIRONMENT = </span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PROJECT_ENVIRONMENT</span><span class="s2">"</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="upgrading">Upgrading</h2>
+
+<h3 id="upgrade-python">Python patch releases</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">upgrade</span><span class="w">
+</span></code></pre></div></div>
+
+<p>This moves every installed minor version to its newest patch (e.g. 3.14.x to the latest 3.14.x). It never jumps minor versions. Existing venvs built from the junction follow the upgrade; the old patch is kept for anything still pinned to it.</p>
+
+<h3 id="upgrade-minor">New minor versions</h3>
+
+<p>When a new Python minor version ships (e.g. 3.15), get it the same way you got the first one:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">install</span><span class="w">          </span><span class="c"># now picks the new release; older versions stay installed</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">list</span><span class="w"> </span><span class="nt">--only-installed</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Quick scripts use the newest Python that meets their <code class="language-plaintext highlighter-rouge">requires-python</code>, so they move up on their own. Maintained tools stay on the version in <code class="language-plaintext highlighter-rouge">.python-version</code> until you move them:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">pin</span><span class="w"> </span><span class="nx">3.15</span><span class="w">   </span><span class="c"># updates .python-version</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">sync</span><span class="w">              </span><span class="c"># rebuilds the venv on the new Python</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">run</span><span class="w"> </span><span class="nx">pytest</span><span class="w">        </span><span class="c"># confirm, then commit .python-version and uv.lock</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Remove an old version once nothing uses it: <code class="language-plaintext highlighter-rouge">uv python uninstall 3.13</code>.</p>
+
+<h3 id="upgrade-uv">uv itself</h3>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">self</span><span class="w"> </span><span class="nx">update</span><span class="w">                    </span><span class="c"># if installed with Astral's installer</span><span class="w">
+</span><span class="n">winget</span><span class="w"> </span><span class="nx">upgrade</span><span class="w"> </span><span class="nt">--id</span><span class="o">=</span><span class="n">astral-sh.uv</span><span class="w">  </span><span class="c"># if installed with WinGet</span><span class="w">
+</span></code></pre></div></div>
+
+<hr />
+
+<h2 id="troubleshooting">Troubleshooting</h2>
+
+<h3 id="python-installed-into-appdata">Python installed into AppData instead of C:\Dev\uv-python</h3>
+
+<p>That means <code class="language-plaintext highlighter-rouge">UV_PYTHON_INSTALL_DIR</code> wasn’t set in the shell at install time.</p>
+
+<p>Check:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">echo</span><span class="w"> </span><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PYTHON_INSTALL_DIR</span><span class="w">
+</span></code></pre></div></div>
+
+<p>If it’s blank, set it for this session and reinstall:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$</span><span class="nn">env</span><span class="p">:</span><span class="nv">UV_PYTHON_INSTALL_DIR</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"C:\Dev\uv-python"</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">install</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="local-bin-warning-persists">.local\bin warning persists</h3>
+
+<p>Run:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">update-shell</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Then restart PowerShell and re-check:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">Get-Command</span><span class="w"> </span><span class="nx">python3.</span><span class="o">*</span><span class="w">
+</span></code></pre></div></div>
+
+<h3 id="where-prints-nothing"><code class="language-plaintext highlighter-rouge">where python</code> prints nothing</h3>
+
+<p>In PowerShell <code class="language-plaintext highlighter-rouge">where</code> is <code class="language-plaintext highlighter-rouge">Where-Object</code>, not the Windows <code class="language-plaintext highlighter-rouge">where</code> command. Use <code class="language-plaintext highlighter-rouge">where.exe</code> or <code class="language-plaintext highlighter-rouge">Get-Command</code>.</p>
+
+<hr />
+
+<h3 id="app-control-blocked">“An Application Control policy has blocked this file” (os error 4551)</h3>
+
+<p>You may see this for <code class="language-plaintext highlighter-rouge">C:\Users\&lt;you&gt;\.local\bin\python3.&lt;minor&gt;.exe</code>, for example as a warning from <code class="language-plaintext highlighter-rouge">uv python list</code>, or when you run <code class="language-plaintext highlighter-rouge">python3.14</code>.</p>
+
+<p><strong>Why:</strong> that file is a small launcher uv writes, which hands off to the real <code class="language-plaintext highlighter-rouge">python.exe</code> in <code class="language-plaintext highlighter-rouge">C:\Dev\uv-python</code>. The launcher is unsigned, and Windows 11 <strong>Smart App Control</strong> (or an App Control for Business policy) blocks unsigned programs it hasn’t seen before. The real <code class="language-plaintext highlighter-rouge">python.exe</code> usually runs fine, so Python itself works and only the shortcut command is blocked. The reset script tests for this at the end and prints the fix below if it applies.</p>
+
+<p><strong>Confirm it:</strong></p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Smart App Control: 0 = off, 1 = on, 2 = evaluation</span><span class="w">
+</span><span class="p">(</span><span class="n">Get-ItemProperty</span><span class="w"> </span><span class="nx">HKLM:\SYSTEM\CurrentControlSet\Control\CI\Policy</span><span class="p">)</span><span class="o">.</span><span class="nf">VerifiedAndReputablePolicyState</span><span class="w">
+
+</span><span class="c"># What Windows blocked</span><span class="w">
+</span><span class="n">Get-WinEvent</span><span class="w"> </span><span class="nt">-LogName</span><span class="w"> </span><span class="s2">"Microsoft-Windows-CodeIntegrity/Operational"</span><span class="w"> </span><span class="nt">-MaxEvents</span><span class="w"> </span><span class="nx">30</span><span class="w"> </span><span class="o">|</span><span class="w">
+  </span><span class="n">Where-Object</span><span class="w"> </span><span class="nx">Message</span><span class="w"> </span><span class="o">-like</span><span class="w"> </span><span class="s2">"*python*"</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">Format-List</span><span class="w"> </span><span class="nx">TimeCreated</span><span class="p">,</span><span class="w"> </span><span class="nx">Id</span><span class="p">,</span><span class="w"> </span><span class="nx">Message</span><span class="w">
+</span></code></pre></div></div>
+
+<p><strong>Fix (recommended): skip the launcher.</strong></p>
+
+<ul>
+  <li>In projects and scripts, use <code class="language-plaintext highlighter-rouge">uv run python ...</code>. It never touches the launcher.</li>
+  <li>For a bare <code class="language-plaintext highlighter-rouge">python</code> at the prompt, put the real install folder (the minor-version junction) on your User PATH:</li>
+</ul>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$dir</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"C:\Dev\uv-python\cpython-3.14-windows-x86_64-none"</span><span class="w">   </span><span class="c"># match your minor version</span><span class="w">
+</span><span class="p">[</span><span class="n">Environment</span><span class="p">]::</span><span class="n">SetEnvironmentVariable</span><span class="p">(</span><span class="s2">"Path"</span><span class="p">,</span><span class="w"> </span><span class="s2">"</span><span class="nv">$dir</span><span class="s2">;"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="p">[</span><span class="n">Environment</span><span class="p">]::</span><span class="n">GetEnvironmentVariable</span><span class="p">(</span><span class="s2">"Path"</span><span class="p">,</span><span class="s2">"User"</span><span class="p">),</span><span class="w"> </span><span class="s2">"User"</span><span class="p">)</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Open a new PowerShell and run <code class="language-plaintext highlighter-rouge">python --version</code>. The junction always points to the newest patch of that minor version, so patch upgrades follow along. When you move to a new minor version, change the folder name in PATH. As a bonus, this gives you plain <code class="language-plaintext highlighter-rouge">python</code>, not just <code class="language-plaintext highlighter-rouge">python3.14</code>.</p>
+
+<p><strong>Also check:</strong> commands installed with <code class="language-plaintext highlighter-rouge">uv tool install</code>, and tool commands in a venv’s <code class="language-plaintext highlighter-rouge">Scripts</code> folder (e.g. <code class="language-plaintext highlighter-rouge">pytest.exe</code>), are the same kind of unsigned uv launcher and may be blocked too. If one is, call it as a module instead: <code class="language-plaintext highlighter-rouge">uv run python -m pytest</code>.</p>
+
+<p><strong>Alternative:</strong> turn off Smart App Control in <strong>Windows Security &gt; App &amp; browser control</strong>. It can’t make an exception for one file, and on many Windows builds it can’t be turned back on without resetting Windows, so it isn’t worth doing just for a launcher.</p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li><a href="https://docs.astral.sh/uv/getting-started/installation/">uv installation</a></li>
+  <li><a href="https://docs.astral.sh/uv/concepts/python-versions/">uv Python versions (install, upgrade, executables)</a></li>
+  <li><a href="https://docs.astral.sh/uv/concepts/projects/config/">uv project environment configuration (<code class="language-plaintext highlighter-rouge">UV_PROJECT_ENVIRONMENT</code>)</a></li>
+  <li><a href="https://github.com/astral-sh/uv/releases">uv releases</a></li>
+  <li><a href="https://support.microsoft.com/en-us/office/restrictions-and-limitations-in-onedrive-and-sharepoint-64883a5d-228e-48f5-b3d2-eb39e07630fa">Microsoft OneDrive restrictions and limitations</a></li>
+</ul>
+
+<h3 id="uv-options">uv commands and options used here</h3>
+
+<p>There’s no <code class="language-plaintext highlighter-rouge">man</code> page for uv, but the full option list for any command is built in and always matches your installed version:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">uv</span><span class="w"> </span><span class="nx">help</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">install</span><span class="w">      </span><span class="c"># long form, every option explained</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">--help</span><span class="w">    </span><span class="c"># same detail</span><span class="w">
+</span><span class="n">uv</span><span class="w"> </span><span class="nx">python</span><span class="w"> </span><span class="nx">install</span><span class="w"> </span><span class="nt">-h</span><span class="w">        </span><span class="c"># short summary</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Online, the <a href="https://docs.astral.sh/uv/reference/cli/">CLI reference</a> covers every command and option, and the <a href="https://docs.astral.sh/uv/reference/environment/">environment variable reference</a> covers the <code class="language-plaintext highlighter-rouge">UV_*</code> variables. Command names below link to their entry.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Command</th>
+      <th>Option</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-init"><code class="language-plaintext highlighter-rouge">uv init</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--script</code></td>
+      <td>Create a single-file script with an inline metadata header</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-init"><code class="language-plaintext highlighter-rouge">uv init</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--package</code></td>
+      <td>Set up a project to be built as a package (src layout + entry point)</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-add"><code class="language-plaintext highlighter-rouge">uv add</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--script &lt;file&gt;</code></td>
+      <td>Add dependencies to a script’s inline metadata instead of a project</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-add"><code class="language-plaintext highlighter-rouge">uv add</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--dev</code></td>
+      <td>Add to the development dependency group (test/lint tools)</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-run"><code class="language-plaintext highlighter-rouge">uv run</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--with &lt;pkg&gt;</code></td>
+      <td>Run with extra packages installed for this run only</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-sync"><code class="language-plaintext highlighter-rouge">uv sync</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--script &lt;file&gt;</code></td>
+      <td>Build/update the environment for a script instead of a project</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-lock"><code class="language-plaintext highlighter-rouge">uv lock</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--script &lt;file&gt;</code></td>
+      <td>Write a lockfile for a script instead of a project</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-lock"><code class="language-plaintext highlighter-rouge">uv lock</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--upgrade</code></td>
+      <td>Move dependencies to the newest allowed versions, ignoring current pins</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-tool-install"><code class="language-plaintext highlighter-rouge">uv tool install</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--editable</code></td>
+      <td>Install your own package so source changes take effect without reinstalling</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-tool-install"><code class="language-plaintext highlighter-rouge">uv tool install</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--force</code></td>
+      <td>Reinstall the tool even if it’s already installed</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-tool-upgrade"><code class="language-plaintext highlighter-rouge">uv tool upgrade</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--all</code>, <code class="language-plaintext highlighter-rouge">--reinstall</code></td>
+      <td>Upgrade every tool and rebuild its packages (after Python changes)</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-install"><code class="language-plaintext highlighter-rouge">uv python install</code></a></td>
+      <td><em>(no version)</em></td>
+      <td>Install the latest stable Python</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-install"><code class="language-plaintext highlighter-rouge">uv python install</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--force</code></td>
+      <td>Replace existing Python executables (shims) during installation</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-install"><code class="language-plaintext highlighter-rouge">uv python install</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--default</code></td>
+      <td>Experimental: also install plain <code class="language-plaintext highlighter-rouge">python</code> / <code class="language-plaintext highlighter-rouge">python3</code> executables</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-list"><code class="language-plaintext highlighter-rouge">uv python list</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--only-installed</code></td>
+      <td>Show installed versions only, not downloadable ones</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-find"><code class="language-plaintext highlighter-rouge">uv python find</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--script &lt;file&gt;</code></td>
+      <td>Print the interpreter of a script’s environment</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-find"><code class="language-plaintext highlighter-rouge">uv python find</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--managed-python</code></td>
+      <td>Only consider uv-managed Pythons (used by the reset script)</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-upgrade"><code class="language-plaintext highlighter-rouge">uv python upgrade</code></a></td>
+      <td><em>(no version)</em></td>
+      <td>Upgrade every installed minor version to its latest patch</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-pin"><code class="language-plaintext highlighter-rouge">uv python pin</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">&lt;version&gt;</code></td>
+      <td>Write <code class="language-plaintext highlighter-rouge">.python-version</code> for the project</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-uninstall"><code class="language-plaintext highlighter-rouge">uv python uninstall</code></a></td>
+      <td><code class="language-plaintext highlighter-rouge">--all</code></td>
+      <td>Remove all uv-managed Pythons</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-python-update-shell"><code class="language-plaintext highlighter-rouge">uv python update-shell</code></a></td>
+      <td> </td>
+      <td>Add the executable directory (<code class="language-plaintext highlighter-rouge">.local\bin</code>) to PATH</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-cache-clean"><code class="language-plaintext highlighter-rouge">uv cache clean</code></a></td>
+      <td> </td>
+      <td>Empty the uv cache</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-self-update"><code class="language-plaintext highlighter-rouge">uv self update</code></a></td>
+      <td> </td>
+      <td>Update uv itself (Astral installer installs only)</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.astral.sh/uv/reference/cli/#uv-build"><code class="language-plaintext highlighter-rouge">uv build</code></a></td>
+      <td> </td>
+      <td>Build a wheel and sdist into <code class="language-plaintext highlighter-rouge">dist\</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Global option used by the reset script: <a href="https://docs.astral.sh/uv/reference/cli/"><code class="language-plaintext highlighter-rouge">--no-cache</code></a> (<code class="language-plaintext highlighter-rouge">-n</code>) uses a temporary cache for that one command, so uv doesn’t create or touch the configured cache folder.</p>
+
+<p>Environment variables used in this article:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Variable</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">UV_PYTHON_INSTALL_DIR</code></td>
+      <td>Where uv-managed Pythons are installed (<code class="language-plaintext highlighter-rouge">C:\Dev\uv-python</code>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">UV_CACHE_DIR</code></td>
+      <td>Where the uv cache lives (<code class="language-plaintext highlighter-rouge">C:\Dev\uv-cache</code>)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">UV_PROJECT_ENVIRONMENT</code></td>
+      <td>Venv location for the current project (<code class="language-plaintext highlighter-rouge">C:\Dev\venvs\&lt;project&gt;</code>); set per session</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">UV_TOOL_DIR</code></td>
+      <td>Optional: where <code class="language-plaintext highlighter-rouge">uv tool install</code> puts tool environments</td>
+    </tr>
+  </tbody>
+</table>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#dev-environment" class="page__taxonomy-item p-category" rel="tag">dev-environment</a><span class="sep">, </span>
+    
+      <a href="/tags/#onedrive" class="page__taxonomy-item p-category" rel="tag">onedrive</a><span class="sep">, </span>
+    
+      <a href="/tags/#python" class="page__taxonomy-item p-category" rel="tag">python</a><span class="sep">, </span>
+    
+      <a href="/tags/#uv" class="page__taxonomy-item p-category" rel="tag">uv</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows" class="page__taxonomy-item p-category" rel="tag">windows</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-updated" datetime="2026-10-29">October 29, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Python+%2B+uv+%2B+OneDrive%3A+full+install+%26+setup+%28Windows+11%29%20https%3A%2F%2Fpspowell.github.io%2F2026%2F10%2F30%2Fpython-uv-onedrive-install-path.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F10%2F30%2Fpython-uv-onedrive-install-path.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/10/30/python-uv-onedrive-install-path.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Python+%2B+uv+%2B+OneDrive%3A+full+install+%26+setup+%28Windows+11%29%20https%3A%2F%2Fpspowell.github.io%2F2026%2F10%2F30%2Fpython-uv-onedrive-install-path.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/10/27/understanding-the-whiz-and-pop-of-world-series-broadcasts.html" class="pagination--pager" title="Understanding the Whiz and Pop of This Year’s World Series Games">Previous</a>
+    
+    
+      <a href="/2026/10/30/migrate-pc-with-robocopy.html" class="pagination--pager" title="Moving to a new PC with robocopy (now that PC-to-PC Migration is gone)">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

@@ -1,0 +1,1722 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Power-user WSL setup from scratch | Highland Services</title>
+<meta name="description" content="If you use Windows but want a serious Linux command-line environment, WSL is the best compromise I know. It gives you fast access to Linux tools without forcing you into a VM, without the friction of dual boot, and…">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Power-user WSL setup from scratch">
+<meta property="og:url" content="https://pspowell.github.io/2026/11/14/power-user-wsl-setup-from-scratch.html">
+
+
+  <meta property="og:description" content="If you use Windows but want a serious Linux command-line environment, WSL is the best compromise I know. It gives you fast access to Linux tools without forcing you into a VM, without the friction of dual boot, and…">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Power-user WSL setup from scratch">
+  <meta name="twitter:description" content="If you use Windows but want a serious Linux command-line environment, WSL is the best compromise I know. It gives you fast access to Linux tools without forcing you into a VM, without the friction of dual boot, and…">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/11/14/power-user-wsl-setup-from-scratch.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-11-14T18:10:55+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/11/14/power-user-wsl-setup-from-scratch.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Power-user WSL setup from scratch">
+    <meta itemprop="description" content="If you use Windows but want a serious Linux command-line environment, WSL is the best compromise I know. It gives you fast access to Linux tools without forcing you into a VM, without the friction of dual boot, and…">
+    <meta itemprop="datePublished" content="2026-11-14T18:10:55+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/11/14/power-user-wsl-setup-from-scratch.html" itemprop="url">Power-user WSL setup from scratch
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-11-14T18:10:55+00:00">November 14, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          15 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#the-automated-option">The automated option</a></li><li><a href="#what-this-setup-is-trying-to-achieve">What this setup is trying to achieve</a></li><li><a href="#the-mindset-that-keeps-wsl-clean">The mindset that keeps WSL clean</a></li><li><a href="#start-from-a-clean-install">Start from a clean install</a></li><li><a href="#core-packages-the-first-useful-layer">Core packages: the first useful layer</a></li><li><a href="#create-a-sane-working-directory-layout">Create a sane working directory layout</a></li><li><a href="#configure-wsl-itself">Configure WSL itself</a></li><li><a href="#basic-shell-quality-of-life-improvements">Basic shell quality-of-life improvements</a></li><li><a href="#git-make-it-ready-immediately">Git: make it ready immediately</a></li><li><a href="#ssh-get-keys-in-place-early">SSH: get keys in place early</a></li><li><a href="#python-the-clean-power-user-setup">Python: the clean power-user setup</a></li><li><a href="#nodejs-optional-but-common">Node.js: optional, but common</a></li><li><a href="#neovim-or-vim-pick-one-and-commit">Neovim or Vim: pick one and commit</a></li><li><a href="#tmux-the-productivity-multiplier">tmux: the productivity multiplier</a></li><li><a href="#gui-apps-in-wsl-use-wslg-the-right-way">GUI apps in WSL: use WSLg the right way</a></li><li><a href="#what-not-to-do-with-graphics">What not to do with graphics</a></li><li><a href="#windows-terminal-make-the-front-end-worthy-of-the-back-end">Windows Terminal: make the front end worthy of the back end</a></li><li><a href="#interop-make-windows-and-linux-cooperate">Interop: make Windows and Linux cooperate</a></li><li><a href="#backup-and-rebuild-philosophy">Backup and rebuild philosophy</a></li><li><a href="#a-practical-bootstrap-sequence">A practical bootstrap sequence</a><ul><li><a href="#1-install-ubuntu">1. Install Ubuntu</a></li><li><a href="#2-update-packages">2. Update packages</a></li><li><a href="#3-install-core-tools">3. Install core tools</a></li><li><a href="#4-configure-wsl">4. Configure WSL</a></li><li><a href="#5-set-up-directories">5. Set up directories</a></li><li><a href="#6-set-up-git">6. Set up Git</a></li><li><a href="#7-set-up-python-with-uv">7. Set up Python with uv</a></li><li><a href="#8-shut-wsl-down-from-powershell">8. Shut WSL down from PowerShell</a></li></ul></li><li><a href="#a-sample-bashrc-section-worth-keeping">A sample .bashrc section worth keeping</a></li><li><a href="#common-mistakes-that-make-wsl-feel-worse-than-it-is">Common mistakes that make WSL feel worse than it is</a></li><li><a href="#who-this-setup-is-for">Who this setup is for</a></li><li><a href="#final-recommendation">Final recommendation</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>If you use Windows but want a serious Linux command-line environment, WSL is the best compromise I know. It gives you fast access to Linux tools without forcing you into a VM, without the friction of dual boot, and without turning your machine into a desktop science project.</p>
+
+<p>This guide is for the setup I actually recommend to power users: a clean Ubuntu-based WSL install with a strong terminal workflow, sane filesystem habits, Git and SSH ready to go, Python tooling, optional Node, and GUI apps used the right way through WSLg.</p>
+
+<p>This is not a guide for forcing a full Linux desktop into WSL. That path is possible, but it is usually brittle and not worth the complexity. WSL shines when you use it as a powerful Linux layer on top of Windows, not as a replacement for Windows itself.</p>
+
+<h2 id="the-automated-option">The automated option</h2>
+
+<p>Nearly everything in this guide can be done by two scripts:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Script</th>
+      <th>Runs in</th>
+      <th>Does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="/assets/scripts/setup-wsl.ps1"><code class="language-plaintext highlighter-rouge">setup-wsl.ps1</code></a></td>
+      <td>Windows PowerShell</td>
+      <td>Installs WSL2 and Ubuntu, creates your Linux user (no first-launch prompt), runs the Linux script, runs <code class="language-plaintext highlighter-rouge">wsl --shutdown</code>, installs a Nerd Font and sets Windows Terminal defaults</td>
+    </tr>
+    <tr>
+      <td><a href="/assets/scripts/wsl-bootstrap.sh"><code class="language-plaintext highlighter-rouge">wsl-bootstrap.sh</code></a></td>
+      <td>Ubuntu</td>
+      <td>Packages, directories, <code class="language-plaintext highlighter-rouge">/etc/wsl.conf</code>, aliases, Git, SSH key and config, <code class="language-plaintext highlighter-rouge">uv</code> and its tools, <code class="language-plaintext highlighter-rouge">nvm</code> and Node LTS, Vim/Neovim and tmux config, WSLg apps</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Open <strong>PowerShell as Administrator</strong> and run:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cd $env:USERPROFILE\Downloads
+Invoke-WebRequest https://pspowell.github.io/assets/scripts/setup-wsl.ps1 -OutFile setup-wsl.ps1
+Invoke-WebRequest https://pspowell.github.io/assets/scripts/wsl-bootstrap.sh -OutFile wsl-bootstrap.sh
+powershell -ExecutionPolicy Bypass -File .\setup-wsl.ps1 -GitName "Your Name" -GitEmail you@example.com
+</code></pre></div></div>
+
+<p>If WSL wasn’t installed yet, Windows may ask for a reboot partway through. Reboot and run the same last line again; it picks up where it left off.</p>
+
+<p>It only stops for input when it needs you:</p>
+
+<ul>
+  <li>a password for your new Linux user (used for <code class="language-plaintext highlighter-rouge">sudo</code>)</li>
+  <li>an optional passphrase for the SSH key</li>
+  <li>the GitHub sign-in, if you add <code class="language-plaintext highlighter-rouge">-GitHub</code></li>
+</ul>
+
+<p>Options you can add to that last line:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Option</th>
+      <th>Effect</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-Zsh</code></td>
+      <td>Make zsh your login shell (the aliases go into <code class="language-plaintext highlighter-rouge">~/.zshrc</code> too)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-GitHub</code></td>
+      <td>Install the <code class="language-plaintext highlighter-rouge">gh</code> CLI, sign in through your browser, and upload your SSH key to GitHub</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-NoNode</code></td>
+      <td>Skip <code class="language-plaintext highlighter-rouge">nvm</code> and Node.js</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-NoGui</code></td>
+      <td>Skip the WSLg GUI apps</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-NoSsh</code></td>
+      <td>Skip the SSH key and <code class="language-plaintext highlighter-rouge">~/.ssh/config</code></td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-NoPassphrase</code></td>
+      <td>Create the SSH key without a passphrase</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-Fresh</code></td>
+      <td><strong>Delete</strong> the existing Ubuntu distro and start over (asks you to confirm)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-UserName name</code></td>
+      <td>Linux username (defaults to your Windows username in lowercase)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-SkipTerminal</code></td>
+      <td>Leave Windows Terminal alone</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-TerminalOnly</code></td>
+      <td>Only do the font and Windows Terminal part</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">-CopyOnSelect $true</code></td>
+      <td>Turn on copy-on-select in Windows Terminal (left unchanged unless you pass it)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Already have Ubuntu set up and only want the Linux side? Run this inside Ubuntu instead:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl -fsSL https://pspowell.github.io/assets/scripts/wsl-bootstrap.sh -o ~/wsl-bootstrap.sh
+bash ~/wsl-bootstrap.sh --git-name "Your Name" --git-email you@example.com
+</code></pre></div></div>
+
+<p>It accepts the same choices as flags: <code class="language-plaintext highlighter-rouge">--zsh</code>, <code class="language-plaintext highlighter-rouge">--github</code>, <code class="language-plaintext highlighter-rouge">--no-node</code>, <code class="language-plaintext highlighter-rouge">--no-gui</code>, <code class="language-plaintext highlighter-rouge">--no-ssh</code> and <code class="language-plaintext highlighter-rouge">--no-passphrase</code>. Afterwards, run <code class="language-plaintext highlighter-rouge">wsl --shutdown</code> from PowerShell.</p>
+
+<p>Both scripts are safe to run again. Anything already done is skipped, and any dotfile they would replace is saved first as <code class="language-plaintext highlighter-rouge">&lt;file&gt;.bak-&lt;date&gt;</code>. The aliases go into <code class="language-plaintext highlighter-rouge">~/.bashrc</code> between <code class="language-plaintext highlighter-rouge"># &gt;&gt;&gt; wsl-bootstrap &gt;&gt;&gt;</code> markers, so a second run replaces that block rather than adding another. The new <code class="language-plaintext highlighter-rouge">/etc/wsl.conf</code> also sets your user as the default and keeps Ubuntu’s <code class="language-plaintext highlighter-rouge">systemd = true</code> line if it was there.</p>
+
+<p>A few things stay manual:</p>
+
+<ul>
+  <li><strong>Adding your public key anywhere other than GitHub</strong> (GitLab, your own servers). The script prints the key at the end.</li>
+  <li><strong>Windows Terminal profile.</strong> If Windows Terminal hasn’t been opened since Ubuntu was installed, it won’t have an Ubuntu profile yet. Open it once, then run <code class="language-plaintext highlighter-rouge">.\setup-wsl.ps1 -TerminalOnly</code>.</li>
+  <li><strong>Personal taste:</strong> acrylic, color schemes, Oh My Zsh. The scripts leave those to you.</li>
+</ul>
+
+<p>The rest of this guide covers the same steps by hand, which is useful if you’d rather see what each one does or need to fix one.</p>
+
+<h2 id="what-this-setup-is-trying-to-achieve">What this setup is trying to achieve</h2>
+
+<p>The goals are simple:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Goal</th>
+      <th>Why it matters</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fast Linux shell</td>
+      <td>Real Linux tools without leaving Windows</td>
+    </tr>
+    <tr>
+      <td>Clean, reproducible base</td>
+      <td>Easy to rebuild if something gets messy</td>
+    </tr>
+    <tr>
+      <td>Strong terminal UX</td>
+      <td>Better navigation, search, history, and editing</td>
+    </tr>
+    <tr>
+      <td>Good project layout</td>
+      <td>Fewer permission and performance headaches</td>
+    </tr>
+    <tr>
+      <td>Python and Git ready</td>
+      <td>Useful from day one</td>
+    </tr>
+    <tr>
+      <td>GUI apps only where they make sense</td>
+      <td>Avoid full desktop instability</td>
+    </tr>
+    <tr>
+      <td>Minimal environment hacks</td>
+      <td>Fewer weird breakages later</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="the-mindset-that-keeps-wsl-clean">The mindset that keeps WSL clean</h2>
+
+<p>The biggest WSL problems usually come from using it like a full Linux machine when it is better understood as a Linux subsystem with first-class tooling support.</p>
+
+<p>A few rules prevent most pain:</p>
+
+<ul>
+  <li>Use <strong>WSL2</strong>, not WSL1.</li>
+  <li>Use <strong>Linux filesystems for code and tooling</strong>.</li>
+  <li>Use <strong>Windows filesystems for shared documents and downloads</strong>.</li>
+  <li>Use <strong>WSLg for individual GUI apps</strong>, not full desktop sessions.</li>
+  <li>Do <strong>not</strong> hand-edit <code class="language-plaintext highlighter-rouge">DISPLAY</code>, <code class="language-plaintext highlighter-rouge">WAYLAND_DISPLAY</code>, or related graphics variables unless you have a very specific reason.</li>
+  <li>Do <strong>not</strong> mix WSLg, XRDP, and desktop-environment session hacks unless you want a debugging hobby.</li>
+</ul>
+
+<h2 id="start-from-a-clean-install">Start from a clean install</h2>
+
+<p>Open an elevated PowerShell window and install Ubuntu:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>wsl --install -d Ubuntu
+</code></pre></div></div>
+
+<p>If WSL is already installed but you want a fresh distro:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>wsl -l -v
+wsl --unregister Ubuntu
+wsl --install -d Ubuntu
+</code></pre></div></div>
+
+<p>After installation, Ubuntu will ask you to create a username and password. Use your normal non-root account for daily work. Do not live as <code class="language-plaintext highlighter-rouge">root</code>.</p>
+
+<p>Once you are inside Ubuntu, bring the system up to date:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo apt update
+sudo apt upgrade -y
+</code></pre></div></div>
+
+<p>At this point, you have a clean base. Everything after this is about making it efficient and comfortable.</p>
+
+<h2 id="core-packages-the-first-useful-layer">Core packages: the first useful layer</h2>
+
+<p>Install a practical set of tools:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo apt install -y \
+  build-essential \
+  git curl wget unzip zip \
+  ca-certificates gnupg software-properties-common \
+  htop btop tree jq \
+  ripgrep fd-find fzf \
+  neovim vim tmux \
+  python3 \
+  zsh \
+  x11-apps
+</code></pre></div></div>
+
+<p>Here is why these matter:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Package</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">build-essential</code></td>
+      <td>Compilers and basic build tools</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">git</code></td>
+      <td>Version control</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">curl</code>, <code class="language-plaintext highlighter-rouge">wget</code></td>
+      <td>Downloading and scripting</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">htop</code>, <code class="language-plaintext highlighter-rouge">btop</code></td>
+      <td>System monitoring</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">tree</code></td>
+      <td>Directory visualization</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">jq</code></td>
+      <td>JSON parsing</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">ripgrep</code></td>
+      <td>Fast code and text search</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">fd-find</code></td>
+      <td>Better file finding</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">fzf</code></td>
+      <td>Fuzzy finding</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">neovim</code></td>
+      <td>Terminal editor</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">tmux</code></td>
+      <td>Persistent terminal sessions</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">python3</code></td>
+      <td>System Python for the OS and quick one-offs (<code class="language-plaintext highlighter-rouge">uv</code> handles project Pythons)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">zsh</code></td>
+      <td>Alternative shell if you want it</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">x11-apps</code></td>
+      <td>Basic GUI test tools</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Install <code class="language-plaintext highlighter-rouge">uv</code>, which handles Python versions, project environments, packages, and CLI tools in one program:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl -LsSf https://astral.sh/uv/install.sh | sh
+</code></pre></div></div>
+
+<p>Then restart your shell (or run <code class="language-plaintext highlighter-rouge">source ~/.bashrc</code>) and check it:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv --version
+</code></pre></div></div>
+
+<h2 id="create-a-sane-working-directory-layout">Create a sane working directory layout</h2>
+
+<p>Keep your projects in Linux space, not under <code class="language-plaintext highlighter-rouge">/mnt/c</code>.</p>
+
+<p>Create a few directories:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>mkdir -p ~/projects
+mkdir -p ~/bin
+mkdir -p ~/.local/bin
+</code></pre></div></div>
+
+<p>A good pattern is:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Path</th>
+      <th>Use</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/projects</code></td>
+      <td>Source code, scripts, repos</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/bin</code></td>
+      <td>Personal helper scripts</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">/mnt/c/Users/&lt;you&gt;/Downloads</code></td>
+      <td>Files coming from Windows</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">/mnt/c/Users/&lt;you&gt;/Documents</code></td>
+      <td>Shared human documents</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/.config</code></td>
+      <td>App config</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">~/.ssh</code></td>
+      <td>SSH keys</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Why this matters: projects built on the Linux filesystem are usually faster and less error-prone than projects developed directly on mounted Windows paths.</p>
+
+<h2 id="configure-wsl-itself">Configure WSL itself</h2>
+
+<p>Edit <code class="language-plaintext highlighter-rouge">/etc/wsl.conf</code>:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo nano /etc/wsl.conf
+</code></pre></div></div>
+
+<p>Use:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>[automount]
+options = "metadata"
+
+[network]
+generateHosts = true
+generateResolvConf = true
+
+[interop]
+enabled = true
+appendWindowsPath = true
+</code></pre></div></div>
+
+<p>Then shut WSL down from PowerShell so the changes take effect:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>wsl --shutdown
+</code></pre></div></div>
+
+<p>The <code class="language-plaintext highlighter-rouge">metadata</code> option improves permission handling on mounted Windows drives. It does not make <code class="language-plaintext highlighter-rouge">/mnt/c</code> the ideal place for builds, but it does make cross-boundary work less awkward.</p>
+
+<h2 id="basic-shell-quality-of-life-improvements">Basic shell quality-of-life improvements</h2>
+
+<p>Even a few aliases and defaults make the shell much more pleasant.</p>
+
+<p>If you are staying on Bash, add this to <code class="language-plaintext highlighter-rouge">~/.bashrc</code>:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+alias gs='git status'
+alias gd='git diff'
+alias gl='git log --oneline --graph --decorate'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias grep='grep --color=auto'
+alias cls='clear'
+
+export EDITOR=nvim
+export VISUAL=nvim
+
+if command -v fdfind &gt;/dev/null 2&gt;&amp;1; then
+  alias fd='fdfind'
+fi
+</code></pre></div></div>
+
+<p>If you want Zsh instead:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>chsh -s /usr/bin/zsh
+</code></pre></div></div>
+
+<p>Then start a new shell. If you want Oh My Zsh, install it with the standard script from the project, but keep the plugin list small. A restrained shell setup is usually better than a flashy one that adds latency and fragility.</p>
+
+<p>A practical plugin set is:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>plugins=(git sudo history)
+</code></pre></div></div>
+
+<h2 id="git-make-it-ready-immediately">Git: make it ready immediately</h2>
+
+<p>Set your Git identity:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+</code></pre></div></div>
+
+<p>Useful defaults:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config --global init.defaultBranch main
+git config --global pull.rebase false
+git config --global core.editor nvim
+git config --global color.ui auto
+</code></pre></div></div>
+
+<p>Optional but nice:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config --global alias.st status
+git config --global alias.co checkout
+git config --global alias.br branch
+git config --global alias.cm commit
+git config --global alias.lg "log --oneline --graph --decorate --all"
+</code></pre></div></div>
+
+<p>If you frequently work across Windows and Linux editors, consider normalizing line endings carefully. For many WSL users, this is a safe default:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config --global core.autocrlf input
+</code></pre></div></div>
+
+<p>That preserves LF on commit without trying to “help” too aggressively.</p>
+
+<h2 id="ssh-get-keys-in-place-early">SSH: get keys in place early</h2>
+
+<p>Generate a key:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ssh-keygen -t ed25519 -C "you@example.com"
+</code></pre></div></div>
+
+<p>Then:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+cat ~/.ssh/id_ed25519.pub
+</code></pre></div></div>
+
+<p>Add that public key to GitHub, GitLab, your server, or wherever else you need it.</p>
+
+<p>A simple <code class="language-plaintext highlighter-rouge">~/.ssh/config</code> is worth having:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Host github.com
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
+</code></pre></div></div>
+
+<p>Set safe permissions:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>chmod 700 ~/.ssh
+chmod 600 ~/.ssh/config 2&gt;/dev/null || true
+chmod 600 ~/.ssh/id_ed25519
+chmod 644 ~/.ssh/id_ed25519.pub
+</code></pre></div></div>
+
+<h2 id="python-the-clean-power-user-setup">Python: the clean power-user setup</h2>
+
+<p>Ubuntu’s system Python is fine, but do not treat it like a global junk drawer. Let <code class="language-plaintext highlighter-rouge">uv</code> own everything Python: project environments, dependencies, Python versions, and command-line tools. You never need to run <code class="language-plaintext highlighter-rouge">pip</code>, <code class="language-plaintext highlighter-rouge">venv</code>, or <code class="language-plaintext highlighter-rouge">pipx</code> by hand.</p>
+
+<p>Good global CLI installs through <code class="language-plaintext highlighter-rouge">uv tool</code>:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv tool install ruff
+uv tool install black
+uv tool install httpie
+</code></pre></div></div>
+
+<p>Each tool gets its own isolated environment, the way <code class="language-plaintext highlighter-rouge">pipx</code> would do it. If <code class="language-plaintext highlighter-rouge">uv</code> warns that <code class="language-plaintext highlighter-rouge">~/.local/bin</code> is not on your <code class="language-plaintext highlighter-rouge">PATH</code>, run <code class="language-plaintext highlighter-rouge">uv tool update-shell</code> and restart the shell.</p>
+
+<p>That gives you a very strong baseline:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tool</th>
+      <th>Why use it</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">uv</code></td>
+      <td>Fast Python package, environment, and version management</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">ruff</code></td>
+      <td>Extremely fast linting and formatting support</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">black</code></td>
+      <td>Consistent formatting</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">httpie</code></td>
+      <td>Better command-line HTTP client</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Keep them current with:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv self update
+uv tool upgrade --all
+</code></pre></div></div>
+
+<p>For project work:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>mkdir -p ~/projects
+cd ~/projects
+uv init demo-python
+cd demo-python
+uv add requests
+uv run main.py
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">uv init</code> creates the project files (<code class="language-plaintext highlighter-rouge">pyproject.toml</code>, <code class="language-plaintext highlighter-rouge">main.py</code>, <code class="language-plaintext highlighter-rouge">.python-version</code>, a Git repo). <code class="language-plaintext highlighter-rouge">uv add</code> creates <code class="language-plaintext highlighter-rouge">.venv</code> on first use, installs the package, and records it in <code class="language-plaintext highlighter-rouge">pyproject.toml</code> and <code class="language-plaintext highlighter-rouge">uv.lock</code>. <code class="language-plaintext highlighter-rouge">uv run</code> runs inside that environment, so there is nothing to activate.</p>
+
+<p>A few more commands you will use often:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Command</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">uv add --dev pytest</code></td>
+      <td>Add a development-only dependency</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">uv remove requests</code></td>
+      <td>Remove a dependency</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">uv sync</code></td>
+      <td>Rebuild <code class="language-plaintext highlighter-rouge">.venv</code> from <code class="language-plaintext highlighter-rouge">uv.lock</code> (after cloning a repo, for example)</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">uv run pytest</code></td>
+      <td>Run any tool inside the project environment</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">uv python install 3.12</code></td>
+      <td>Download a specific Python version</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">uv python pin 3.12</code></td>
+      <td>Make this project use that version</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>For a single script, <code class="language-plaintext highlighter-rouge">uv</code> can store its dependencies in the file itself:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>uv init --script fetch.py
+uv add --script fetch.py requests
+uv run fetch.py
+</code></pre></div></div>
+
+<p>Commit <code class="language-plaintext highlighter-rouge">pyproject.toml</code>, <code class="language-plaintext highlighter-rouge">uv.lock</code>, and <code class="language-plaintext highlighter-rouge">.python-version</code>. Leave <code class="language-plaintext highlighter-rouge">.venv</code> out (the <code class="language-plaintext highlighter-rouge">.gitignore</code> that <code class="language-plaintext highlighter-rouge">uv init</code> writes already does).</p>
+
+<p>The key idea is simple: keep project dependencies inside the project, and keep your global environment boring.</p>
+
+<h2 id="nodejs-optional-but-common">Node.js: optional, but common</h2>
+
+<p>If you work with modern web tooling, install Node with <code class="language-plaintext highlighter-rouge">nvm</code> rather than Ubuntu packages:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+</code></pre></div></div>
+
+<p>Restart your shell, then:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>nvm install --lts
+node --version
+npm --version
+</code></pre></div></div>
+
+<p>This keeps Node isolated and easy to change later.</p>
+
+<h2 id="neovim-or-vim-pick-one-and-commit">Neovim or Vim: pick one and commit</h2>
+
+<p>You do not need a huge editor configuration to be productive. You need one editor you can trust from anywhere.</p>
+
+<p>A minimal <code class="language-plaintext highlighter-rouge">~/.vimrc</code> or <code class="language-plaintext highlighter-rouge">~/.config/nvim/init.vim</code> can already carry a lot of weight:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>set number
+set relativenumber
+set expandtab
+set shiftwidth=4
+set tabstop=4
+set smartindent
+set ignorecase
+set smartcase
+set incsearch
+set hlsearch
+set clipboard=unnamedplus
+</code></pre></div></div>
+
+<p>That last line may depend on clipboard integration and environment details, but the rest is a good minimal core.</p>
+
+<h2 id="tmux-the-productivity-multiplier">tmux: the productivity multiplier</h2>
+
+<p>A simple <code class="language-plaintext highlighter-rouge">tmux</code> setup turns WSL into something much more resilient.</p>
+
+<p>Create <code class="language-plaintext highlighter-rouge">~/.tmux.conf</code>:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>set -g mouse on
+set -g history-limit 100000
+setw -g mode-keys vi
+set -g default-terminal "screen-256color"
+</code></pre></div></div>
+
+<p>Then start a session:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>tmux new -s main
+</code></pre></div></div>
+
+<p>Now you can split panes, keep long-running processes alive, and recover from terminal accidents without losing your place.</p>
+
+<h2 id="gui-apps-in-wsl-use-wslg-the-right-way">GUI apps in WSL: use WSLg the right way</h2>
+
+<p>On current Windows 11 systems, WSLg is the intended GUI path. That means individual Linux GUI applications can open directly on your Windows desktop.</p>
+
+<p>Install a few useful apps:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo apt install -y \
+  xfce4-terminal \
+  thunar \
+  file-roller \
+  mousepad \
+  gedit \
+  gir1.2-peas-1.0
+</code></pre></div></div>
+
+<p>Then just run them:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>thunar
+xfce4-terminal
+mousepad
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">gir1.2-peas-1.0</code> is the plugin library gedit needs. Ubuntu’s gedit package doesn’t install it, and without it gedit opens but prints <code class="language-plaintext highlighter-rouge">Could not load Peas repository</code> warnings.</p>
+
+<p>This is the sweet spot. You get Linux GUI tools without needing a full desktop environment. Resist the temptation to install a complete desktop session unless you truly need one and are willing to own the complexity.</p>
+
+<h2 id="what-not-to-do-with-graphics">What not to do with graphics</h2>
+
+<p>There are a few traps that repeatedly waste time:</p>
+
+<ul>
+  <li>Do not set <code class="language-plaintext highlighter-rouge">DISPLAY</code> manually unless you know exactly why.</li>
+  <li>Do not mix old X-server advice with modern WSLg assumptions.</li>
+  <li>Do not expect <code class="language-plaintext highlighter-rouge">startxfce4</code>, <code class="language-plaintext highlighter-rouge">startplasma-x11</code>, or a full GNOME session to behave like a real Linux login.</li>
+  <li>Do not install three competing graphics/session approaches and then wonder which one is breaking things.</li>
+</ul>
+
+<p>The clean WSL approach is: use the shell for most work, and launch GUI apps individually when needed.</p>
+
+<h2 id="windows-terminal-make-the-front-end-worthy-of-the-back-end">Windows Terminal: make the front end worthy of the back end</h2>
+
+<p>WSL becomes dramatically better when paired with Windows Terminal.</p>
+
+<p>Good settings to consider:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Setting</th>
+      <th>Why</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Use a Nerd Font or good monospaced font</td>
+      <td>Better symbols and readability</td>
+    </tr>
+    <tr>
+      <td>Set Ubuntu as default profile</td>
+      <td>Faster launch into useful work</td>
+    </tr>
+    <tr>
+      <td>Increase scrollback</td>
+      <td>Better command history review</td>
+    </tr>
+    <tr>
+      <td>Use acrylic sparingly or not at all</td>
+      <td>Looks nice, but clarity matters more</td>
+    </tr>
+    <tr>
+      <td>Enable copy-on-select only if it fits your habits</td>
+      <td>Prevent accidental copies</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>If you use multiple environments, create separate Windows Terminal profiles for different WSL distros or startup directories.</p>
+
+<h2 id="interop-make-windows-and-linux-cooperate">Interop: make Windows and Linux cooperate</h2>
+
+<p>WSL can call Windows programs, and Windows can access Linux files. That can be extremely useful if kept under control.</p>
+
+<p>Examples:</p>
+
+<p>Open the current Linux directory in Explorer:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>explorer.exe .
+</code></pre></div></div>
+
+<p>Open a file in Windows from WSL:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>notepad.exe README.md
+</code></pre></div></div>
+
+<p>Open VS Code in the current directory:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>code .
+</code></pre></div></div>
+
+<p>From Windows, your Linux files are available under the special network path for WSL. That interoperability is powerful, but remember the general rule: build and run Linux projects in Linux space.</p>
+
+<h2 id="backup-and-rebuild-philosophy">Backup and rebuild philosophy</h2>
+
+<p>A strong WSL setup is not one you can never break. It is one you can rebuild without drama.</p>
+
+<p>That means:</p>
+
+<ul>
+  <li>Prefer a small number of meaningful tools.</li>
+  <li>Keep dotfiles in Git if you customize heavily.</li>
+  <li>Avoid random environment hacks copied from forum posts.</li>
+  <li>Document non-obvious changes.</li>
+  <li>Be willing to blow away and rebuild the distro if it gets ugly.</li>
+</ul>
+
+<p>In practice, this mindset makes WSL much less stressful.</p>
+
+<h2 id="a-practical-bootstrap-sequence">A practical bootstrap sequence</h2>
+
+<p>If I were rebuilding from scratch by hand, the sequence would look like this. (This is the short version of what <a href="#the-automated-option">the scripts</a> do.)</p>
+
+<h3 id="1-install-ubuntu">1. Install Ubuntu</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>wsl --install -d Ubuntu
+</code></pre></div></div>
+
+<h3 id="2-update-packages">2. Update packages</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo apt update
+sudo apt upgrade -y
+</code></pre></div></div>
+
+<h3 id="3-install-core-tools">3. Install core tools</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo apt install -y \
+  build-essential git curl wget unzip zip \
+  htop btop tree jq \
+  ripgrep fd-find fzf \
+  neovim tmux \
+  python3 \
+  zsh \
+  xfce4-terminal thunar file-roller mousepad
+</code></pre></div></div>
+
+<h3 id="4-configure-wsl">4. Configure WSL</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo tee /etc/wsl.conf &gt; /dev/null &lt;&lt;'EOF'
+[automount]
+options = "metadata"
+
+[network]
+generateHosts = true
+generateResolvConf = true
+
+[interop]
+enabled = true
+appendWindowsPath = true
+EOF
+</code></pre></div></div>
+
+<h3 id="5-set-up-directories">5. Set up directories</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>mkdir -p ~/projects ~/bin ~/.local/bin
+</code></pre></div></div>
+
+<h3 id="6-set-up-git">6. Set up Git</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+git config --global init.defaultBranch main
+git config --global core.editor nvim
+git config --global core.autocrlf input
+</code></pre></div></div>
+
+<h3 id="7-set-up-python-with-uv">7. Set up Python with uv</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl -LsSf https://astral.sh/uv/install.sh | sh
+source ~/.bashrc
+uv tool install ruff
+uv tool install black
+uv tool install httpie
+</code></pre></div></div>
+
+<h3 id="8-shut-wsl-down-from-powershell">8. Shut WSL down from PowerShell</h3>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>wsl --shutdown
+</code></pre></div></div>
+
+<p>That sequence gets you to a very capable system quickly without overengineering anything.</p>
+
+<h2 id="a-sample-bashrc-section-worth-keeping">A sample <code class="language-plaintext highlighter-rouge">.bashrc</code> section worth keeping</h2>
+
+<p>Here is a compact shell block that earns its keep:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+alias gs='git status'
+alias gd='git diff'
+alias gl='git log --oneline --graph --decorate'
+alias v='nvim'
+alias ..='cd ..'
+alias ...='cd ../..'
+
+export EDITOR=nvim
+export VISUAL=nvim
+
+if command -v fdfind &gt;/dev/null 2&gt;&amp;1; then
+  alias fd='fdfind'
+fi
+
+if command -v dircolors &gt;/dev/null 2&gt;&amp;1; then
+  eval "$(dircolors -b)"
+  alias ls='ls --color=auto'
+fi
+</code></pre></div></div>
+
+<p>It improves daily usability without turning your shell config into a museum of cleverness.</p>
+
+<h2 id="common-mistakes-that-make-wsl-feel-worse-than-it-is">Common mistakes that make WSL feel worse than it is</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Mistake</th>
+      <th>Better approach</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Doing development in <code class="language-plaintext highlighter-rouge">/mnt/c</code></td>
+      <td>Keep repos in <code class="language-plaintext highlighter-rouge">~/projects</code></td>
+    </tr>
+    <tr>
+      <td>Running as <code class="language-plaintext highlighter-rouge">root</code> for normal work</td>
+      <td>Use your regular user and <code class="language-plaintext highlighter-rouge">sudo</code> when needed</td>
+    </tr>
+    <tr>
+      <td>Forcing a full desktop environment</td>
+      <td>Use WSLg for individual apps</td>
+    </tr>
+    <tr>
+      <td>Hand-editing graphics environment variables</td>
+      <td>Let WSLg manage them</td>
+    </tr>
+    <tr>
+      <td>Installing too many overlapping tools</td>
+      <td>Keep the stack intentional</td>
+    </tr>
+    <tr>
+      <td>Treating WSL as sacred and unrebuildable</td>
+      <td>Make it easy to recreate</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="who-this-setup-is-for">Who this setup is for</h2>
+
+<p>This setup is good for:</p>
+
+<ul>
+  <li>developers who live in terminals</li>
+  <li>Windows users who want Linux tooling without abandoning Windows</li>
+  <li>Python and scripting workflows</li>
+  <li>Git-heavy work</li>
+  <li>web development with Node as needed</li>
+  <li>people who want a durable daily-driver environment</li>
+</ul>
+
+<p>It is not ideal for:</p>
+
+<ul>
+  <li>users who want a full Linux desktop as the primary experience</li>
+  <li>heavy GPU-native Linux desktop workflows</li>
+  <li>people who want WSL to behave exactly like a bare-metal Linux install</li>
+</ul>
+
+<p>Those are different use cases and deserve different tools.</p>
+
+<h2 id="final-recommendation">Final recommendation</h2>
+
+<p>If your goal is a power-user workstation on Windows, the best WSL setup is usually the least theatrical one.</p>
+
+<p>Install Ubuntu. Keep your code in Linux space. Add a strong terminal stack. Use Git and SSH properly. Let <code class="language-plaintext highlighter-rouge">uv</code> manage Python projects and tools. Launch Linux GUI apps individually through WSLg when they are actually useful. Avoid the urge to turn WSL into an ersatz desktop distro.</p>
+
+<p>That path is stable, fast, and rebuildable. More importantly, it leaves your energy available for real work instead of continuous environment repair.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#development" class="page__taxonomy-item p-category" rel="tag">development</a><span class="sep">, </span>
+    
+      <a href="/tags/#git" class="page__taxonomy-item p-category" rel="tag">git</a><span class="sep">, </span>
+    
+      <a href="/tags/#linux" class="page__taxonomy-item p-category" rel="tag">linux</a><span class="sep">, </span>
+    
+      <a href="/tags/#productivity" class="page__taxonomy-item p-category" rel="tag">productivity</a><span class="sep">, </span>
+    
+      <a href="/tags/#python" class="page__taxonomy-item p-category" rel="tag">python</a><span class="sep">, </span>
+    
+      <a href="/tags/#terminal" class="page__taxonomy-item p-category" rel="tag">terminal</a><span class="sep">, </span>
+    
+      <a href="/tags/#ubuntu" class="page__taxonomy-item p-category" rel="tag">ubuntu</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows" class="page__taxonomy-item p-category" rel="tag">windows</a><span class="sep">, </span>
+    
+      <a href="/tags/#wsl" class="page__taxonomy-item p-category" rel="tag">wsl</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-11-14T18:10:55+00:00">November 14, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Power-user+WSL+setup+from+scratch%20https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F14%2Fpower-user-wsl-setup-from-scratch.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F14%2Fpower-user-wsl-setup-from-scratch.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/11/14/power-user-wsl-setup-from-scratch.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Power-user+WSL+setup+from+scratch%20https%3A%2F%2Fpspowell.github.io%2F2026%2F11%2F14%2Fpower-user-wsl-setup-from-scratch.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/11/14/installing-jekyll-on-wsl.html" class="pagination--pager" title="Installing Jekyll on WSL (Best Practices Guide)">Previous</a>
+    
+    
+      <a href="/2026/11/15/link-shell-extension-junctions-windows-11.html" class="pagination--pager" title="Link Shell Extension on Windows 11: Install, Use, and Troubleshoot Junctions and Links">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

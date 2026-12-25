@@ -1,0 +1,1169 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>CSharp Toolchains VSCode and Visual Studio | Highland Services</title>
+<meta name="description" content="This guide explains how the C# toolchain works with Visual Studio Code and Visual Studio, how the .NET SDK fits into the picture, and how to configure projects correctly.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="CSharp Toolchains VSCode and Visual Studio">
+<meta property="og:url" content="https://pspowell.github.io/2026/03/11/CSharp-Toolchains-VSCode-and-Visual-Studio.html">
+
+
+  <meta property="og:description" content="This guide explains how the C# toolchain works with Visual Studio Code and Visual Studio, how the .NET SDK fits into the picture, and how to configure projects correctly.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="CSharp Toolchains VSCode and Visual Studio">
+  <meta name="twitter:description" content="This guide explains how the C# toolchain works with Visual Studio Code and Visual Studio, how the .NET SDK fits into the picture, and how to configure projects correctly.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/03/11/CSharp-Toolchains-VSCode-and-Visual-Studio.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-03-11T00:56:48+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/03/11/CSharp-Toolchains-VSCode-and-Visual-Studio.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="CSharp Toolchains VSCode and Visual Studio">
+    <meta itemprop="description" content="This guide explains how the C# toolchain works with Visual Studio Code and Visual Studio, how the .NET SDK fits into the picture, and how to configure projects correctly.">
+    <meta itemprop="datePublished" content="2026-03-11T00:56:48+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/03/11/CSharp-Toolchains-VSCode-and-Visual-Studio.html" itemprop="url">CSharp Toolchains VSCode and Visual Studio
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-03-11T00:56:48+00:00">March 11, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          3 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#overview-of-the-csharp-toolchain">Overview of the C# Toolchain</a></li><li><a href="#the-net-sdk">The .NET SDK</a></li><li><a href="#core-cli-commands">Core CLI Commands</a></li><li><a href="#the-roslyn-compiler">The Roslyn Compiler</a></li><li><a href="#msbuild">MSBuild</a></li><li><a href="#project-files">Project Files</a></li><li><a href="#global-json">global.json</a></li><li><a href="#why-global-json-matters">Why global.json Matters</a></li><li><a href="#visual-studio-code-setup">Visual Studio Code Setup</a></li><li><a href="#typical-vs-code-workflow">Typical VS Code Workflow</a></li><li><a href="#visual-studio-ide">Visual Studio IDE</a></li><li><a href="#cli-vs-ide">CLI vs IDE</a></li><li><a href="#build-configuration">Build Configuration</a></li><li><a href="#running-tests">Running Tests</a></li><li><a href="#publishing-applications">Publishing Applications</a></li><li><a href="#multi-project-solutions">Multi-Project Solutions</a></li><li><a href="#solution-files">Solution Files</a></li><li><a href="#package-management">Package Management</a></li><li><a href="#summary">Summary</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>This guide explains how the C# toolchain works with <strong>Visual Studio Code</strong> and <strong>Visual Studio</strong>, how the .NET SDK fits into the picture, and how to configure projects correctly.</p>
+
+<p>Understanding the toolchain helps when debugging build issues, setting up development environments, or maintaining consistent builds across machines.</p>
+
+<hr />
+
+<h2 id="overview-of-the-csharp-toolchain">Overview of the C# Toolchain</h2>
+
+<p>Modern C# development relies on several components working together.</p>
+
+<p>Typical components include:</p>
+
+<ul>
+  <li>.NET SDK</li>
+  <li>MSBuild</li>
+  <li>Roslyn compiler</li>
+  <li>project files</li>
+  <li>runtime</li>
+  <li>IDE/editor tooling</li>
+</ul>
+
+<p>Visual Studio and VS Code simply sit on top of this system.</p>
+
+<hr />
+
+<h2 id="the-net-sdk">The .NET SDK</h2>
+
+<p>The <strong>.NET SDK</strong> provides the fundamental command-line tools for building and running applications.</p>
+
+<p>Install it from:</p>
+
+<p>https://dotnet.microsoft.com</p>
+
+<p>Verify installation:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet <span class="nt">--version</span>
+</code></pre></div></div>
+
+<p>You should see a version similar to:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>9.0.100
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="core-cli-commands">Core CLI Commands</h2>
+
+<p>Create a project:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet new console
+</code></pre></div></div>
+
+<p>Restore dependencies:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet restore
+</code></pre></div></div>
+
+<p>Build the project:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet build
+</code></pre></div></div>
+
+<p>Run the application:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet run
+</code></pre></div></div>
+
+<p>Publish a release build:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet publish <span class="nt">-c</span> Release
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="the-roslyn-compiler">The Roslyn Compiler</h2>
+
+<p>The <strong>Roslyn compiler</strong> is the C# compiler used by the .NET SDK.</p>
+
+<p>Key responsibilities:</p>
+
+<ul>
+  <li>compiling source code</li>
+  <li>producing assemblies</li>
+  <li>performing static analysis</li>
+  <li>enabling IDE code intelligence</li>
+</ul>
+
+<p>Roslyn is also what powers features such as:</p>
+
+<ul>
+  <li>IntelliSense</li>
+  <li>refactoring</li>
+  <li>diagnostics</li>
+  <li>code analysis</li>
+</ul>
+
+<hr />
+
+<h2 id="msbuild">MSBuild</h2>
+
+<p><strong>MSBuild</strong> is the build engine used by .NET.</p>
+
+<p>Responsibilities include:</p>
+
+<ul>
+  <li>evaluating project files</li>
+  <li>determining build steps</li>
+  <li>resolving dependencies</li>
+  <li>invoking the compiler</li>
+  <li>packaging outputs</li>
+</ul>
+
+<p>When you run:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet build
+</code></pre></div></div>
+
+<p>the SDK is internally invoking MSBuild.</p>
+
+<hr />
+
+<h2 id="project-files">Project Files</h2>
+
+<p>C# projects are typically defined using <code class="language-plaintext highlighter-rouge">.csproj</code> files.</p>
+
+<p>Example:</p>
+
+<div class="language-xml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;Project</span> <span class="na">Sdk=</span><span class="s">"Microsoft.NET.Sdk"</span><span class="nt">&gt;</span>
+
+  <span class="nt">&lt;PropertyGroup&gt;</span>
+    <span class="nt">&lt;OutputType&gt;</span>Exe<span class="nt">&lt;/OutputType&gt;</span>
+    <span class="nt">&lt;TargetFramework&gt;</span>net9.0<span class="nt">&lt;/TargetFramework&gt;</span>
+  <span class="nt">&lt;/PropertyGroup&gt;</span>
+
+<span class="nt">&lt;/Project&gt;</span>
+</code></pre></div></div>
+
+<p>The project file controls:</p>
+
+<ul>
+  <li>target framework</li>
+  <li>build options</li>
+  <li>dependencies</li>
+  <li>output configuration</li>
+</ul>
+
+<hr />
+
+<h2 id="global-json">global.json</h2>
+
+<p>The <code class="language-plaintext highlighter-rouge">global.json</code> file lets you <strong>pin a specific SDK version</strong> for a repository.</p>
+
+<p>This prevents build inconsistencies when different machines have different SDK versions installed.</p>
+
+<p>Example:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
+  </span><span class="nl">"sdk"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="nl">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"9.0.100"</span><span class="w">
+  </span><span class="p">}</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<p>Place <code class="language-plaintext highlighter-rouge">global.json</code> at the <strong>root of the repository</strong>.</p>
+
+<p>The .NET CLI will search upward from the working directory to find it.</p>
+
+<hr />
+
+<h2 id="why-global-json-matters">Why global.json Matters</h2>
+
+<p>Without <code class="language-plaintext highlighter-rouge">global.json</code>, the CLI uses the <strong>latest installed SDK</strong>.</p>
+
+<p>That can cause problems:</p>
+
+<ul>
+  <li>CI builds using a different SDK</li>
+  <li>developers using different SDKs</li>
+  <li>subtle build or runtime differences</li>
+</ul>
+
+<p>Pinning the SDK version improves reproducibility.</p>
+
+<hr />
+
+<h2 id="visual-studio-code-setup">Visual Studio Code Setup</h2>
+
+<p>To use C# in VS Code you typically install the following extensions:</p>
+
+<ul>
+  <li><strong>C#</strong></li>
+  <li><strong>C# Dev Kit</strong></li>
+  <li><strong>.NET Install Tool</strong></li>
+</ul>
+
+<p>These extensions enable:</p>
+
+<ul>
+  <li>IntelliSense</li>
+  <li>debugging</li>
+  <li>project management</li>
+  <li>code navigation</li>
+</ul>
+
+<hr />
+
+<h2 id="typical-vs-code-workflow">Typical VS Code Workflow</h2>
+
+<ol>
+  <li>Install the .NET SDK.</li>
+  <li>Install the C# extension.</li>
+  <li>Open the project folder.</li>
+  <li>Restore dependencies.</li>
+  <li>Build and run.</li>
+</ol>
+
+<p>Example:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet restore
+dotnet build
+dotnet run
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="visual-studio-ide">Visual Studio IDE</h2>
+
+<p>Visual Studio provides a full integrated environment.</p>
+
+<p>It includes:</p>
+
+<ul>
+  <li>GUI project templates</li>
+  <li>designer tools</li>
+  <li>advanced debugging</li>
+  <li>profiling tools</li>
+  <li>built-in package management</li>
+</ul>
+
+<p>Visual Studio internally uses the same:</p>
+
+<ul>
+  <li>MSBuild</li>
+  <li>Roslyn</li>
+  <li>.NET SDK</li>
+</ul>
+
+<p>as the CLI.</p>
+
+<hr />
+
+<h2 id="cli-vs-ide">CLI vs IDE</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tool</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dotnet CLI</td>
+      <td>scripting and automation</td>
+    </tr>
+    <tr>
+      <td>VS Code</td>
+      <td>lightweight editor</td>
+    </tr>
+    <tr>
+      <td>Visual Studio</td>
+      <td>full development IDE</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="build-configuration">Build Configuration</h2>
+
+<p>Typical configurations include:</p>
+
+<ul>
+  <li>Debug</li>
+  <li>Release</li>
+</ul>
+
+<p>Example build command:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet build <span class="nt">-c</span> Release
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="running-tests">Running Tests</h2>
+
+<p>If the project includes tests:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet <span class="nb">test</span>
+</code></pre></div></div>
+
+<p>This runs all unit tests using the configured test framework.</p>
+
+<hr />
+
+<h2 id="publishing-applications">Publishing Applications</h2>
+
+<p>Publishing produces deployable artifacts.</p>
+
+<p>Example:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet publish <span class="nt">-c</span> Release
+</code></pre></div></div>
+
+<p>Outputs are typically placed in:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bin/Release/{framework}/publish
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="multi-project-solutions">Multi-Project Solutions</h2>
+
+<p>Larger applications often use multiple projects.</p>
+
+<p>Example structure:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>src/
+  app/
+  library/
+tests/
+  unit-tests/
+</code></pre></div></div>
+
+<p>Solutions (<code class="language-plaintext highlighter-rouge">.sln</code> files) organize these projects.</p>
+
+<hr />
+
+<h2 id="solution-files">Solution Files</h2>
+
+<p>Create a solution:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet new sln
+</code></pre></div></div>
+
+<p>Add a project:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet sln add project.csproj
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="package-management">Package Management</h2>
+
+<p>Dependencies are usually added via NuGet.</p>
+
+<p>Example:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet add package Newtonsoft.Json
+</code></pre></div></div>
+
+<p>Restore packages:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>dotnet restore
+</code></pre></div></div>
+
+<hr />
+
+<h2 id="summary">Summary</h2>
+
+<p>The C# development toolchain consists of:</p>
+
+<ul>
+  <li>the .NET SDK</li>
+  <li>Roslyn compiler</li>
+  <li>MSBuild</li>
+  <li>project files</li>
+  <li>editors or IDEs</li>
+</ul>
+
+<p>VS Code and Visual Studio simply provide different user interfaces over the same underlying tools.</p>
+
+<p>Understanding these layers helps when:</p>
+
+<ul>
+  <li>debugging builds</li>
+  <li>configuring CI systems</li>
+  <li>maintaining consistent development environments.</li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#csharp" class="page__taxonomy-item p-category" rel="tag">csharp</a><span class="sep">, </span>
+    
+      <a href="/tags/#dotnet" class="page__taxonomy-item p-category" rel="tag">dotnet</a><span class="sep">, </span>
+    
+      <a href="/tags/#toolchains" class="page__taxonomy-item p-category" rel="tag">toolchains</a><span class="sep">, </span>
+    
+      <a href="/tags/#visual-studio" class="page__taxonomy-item p-category" rel="tag">visual-studio</a><span class="sep">, </span>
+    
+      <a href="/tags/#vscode" class="page__taxonomy-item p-category" rel="tag">vscode</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#coding-automation" class="page__taxonomy-item p-category" rel="tag">Coding & Automation</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-03-11T00:56:48+00:00">March 11, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=CSharp+Toolchains+VSCode+and+Visual+Studio%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F11%2FCSharp-Toolchains-VSCode-and-Visual-Studio.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F11%2FCSharp-Toolchains-VSCode-and-Visual-Studio.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/03/11/CSharp-Toolchains-VSCode-and-Visual-Studio.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=CSharp+Toolchains+VSCode+and+Visual+Studio%20https%3A%2F%2Fpspowell.github.io%2F2026%2F03%2F11%2FCSharp-Toolchains-VSCode-and-Visual-Studio.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/03/10/rye-bread-recipes.html" class="pagination--pager" title="Four Rye Sourdough Bread Recipes">Previous</a>
+    
+    
+      <a href="/2026/03/11/google-gemini-reference-guide.html" class="pagination--pager" title="The Complete Google Gemini Reference Guide">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

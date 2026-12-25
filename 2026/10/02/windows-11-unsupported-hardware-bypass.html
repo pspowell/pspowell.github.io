@@ -1,0 +1,919 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Installing Windows 11 on Unsupported Hardware (TPM 2.0 / CPU Bypass) | Highland Services</title>
+<meta name="description" content="When Windows 11 Setup reports “This PC doesn’t currently meet Windows 11 system requirements”, the usual causes are…">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Installing Windows 11 on Unsupported Hardware (TPM 2.0 / CPU Bypass)">
+<meta property="og:url" content="https://pspowell.github.io/2026/10/02/windows-11-unsupported-hardware-bypass.html">
+
+
+  <meta property="og:description" content="When Windows 11 Setup reports “This PC doesn’t currently meet Windows 11 system requirements”, the usual causes are…">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Installing Windows 11 on Unsupported Hardware (TPM 2.0 / CPU Bypass)">
+  <meta name="twitter:description" content="When Windows 11 Setup reports “This PC doesn’t currently meet Windows 11 system requirements”, the usual causes are…">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/10/02/windows-11-unsupported-hardware-bypass.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-10-02T12:47:02+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/10/02/windows-11-unsupported-hardware-bypass.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Installing Windows 11 on Unsupported Hardware (TPM 2.0 / CPU Bypass)">
+    <meta itemprop="description" content="When Windows 11 Setup reports “This PC doesn’t currently meet Windows 11 system requirements”, the usual causes are…">
+    <meta itemprop="datePublished" content="2026-10-02T12:47:02+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/10/02/windows-11-unsupported-hardware-bypass.html" itemprop="url">Installing Windows 11 on Unsupported Hardware (TPM 2.0 / CPU Bypass)
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-10-02T12:47:02+00:00">October 2, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          2 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#quick-comparison">Quick Comparison</a></li><li><a href="#method-1--registry-key-microsofts-own-workaround">Method 1 — Registry Key (Microsoft’s Own Workaround)</a></li><li><a href="#method-2--server-setup-trick-no-tpm-required">Method 2 — “Server” Setup Trick (No TPM Required)</a></li><li><a href="#method-3--rufus-usb-easiest">Method 3 — Rufus USB (Easiest)</a></li><li><a href="#method-4--clean-install-registry-bypass-no-rufus">Method 4 — Clean-Install Registry Bypass (No Rufus)</a></li><li><a href="#hard-limit-cpu-instruction-support">Hard Limit: CPU Instruction Support</a></li><li><a href="#downsides-of-running-unsupported">Downsides of Running Unsupported</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>When Windows 11 Setup reports <strong>“This PC doesn’t currently meet Windows 11 system requirements”</strong>, the usual causes are:</p>
+
+<ul>
+  <li>The PC must support TPM 2.0.</li>
+  <li>The processor isn’t supported for this version of Windows.</li>
+</ul>
+
+<p>The four methods below get around those checks. Choose based on whether you want to <strong>keep your files and apps</strong> (in-place upgrade) or <strong>start fresh</strong> (clean install).</p>
+
+<h2 id="quick-comparison">Quick Comparison</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Method</th>
+      <th>Type</th>
+      <th>Needs TPM 1.2?</th>
+      <th>Tools Needed</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1. MoSetup registry key</td>
+      <td>In-place upgrade</td>
+      <td>Yes</td>
+      <td>Windows 11 ISO</td>
+    </tr>
+    <tr>
+      <td>2. <code class="language-plaintext highlighter-rouge">setupprep.exe /product server</code></td>
+      <td>In-place upgrade</td>
+      <td>No</td>
+      <td>Windows 11 ISO</td>
+    </tr>
+    <tr>
+      <td>3. Rufus USB</td>
+      <td>Clean install or upgrade</td>
+      <td>No</td>
+      <td>Rufus + ISO + USB drive</td>
+    </tr>
+    <tr>
+      <td>4. LabConfig registry keys</td>
+      <td>Clean install</td>
+      <td>No</td>
+      <td>Windows 11 USB</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="method-1--registry-key-microsofts-own-workaround">Method 1 — Registry Key (Microsoft’s Own Workaround)</h2>
+
+<p>Save the following as <code class="language-plaintext highlighter-rouge">AllowUnsupportedUpgrade.reg</code>:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\Setup\MoSetup]
+"AllowUpgradesWithUnsupportedTPMOrCPU"=dword:00000001
+</code></pre></div></div>
+
+<p>Steps:</p>
+
+<ol>
+  <li>Double-click the <code class="language-plaintext highlighter-rouge">.reg</code> file and accept the prompts.</li>
+  <li>Reboot.</li>
+  <li>Mount the Windows 11 ISO and run <code class="language-plaintext highlighter-rouge">setup.exe</code> from it.</li>
+</ol>
+
+<p><strong>Notes:</strong></p>
+
+<ul>
+  <li>The Windows 11 Installation Assistant ignores this key. You must run <code class="language-plaintext highlighter-rouge">setup.exe</code> from the ISO.</li>
+  <li>This method still needs <strong>at least TPM 1.2</strong>. With no TPM at all, use Method 2 or 3.</li>
+</ul>
+
+<h2 id="method-2--server-setup-trick-no-tpm-required">Method 2 — “Server” Setup Trick (No TPM Required)</h2>
+
+<ol>
+  <li>Mount the Windows 11 ISO.</li>
+  <li>Open a Command Prompt as Administrator.</li>
+  <li>Run the following, replacing <code class="language-plaintext highlighter-rouge">D:</code> with your mounted drive letter:</li>
+</ol>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>D:\sources\setupprep.exe /product server
+</code></pre></div></div>
+
+<p>Setup will say “Windows Server”, but it installs normal Windows 11 and skips the hardware checks. Your files and apps are kept.</p>
+
+<h2 id="method-3--rufus-usb-easiest">Method 3 — Rufus USB (Easiest)</h2>
+
+<ol>
+  <li>Download Rufus from <a href="https://rufus.ie">rufus.ie</a>.</li>
+  <li>Select the Windows 11 ISO and write it to a USB drive.</li>
+  <li>When prompted, check <strong>“Remove requirement for 4GB+ RAM, Secure Boot and TPM 2.0.”</strong></li>
+  <li>Then do one of the following:
+    <ul>
+      <li><strong>Clean install:</strong> boot from the USB.</li>
+      <li><strong>Upgrade:</strong> run <code class="language-plaintext highlighter-rouge">setup.exe</code> from the USB while in Windows.</li>
+    </ul>
+  </li>
+</ol>
+
+<h2 id="method-4--clean-install-registry-bypass-no-rufus">Method 4 — Clean-Install Registry Bypass (No Rufus)</h2>
+
+<ol>
+  <li>Boot from a standard Windows 11 USB.</li>
+  <li>At the first setup screen, press <strong>Shift+F10</strong> to open a command prompt.</li>
+  <li>Run <code class="language-plaintext highlighter-rouge">regedit</code>.</li>
+  <li>Go to <code class="language-plaintext highlighter-rouge">HKEY_LOCAL_MACHINE\SYSTEM\Setup</code> and create a new key named <code class="language-plaintext highlighter-rouge">LabConfig</code>.</li>
+  <li>Inside <code class="language-plaintext highlighter-rouge">LabConfig</code>, create these DWORD (32-bit) values, each set to <code class="language-plaintext highlighter-rouge">1</code>:
+    <ul>
+      <li><code class="language-plaintext highlighter-rouge">BypassTPMCheck</code></li>
+      <li><code class="language-plaintext highlighter-rouge">BypassSecureBootCheck</code></li>
+      <li><code class="language-plaintext highlighter-rouge">BypassCPUCheck</code></li>
+    </ul>
+  </li>
+  <li>Close regedit and the command prompt, then continue setup.</li>
+</ol>
+
+<h2 id="hard-limit-cpu-instruction-support">Hard Limit: CPU Instruction Support</h2>
+
+<p>Windows 11 <strong>24H2 and later</strong> need a CPU that supports <strong>SSE4.2 and POPCNT</strong>. That covers roughly:</p>
+
+<ul>
+  <li>Intel Core 2nd gen (Sandy Bridge) and newer</li>
+  <li>AMD processors from about 2011 onward</li>
+</ul>
+
+<p>On older CPUs, <strong>none of these bypasses work</strong>. Windows 11 will either refuse to install or fail to boot.</p>
+
+<h2 id="downsides-of-running-unsupported">Downsides of Running Unsupported</h2>
+
+<ul>
+  <li><strong>Updates:</strong> Microsoft doesn’t guarantee updates on unsupported hardware. In practice monthly updates have kept arriving, but each annual feature update usually means repeating the bypass.</li>
+  <li><strong>Watermark:</strong> Settings may show a “System requirements not met” notice. It’s cosmetic and doesn’t affect anything.</li>
+  <li><strong>Backups:</strong> Back up first, especially before an in-place upgrade.</li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#bypass" class="page__taxonomy-item p-category" rel="tag">bypass</a><span class="sep">, </span>
+    
+      <a href="/tags/#how-to" class="page__taxonomy-item p-category" rel="tag">how-to</a><span class="sep">, </span>
+    
+      <a href="/tags/#registry" class="page__taxonomy-item p-category" rel="tag">registry</a><span class="sep">, </span>
+    
+      <a href="/tags/#rufus" class="page__taxonomy-item p-category" rel="tag">rufus</a><span class="sep">, </span>
+    
+      <a href="/tags/#tpm" class="page__taxonomy-item p-category" rel="tag">tpm</a><span class="sep">, </span>
+    
+      <a href="/tags/#upgrade" class="page__taxonomy-item p-category" rel="tag">upgrade</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows-11" class="page__taxonomy-item p-category" rel="tag">windows-11</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#windows-pc-help" class="page__taxonomy-item p-category" rel="tag">Windows & PC Help</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-10-02T12:47:02+00:00">October 2, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Installing+Windows+11+on+Unsupported+Hardware+%28TPM+2.0+%2F+CPU+Bypass%29%20https%3A%2F%2Fpspowell.github.io%2F2026%2F10%2F02%2Fwindows-11-unsupported-hardware-bypass.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F10%2F02%2Fwindows-11-unsupported-hardware-bypass.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/10/02/windows-11-unsupported-hardware-bypass.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Installing+Windows+11+on+Unsupported+Hardware+%28TPM+2.0+%2F+CPU+Bypass%29%20https%3A%2F%2Fpspowell.github.io%2F2026%2F10%2F02%2Fwindows-11-unsupported-hardware-bypass.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/10/02/urbana-thor-data-center-timeline.html" class="pagination--pager" title="The Thor Equities Data Center in Urbana, Ohio: Background and Timeline">Previous</a>
+    
+    
+      <a href="/2026/10/18/welding-cart-build-plan.html" class="pagination--pager" title="Welding Cart Build Plan: Drawing, Cut List and Assembly">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

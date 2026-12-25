@@ -1,0 +1,930 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Flyby11 – Upgrade Unsupported PCs to Windows 11 | Highland Services</title>
+<meta name="description" content="Flyby11 is an open-source tool designed to let you upgrade a Windows 10 (or older) system to Windows 11 — even if your hardware doesn’t meet Microsoft’s official requirements. It bypasses checks for TPM, Secure Boot…">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Flyby11 – Upgrade Unsupported PCs to Windows 11">
+<meta property="og:url" content="https://pspowell.github.io/2025/10/06/Flyby11-Upgrade-Tool.html">
+
+
+  <meta property="og:description" content="Flyby11 is an open-source tool designed to let you upgrade a Windows 10 (or older) system to Windows 11 — even if your hardware doesn’t meet Microsoft’s official requirements. It bypasses checks for TPM, Secure Boot…">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Flyby11 – Upgrade Unsupported PCs to Windows 11">
+  <meta name="twitter:description" content="Flyby11 is an open-source tool designed to let you upgrade a Windows 10 (or older) system to Windows 11 — even if your hardware doesn’t meet Microsoft’s official requirements. It bypasses checks for TPM, Secure Boot…">
+  <meta name="twitter:url" content="https://pspowell.github.io/2025/10/06/Flyby11-Upgrade-Tool.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2025-10-06T12:18:50+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2025/10/06/Flyby11-Upgrade-Tool.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Flyby11 – Upgrade Unsupported PCs to Windows 11">
+    <meta itemprop="description" content="Flyby11 is an open-source tool designed to let you upgrade a Windows 10 (or older) system to Windows 11 — even if your hardware doesn’t meet Microsoft’s official requirements. It bypasses checks for TPM, Secure Boot…">
+    <meta itemprop="datePublished" content="2025-10-06T12:18:50+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2025/10/06/Flyby11-Upgrade-Tool.html" itemprop="url">Flyby11 – Upgrade Unsupported PCs to Windows 11
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2025-10-06T12:18:50+00:00">October 6, 2025</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          2 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#what-is-flyby11">What is Flyby11?</a></li><li><a href="#how-to-get-flyby11-or-flyoobe">How to Get Flyby11 (or Flyoobe)</a><ul><li><a href="#1-download-from-github">1. Download from GitHub</a></li><li><a href="#2-choose-the-right-version">2. Choose the Right Version</a></li><li><a href="#3-verify-and-whitelist">3. Verify and Whitelist</a></li></ul></li><li><a href="#how-to-use-flyby11--flyoobe">How to Use Flyby11 / Flyoobe</a><ul><li><a href="#before-you-begin">Before You Begin</a></li><li><a href="#step-by-step-upgrade">Step-by-Step Upgrade</a></li></ul></li><li><a href="#after-the-upgrade">After the Upgrade</a></li><li><a href="#example-results">Example Results</a></li><li><a href="#risks-and-warnings">Risks and Warnings</a></li><li><a href="#summary">Summary</a></li></ul>
+            </nav>
+          </aside>
+        
+        <h2 id="what-is-flyby11">What is Flyby11?</h2>
+
+<p><strong>Flyby11</strong> is an open-source tool designed to let you upgrade a Windows 10 (or older) system to Windows 11 — even if your hardware doesn’t meet Microsoft’s official requirements.<br />
+It bypasses checks for <strong>TPM</strong>, <strong>Secure Boot</strong>, and certain unsupported <strong>CPUs</strong>, making it possible to install Windows 11 on otherwise blocked devices.</p>
+
+<p>The project is maintained by <strong>Builtbybel</strong> on GitHub:<br />
+➡️ <a href="https://github.com/builtbybel/Flyby11">https://github.com/builtbybel/Flyby11</a></p>
+
+<p>Flyby11 has since evolved into a broader tool called <strong>Flyoobe</strong>, which includes Flyby11’s bypass logic plus post-install features like OOBE customization, debloating, and personalization:<br />
+➡️ <a href="https://github.com/builtbybel/Flyoobe">https://github.com/builtbybel/Flyoobe</a></p>
+
+<blockquote>
+  <p>⚠️ Note: Some newer Windows 11 versions (like 24H2) include hardware checks that can’t always be bypassed, such as the POPCNT instruction requirement.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="how-to-get-flyby11-or-flyoobe">How to Get Flyby11 (or Flyoobe)</h2>
+
+<h3 id="1-download-from-github">1. Download from GitHub</h3>
+<p>The official builds are published on GitHub:</p>
+
+<ul>
+  <li>
+    <p><strong>Flyby11 Classic:</strong><br />
+<a href="https://github.com/builtbybel/Flyby11/releases">https://github.com/builtbybel/Flyby11/releases</a></p>
+  </li>
+  <li>
+    <p><strong>Flyoobe (Next Generation):</strong><br />
+<a href="https://github.com/builtbybel/Flyoobe/releases">https://github.com/builtbybel/Flyoobe/releases</a></p>
+  </li>
+</ul>
+
+<h3 id="2-choose-the-right-version">2. Choose the Right Version</h3>
+<ul>
+  <li><em>Classic Flyby11</em> → Focused on performing the in-place upgrade bypass.</li>
+  <li><em>Flyoobe Toolkit</em> → Includes Flyby11 plus additional tools for customizing the Out-Of-Box-Experience and system cleanup.</li>
+</ul>
+
+<h3 id="3-verify-and-whitelist">3. Verify and Whitelist</h3>
+<p>Verify the download source and checksum.<br />
+Windows Defender may flag it as a “hack tool” or “PUA” (Potentially Unwanted App). If so, review your <strong>Protection History</strong> and allow the file manually.</p>
+
+<hr />
+
+<h2 id="how-to-use-flyby11--flyoobe">How to Use Flyby11 / Flyoobe</h2>
+
+<h3 id="before-you-begin">Before You Begin</h3>
+<ul>
+  <li>Back up your data or create a full system image.</li>
+  <li>Ensure you have at least 20–40 GB of free disk space.</li>
+  <li>Keep your current Windows up-to-date for the smoothest upgrade.</li>
+  <li>Expect some trial-and-error on older hardware.</li>
+</ul>
+
+<hr />
+
+<h3 id="step-by-step-upgrade">Step-by-Step Upgrade</h3>
+
+<ol>
+  <li>
+    <p><strong>Run the executable</strong><br />
+Launch <code class="language-plaintext highlighter-rouge">Flyby11.exe</code> or <code class="language-plaintext highlighter-rouge">Flyoobe.exe</code>. The tool will detect your OS and system configuration.</p>
+  </li>
+  <li><strong>Select or provide a Windows 11 ISO</strong>
+    <ul>
+      <li>Drag and drop an ISO file into the window.</li>
+      <li>Or let the app download a current ISO via built-in Media Creation Tool or Fido script.</li>
+    </ul>
+  </li>
+  <li>
+    <p><strong>Patch the installer</strong><br />
+The app applies internal registry and setup modifications to skip TPM, Secure Boot, and CPU checks.</p>
+  </li>
+  <li>
+    <p><strong>Start the upgrade</strong><br />
+Flyby11 launches the Windows Setup process.<br />
+Choose “Keep files and apps” if you want an in-place upgrade.<br />
+The setup uses a patched “Server setup” variant to skip hardware validation.</p>
+  </li>
+  <li><strong>Let installation complete</strong><br />
+The system will reboot several times.<br />
+After finishing, you’ll boot into Windows 11 with your files and apps intact.</li>
+</ol>
+
+<hr />
+
+<h2 id="after-the-upgrade">After the Upgrade</h2>
+
+<ul>
+  <li><strong>Driver check:</strong> Update or install missing drivers via Device Manager.</li>
+  <li><strong>Windows Update:</strong> You might need to fetch updates manually using the <a href="https://www.catalog.update.microsoft.com">Microsoft Update Catalog</a>.</li>
+  <li><strong>Disk cleanup:</strong> Optionally remove <code class="language-plaintext highlighter-rouge">Windows.old</code> to reclaim space.</li>
+  <li><strong>Flyoobe features:</strong> Use Flyoobe for further personalization and post-setup cleanup.</li>
+</ul>
+
+<hr />
+
+<h2 id="example-results">Example Results</h2>
+
+<p>Users have reported success upgrading older PCs — even those with 3rd- or 4th-gen Intel CPUs — using Flyby11.<br />
+One Reddit user noted:</p>
+
+<blockquote>
+  <p>“I found this app called Flyby11, which lets you dodge Windows 11 system requirements … upgrade your PC to Windows 11.”</p>
+</blockquote>
+
+<p>Community discussions:</p>
+<ul>
+  <li><a href="https://msfn.org/board/topic/186517-flyby-11-upgrade-to-windows-11-on-unsupported-pcs/">MSFN Forum Thread</a></li>
+  <li><a href="https://hardforum.com/threads/flyby11-is-actually-pretty-nice-to-upgrade-an-unsupported-machine-to-win11.2041888/">HardForum Post</a></li>
+  <li><a href="https://www.minitool.com/news/bypass-windows-11-system-requirements-with-flyby11.html">MiniTool Walkthrough</a></li>
+</ul>
+
+<hr />
+
+<h2 id="risks-and-warnings">Risks and Warnings</h2>
+
+<ul>
+  <li>This is <strong>not officially supported</strong> by Microsoft.</li>
+  <li>Future Windows releases may render bypasses ineffective.</li>
+  <li>Some security or feature updates may be withheld.</li>
+  <li>Your antivirus may quarantine the executable.</li>
+  <li>Proceed only if you understand and accept the risks.</li>
+</ul>
+
+<hr />
+
+<h2 id="summary">Summary</h2>
+
+<p><strong>Flyby11</strong> is a streamlined way to upgrade an unsupported PC to Windows 11 by bypassing TPM, Secure Boot, and CPU checks.<br />
+Its successor, <strong>Flyoobe</strong>, integrates Flyby11’s logic into a more flexible setup-and-customization toolkit.</p>
+
+<p><strong>In short:</strong></p>
+<ol>
+  <li>Download from GitHub.</li>
+  <li>Run the app and supply a Windows 11 ISO.</li>
+  <li>Let it patch and start the upgrade.</li>
+  <li>Reboot and enjoy Windows 11 — unsupported hardware and all.</li>
+</ol>
+
+<hr />
+
+<p><em>References:</em></p>
+<ul>
+  <li><a href="https://github.com/builtbybel/Flyby11">Flyby11 on GitHub</a></li>
+  <li><a href="https://github.com/builtbybel/Flyoobe">Flyoobe on GitHub</a></li>
+  <li><a href="https://www.minitool.com/news/bypass-windows-11-system-requirements-with-flyby11.html">MiniTool Article</a></li>
+  <li><a href="https://www.ghacks.net/2025/07/17/windows-10-to-11-upgrader-flyby11-gets-a-convenient-option-for-downloading-the-windows-11-iso/">Ghacks.net Coverage</a></li>
+</ul>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#flyby11" class="page__taxonomy-item p-category" rel="tag">Flyby11</a><span class="sep">, </span>
+    
+      <a href="/tags/#flyoobe" class="page__taxonomy-item p-category" rel="tag">Flyoobe</a><span class="sep">, </span>
+    
+      <a href="/tags/#system-utilities" class="page__taxonomy-item p-category" rel="tag">System Utilities</a><span class="sep">, </span>
+    
+      <a href="/tags/#upgrade-tools" class="page__taxonomy-item p-category" rel="tag">Upgrade Tools</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows-11" class="page__taxonomy-item p-category" rel="tag">Windows 11</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#windows-pc-help" class="page__taxonomy-item p-category" rel="tag">Windows & PC Help</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-10-06T12:18:50+00:00">October 6, 2025</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Flyby11+%E2%80%93+Upgrade+Unsupported+PCs+to+Windows+11%20https%3A%2F%2Fpspowell.github.io%2F2025%2F10%2F06%2FFlyby11-Upgrade-Tool.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2025%2F10%2F06%2FFlyby11-Upgrade-Tool.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2025/10/06/Flyby11-Upgrade-Tool.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Flyby11+%E2%80%93+Upgrade+Unsupported+PCs+to+Windows+11%20https%3A%2F%2Fpspowell.github.io%2F2025%2F10%2F06%2FFlyby11-Upgrade-Tool.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2025/10/06/DISM-vs-SDCLT-vs-Disk2VHD.html" class="pagination--pager" title="DISM vs SDCLT vs Disk2VHD – Choosing the Right Backup Tool">Previous</a>
+    
+    
+      <a href="/fix-windows-iso/" class="pagination--pager" title="Fix Windows ISO Script (v3.1)">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>

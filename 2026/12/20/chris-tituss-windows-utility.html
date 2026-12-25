@@ -1,0 +1,894 @@
+
+
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.28.1 by Michael Rose
+  Copyright 2013-2026 Michael Rose - mademistakes.com | @mmistakes
+  Copyright 2024-2026 iBug - ibugone.com | @iBug
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+
+<html lang="en-US" class="no-js" dir="ltr">
+  <head>
+    
+<meta charset="utf-8">
+
+
+<!-- begin _includes/seo.html --><title>Chris Titus’s Windows Utility: Tune Up Windows With One Command | Highland Services</title>
+<meta name="description" content="One line typed into an administrator PowerShell window opens a free toolbox for installing programs, turning off clutter and fixing Windows Update. Here’s how to run it safely.">
+
+
+  <meta name="author" content="Preston Powell">
+  
+  <meta property="article:author" content="Preston Powell">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Highland Services">
+<meta property="og:title" content="Chris Titus’s Windows Utility: Tune Up Windows With One Command">
+<meta property="og:url" content="https://pspowell.github.io/2026/12/20/chris-tituss-windows-utility.html">
+
+
+  <meta property="og:description" content="One line typed into an administrator PowerShell window opens a free toolbox for installing programs, turning off clutter and fixing Windows Update. Here’s how to run it safely.">
+
+
+
+  <meta property="og:image" content="https://pspowell.github.io/assets/me.png">
+  
+
+
+
+  <meta name="twitter:site" content="@pspowell71">
+  <meta name="twitter:title" content="Chris Titus’s Windows Utility: Tune Up Windows With One Command">
+  <meta name="twitter:description" content="One line typed into an administrator PowerShell window opens a free toolbox for installing programs, turning off clutter and fixing Windows Update. Here’s how to run it safely.">
+  <meta name="twitter:url" content="https://pspowell.github.io/2026/12/20/chris-tituss-windows-utility.html">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+      <meta name="twitter:image" content="https://pspowell.github.io/assets/me.png">
+      
+    
+  
+
+  
+
+
+
+
+
+  <meta property="article:published_time" content="2026-12-20T16:45:00+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://pspowell.github.io/2026/12/20/chris-tituss-windows-utility.html">
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Highland Services Feed">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+  
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css"></noscript>
+
+
+
+    <!-- Phone home-screen icons. Desktop tabs and toolbars keep using /favicon.ico -->
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  </head>
+
+  <body class="layout--single">
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary navigation">
+        
+        <a class="site-title" href="/">
+          Highland Services
+          <span class="site-subtitle">Making complex things a little easier</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a
+                href="/categories/windows-pc-help/"
+                
+                
+              >Windows & PC</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/coding-automation/"
+                
+                
+              >Coding</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/ai-chat-tools/"
+                
+                
+              >AI</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/kitchen-recipes/"
+                
+                
+              >Recipes</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/home-shop-diy/"
+                
+                
+              >DIY</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/local-interest/"
+                
+                
+              >Local</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/categories/"
+                
+                
+              >All Topics</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/about/"
+                
+                
+              >About</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="https://pspowell.github.io/">
+        <img src="/assets/me.png" alt="Preston Powell" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="https://pspowell.github.io/" itemprop="url">Preston Powell</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Making complex things a little easier.</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-location-dot" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Central Ohio</span>
+        </li>
+      
+
+      
+        
+          
+            <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i><span class="label">Facebook</span></a></li>
+          
+        
+          
+            <li><a href="https://x.com/pspowell71" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span class="label">X / Twitter</span></a></li>
+          
+        
+      
+
+      
+
+      
+        <li>
+          <a href="mailto:pspowell@gmail.com" rel="me" class="u-email">
+            <meta itemprop="email" content="pspowell@gmail.com" />
+            <i class="fas fa-fw fa-square-envelope" aria-hidden="true"></i><span class="label">Email</span>
+          </a>
+        </li>
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Chris Titus’s Windows Utility: Tune Up Windows With One Command">
+    <meta itemprop="description" content="One line typed into an administrator PowerShell window opens a free toolbox for installing programs, turning off clutter and fixing Windows Update. Here’s how to run it safely.">
+    <meta itemprop="datePublished" content="2026-12-20T16:45:00+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="https://pspowell.github.io/2026/12/20/chris-tituss-windows-utility.html" itemprop="url">Chris Titus’s Windows Utility: Tune Up Windows With One Command
+</a>
+          </h1>
+          
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-20T16:45:00+00:00">December 20, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+          <aside class="sidebar__right sticky">
+            <nav class="toc" aria-label="Table of contents">
+              <header><h4 class="nav__title"><i class="fas fa-file-alt"></i> On this page</h4></header>
+              <ul class="toc__menu"><li><a href="#step-1-open-powershell-as-administrator">Step 1: Open PowerShell as Administrator</a></li><li><a href="#step-2-type-the-command">Step 2: Type the command</a><ul><li><a href="#what-that-line-means-in-plain-english">What that line means, in plain English</a></li></ul></li><li><a href="#a-word-of-caution-first">A word of caution first</a></li><li><a href="#whats-inside-the-tabs">What’s inside: the tabs</a><ul><li><a href="#install">Install</a></li><li><a href="#tweaks">Tweaks</a></li><li><a href="#config">Config</a></li><li><a href="#updates">Updates</a></li><li><a href="#win11-creator-formerly-microwin">Win11 Creator (formerly MicroWin)</a></li></ul></li><li><a href="#if-something-goes-wrong">If something goes wrong</a></li><li><a href="#quick-reference">Quick reference</a></li></ul>
+            </nav>
+          </aside>
+        
+        <p>Every new Windows PC arrives with things you didn’t ask for: trial programs, ads in the Start menu, background “telemetry” that reports back to Microsoft, and settings buried six menus deep. Chris Titus, a long-time Windows and Linux YouTuber, built a free tool that pulls all of that into one window. Its official name is <strong>Chris Titus Tech’s Windows Utility</strong>, and most people just call it <strong>WinUtil</strong>.</p>
+
+<p>You don’t download or install it like a normal program. You type one short line into PowerShell, and the toolbox opens.</p>
+
+<h2 id="step-1-open-powershell-as-administrator">Step 1: Open PowerShell as Administrator</h2>
+
+<p>WinUtil changes system-wide settings, so it needs administrator rights. It won’t work in a normal PowerShell window.</p>
+
+<p>Either of these works:</p>
+
+<ul>
+  <li><strong>Right-click the Start button</strong> and choose <strong>Terminal (Admin)</strong> (or <strong>Windows PowerShell (Admin)</strong> on some PCs).</li>
+  <li>Or press the <strong>Windows key</strong>, type <code class="language-plaintext highlighter-rouge">PowerShell</code>, then press <strong>Ctrl + Shift + Enter</strong> instead of plain Enter.</li>
+</ul>
+
+<p>Windows will ask “Do you want to allow this app to make changes?” Click <strong>Yes</strong>. The window’s title bar should now say <strong>Administrator</strong>.</p>
+
+<h2 id="step-2-type-the-command">Step 2: Type the command</h2>
+
+<p>Type this exactly and press <strong>Enter</strong>:</p>
+
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">irm</span><span class="w"> </span><span class="nx">christitus.com/win</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">iex</span><span class="w">
+</span></code></pre></div></div>
+
+<p>After a few seconds the WinUtil window opens. You can leave the blue PowerShell window open behind it, because it shows what the tool is doing.</p>
+
+<h3 id="what-that-line-means-in-plain-english">What that line means, in plain English</h3>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">irm</code> is short for <strong>Invoke-RestMethod</strong>. It means “go fetch this from the internet.”</li>
+  <li><code class="language-plaintext highlighter-rouge">christitus.com/win</code> is the address of the WinUtil script.</li>
+  <li>The <code class="language-plaintext highlighter-rouge">|</code> (a “pipe,” Shift + backslash) hands what was fetched to the next command.</li>
+  <li><code class="language-plaintext highlighter-rouge">iex</code> is short for <strong>Invoke-Expression</strong>. It means “run it.”</li>
+</ul>
+
+<p>So the whole line says: <em>download Chris Titus’s script and run it right now.</em> Nothing is installed permanently. When you close the window, the tool is gone until you run the line again, and each time you get the newest version.</p>
+
+<h2 id="a-word-of-caution-first">A word of caution first</h2>
+
+<p>“Download and run” is powerful, and it’s exactly how bad actors trick people too. A few rules keep you safe:</p>
+
+<ul>
+  <li><strong>Type the address yourself.</strong> Only use <code class="language-plaintext highlighter-rouge">christitus.com/win</code>. Never paste a “WinUtil” command from a comment, an email or a stranger’s video. A look-alike address could run anything.</li>
+  <li><strong>Make a restore point or a backup first.</strong> WinUtil offers a restore point before it applies tweaks, and that’s your undo button. A full image backup (Macrium Reflect, for example) is even better.</li>
+  <li><strong>Change a little at a time.</strong> Don’t tick every box. If something breaks, you’ll know which change did it.</li>
+  <li><strong>The tool is free.</strong> Chris sells an optional <code class="language-plaintext highlighter-rouge">.exe</code> version at cttstore.com to fund the project, but you don’t need to buy anything to use the command.</li>
+</ul>
+
+<h2 id="whats-inside-the-tabs">What’s inside: the tabs</h2>
+
+<h3 id="install">Install</h3>
+
+<p>A long checklist of popular free programs: browsers, 7-Zip, VLC, Zoom, password managers, utilities and more. Tick what you want and click <strong>Install</strong>, and WinUtil installs them all in one go using Microsoft’s own installer service (<code class="language-plaintext highlighter-rouge">winget</code>). There’s also an <strong>Upgrade All</strong> button that updates every program it knows about at once. This is the single most useful tab for setting up a new PC.</p>
+
+<h3 id="tweaks">Tweaks</h3>
+
+<p>This is where you turn Windows down a notch. It has ready-made groups at the top:</p>
+
+<ul>
+  <li><strong>Standard:</strong> the safe set most people should pick. It turns off telemetry (data sent to Microsoft), trims background services and removes some clutter.</li>
+  <li><strong>Minimal:</strong> even lighter changes.</li>
+  <li><strong>Advanced:</strong> stronger changes for people who know what each one does. Read the description before ticking any of these.</li>
+</ul>
+
+<p>Hover over any item to see what it does. Click <strong>Run Tweaks</strong> when you’re ready. If you change your mind, there’s an <strong>Undo Selected Tweaks</strong> button.</p>
+
+<h3 id="config">Config</h3>
+
+<p>Two handy things live here:</p>
+
+<ul>
+  <li><strong>Windows Features:</strong> checkboxes for optional parts of Windows, such as older .NET versions that some programs still need, Hyper-V, or Windows Subsystem for Linux.</li>
+  <li><strong>Fixes and Legacy Panels:</strong> one-click repairs (resetting the network, repairing Windows Update, checking system files) and quick buttons that open the old-style Control Panel screens many of us still find easier to use.</li>
+</ul>
+
+<h3 id="updates">Updates</h3>
+
+<p>This tab decides how Windows Update behaves. The <strong>Default</strong> setting keeps Microsoft’s normal behavior. <strong>Security</strong> keeps security fixes coming but holds back big feature updates for a while, which is a good middle ground. <strong>Disable</strong> turns updates off entirely, which most home users should <em>not</em> do, because security fixes matter.</p>
+
+<h3 id="win11-creator-formerly-microwin">Win11 Creator (formerly MicroWin)</h3>
+
+<p>This is an advanced tool that builds a slimmed-down Windows 11 installer USB from Microsoft’s ISO file. It’s useful for reinstalling an old PC, but you can safely ignore it if you’re just tuning up the computer you have.</p>
+
+<h2 id="if-something-goes-wrong">If something goes wrong</h2>
+
+<ul>
+  <li><strong>“Running scripts is disabled on this system”:</strong> you’re probably not in an Administrator window. Close it and open PowerShell with <strong>Ctrl + Shift + Enter</strong>.</li>
+  <li>
+    <p><strong>The command can’t reach christitus.com:</strong> some networks or countries block it. This alternate line fetches the same script straight from GitHub:</p>
+
+    <div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">irm</span><span class="w"> </span><span class="nx">https://raw.githubusercontent.com/ChrisTitusTech/winutil/main/winutil.ps1</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">iex</span><span class="w">
+</span></code></pre></div>    </div>
+  </li>
+  <li><strong>A tweak caused trouble:</strong> open WinUtil again and use <strong>Undo Selected Tweaks</strong>, or roll back with <strong>System Restore</strong> (press the Windows key, type <code class="language-plaintext highlighter-rouge">restore</code>, and choose <strong>Create a restore point</strong>, then <strong>System Restore</strong>).</li>
+  <li><strong>Your antivirus complains:</strong> some antivirus programs are suspicious of any script that changes system settings. WinUtil is open source and widely used, but only allow it if you typed the command yourself from the official address.</li>
+</ul>
+
+<h2 id="quick-reference">Quick reference</h2>
+
+<p>All of these go in an <strong>Administrator</strong> PowerShell window.</p>
+
+<ul>
+  <li><strong>Run WinUtil (normal version):</strong> <code class="language-plaintext highlighter-rouge">irm christitus.com/win | iex</code></li>
+  <li><strong>Run the test (“dev”) version:</strong> <code class="language-plaintext highlighter-rouge">irm christitus.com/windev | iex</code></li>
+  <li><strong>Run from GitHub if the site is blocked:</strong> <code class="language-plaintext highlighter-rouge">irm https://raw.githubusercontent.com/ChrisTitusTech/winutil/main/winutil.ps1 | iex</code></li>
+</ul>
+
+<p>Official documentation: <a href="https://winutil.christitus.com">winutil.christitus.com</a> · Source code: <a href="https://github.com/ChrisTitusTech/winutil">github.com/ChrisTitusTech/winutil</a></p>
+
+<hr />
+
+<p><strong>Technical footnote:</strong> Curious how WinUtil is built? It’s a single PowerShell script that draws a full WPF window, and it’s put together by a small build system from many separate pieces. Our code walk-through is here: <a href="/2025/11/07/WinUtil_Technical_Analysis.html">WinUtil Technical Analysis: GUI Framework &amp; Development Tools</a>.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#chris-titus" class="page__taxonomy-item p-category" rel="tag">chris-titus</a><span class="sep">, </span>
+    
+      <a href="/tags/#debloat" class="page__taxonomy-item p-category" rel="tag">debloat</a><span class="sep">, </span>
+    
+      <a href="/tags/#powershell" class="page__taxonomy-item p-category" rel="tag">powershell</a><span class="sep">, </span>
+    
+      <a href="/tags/#windows-11" class="page__taxonomy-item p-category" rel="tag">windows-11</a><span class="sep">, </span>
+    
+      <a href="/tags/#winget" class="page__taxonomy-item p-category" rel="tag">winget</a><span class="sep">, </span>
+    
+      <a href="/tags/#winutil" class="page__taxonomy-item p-category" rel="tag">winutil</a>
+    
+    </span>
+  </p>
+
+
+  
+
+  
+    
+
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/categories/#windows-pc-help" class="page__taxonomy-item p-category" rel="tag">Windows & PC Help</a>
+    
+    </span>
+  </p>
+
+
+  
+
+
+        
+
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2026-12-20T16:45:00+00:00">December 20, 2026</time></p>
+
+
+      </footer>
+
+      
+<section class="page__share">
+  <h4 class="page__share-title">Share on</h4>
+
+  <a href="https://x.com/intent/tweet?via=pspowell71&text=Chris+Titus%27s+Windows+Utility%3A+Tune+Up+Windows+With+One+Command%20https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F20%2Fchris-tituss-windows-utility.html" class="btn btn--x" aria-label="Share on X" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on X">
+    <i class="fab fa-fw fa-x-twitter" aria-hidden="true"></i><span> X</span>
+  </a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F20%2Fchris-tituss-windows-utility.html" class="btn btn--facebook" aria-label="Share on Facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook">
+    <i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span>
+  </a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://pspowell.github.io/2026/12/20/chris-tituss-windows-utility.html" class="btn btn--linkedin" aria-label="Share on LinkedIn" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn">
+    <i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span>
+  </a>
+
+  <a href="https://bsky.app/intent/compose?text=Chris+Titus%27s+Windows+Utility%3A+Tune+Up+Windows+With+One+Command%20https%3A%2F%2Fpspowell.github.io%2F2026%2F12%2F20%2Fchris-tituss-windows-utility.html" class="btn btn--bluesky" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Bluesky">
+    <i class="fab fa-fw fa-bluesky" aria-hidden="true"></i><span> Bluesky</span>
+  </a>
+</section>
+
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/2026/12/20/windows-shell-folder-shortcuts.html" class="pagination--pager" title="Windows Shell Shortcuts: Every shell: Folder Alias in One Place">Previous</a>
+    
+    
+      <a href="/2026/12/20/13-estate-gotchas-that-lock-families-out.html" class="pagination--pager" title="13 Estate Gotchas That Lock Families Out">Next</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    
+
+<div class="page__related">
+  
+  <h2 class="page__related-title">You may also enjoy</h2>
+  <div class="grid__wrapper">
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/24/how-loud-is-a-good-neighbor.html" rel="permalink">How Loud Is a Good Neighbor?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-24T06:15:00+00:00">December 24, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">Data centers, wind turbines, racetracks and a quiet night in Champaign County.
+</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/how-much-power-would-the-urbana-data-center-use.html" rel="permalink">How Much Power Would the Urbana Data Center Use?
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T20:00:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          6 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">AES Ohio told the regional grid operator that a customer near its Urbana Substation wants up to 300 megawatts. Here is what that would mean in a year, with e...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/23/all-the-worlds-a-stage-in-modern-prose.html" rel="permalink">All the World’s a Stage, in Modern Prose
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-23T14:20:00+00:00">December 23, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          4 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">My mother had a line for the craziness of the world. Here is the Shakespeare speech behind it, the same journey in plain modern prose, and why it came back t...</p>
+  </article>
+</div>
+
+    
+      
+      
+
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc p-name" itemprop="headline">
+      
+        <a class="u-url" href="/2026/12/22/run-a-jekyll-site-on-your-web-host-without-github.html" rel="permalink">Run a Jekyll Site on Your Web Host, Without GitHub
+</a>
+      
+    </h2>
+    
+
+
+  <p class="page__meta">
+    
+      
+      <span class="page__meta-date">
+        <i class="far fa-fw fa-calendar-alt" aria-hidden="true"></i>
+        
+        <time datetime="2026-12-22T19:30:00+00:00">December 22, 2026</time>
+      </span>
+    
+
+    <span class="page__meta-sep"></span>
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-fw fa-clock" aria-hidden="true"></i>
+        
+          7 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt p-summary" itemprop="description">One script asks a few questions, then sets up Jekyll, a private Git repo and push-to-publish on an ordinary cPanel hosting account. Edit in a browser or on y...</p>
+  </article>
+</div>
+
+    
+  </div>
+</div>
+
+  
+  
+</div>
+
+      
+    </div>
+
+    
+      <div class="search-content">
+        
+<div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://github.com/pspowell" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.facebook.com/preston.powell3" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+    
+
+    
+      <li><a href="/feed.xml"><i class="fas fa-fw fa-square-rss" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">&copy; 2026 <a href="https://pspowell.github.io">Highland Services</a>. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/jekyll-themes/minimal-mistakes/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+
+  </body>
+</html>
